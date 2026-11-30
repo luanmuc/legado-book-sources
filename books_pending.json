@@ -21003,5 +21003,65 @@
     "searchUrl": "https://mdaiapi.2346dv1m.work/api/v1/videos/search?q={{key}}&page={{page}}&size=60",
     "weight": 0,
     "comment": "// 健康度:不可达"
+  },
+  {
+    "bookSourceComment": "",
+    "bookSourceGroup": "",
+    "bookSourceName": "🐑漱旧雪诗",
+    "bookSourceType": 0,
+    "bookSourceUrl": "http://m.4gxs.cc",
+    "bookUrlPattern": "http://m.4gxs.cc/\\d+/\\d+/",
+    "customButton": false,
+    "customOrder": 1978,
+    "enabled": true,
+    "enabledCookieJar": true,
+    "enabledExplore": true,
+    "eventListener": false,
+    "exploreUrl": "[{\"title\":\"完本\",\"url\":\"/full/{{page}}/\",\"style\":{\"layout_flexBasisPercent\":0.455,\"layout_flexGrow\":1}},\n{\"title\":\"新书\",\"url\":\"/top/postdate_{{page}}/\",\"style\":{\"layout_flexBasisPercent\":0.455,\"layout_flexGrow\":1}},\n{\"title\":\"分类\",\"url\":\"\",\"style\":{\"layout_flexBasisPercent\":1,\"layout_flexGrow\":1}},\n{\"title\":\"玄幻魔法\",\"url\":\"/sort/1_{{page}}/\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"武侠修真\",\"url\":\"/sort/2_{{page}}/\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"都市言情\",\"url\":\"/sort/3_{{page}}/\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"历史军事\",\"url\":\"/sort/4_{{page}}/\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"侦探推理\",\"url\":\"/sort/5_{{page}}/\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"网游动漫\",\"url\":\"/sort/6_{{page}}/\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"科幻小说\",\"url\":\"/sort/7_{{page}}/\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"恐怖灵异\",\"url\":\"/sort/8_{{page}}/\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"散文诗词\",\"url\":\"/sort/9_{{page}}/\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"其他类型\",\"url\":\"/sort/10_{{page}}/\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n\n{\"title\":\"\",\"url\":\"\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"\",\"url\":\"\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n\n{\"title\":\"排行榜\",\"url\":\"\",\"style\":{\"layout_flexBasisPercent\":1,\"layout_flexGrow\":1}},\n{\"title\":\"日点击榜\",\"url\":\"/top/dayvisit_{{page}}/\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"周点击榜\",\"url\":\"/top/weekvisit_{{page}}/\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"月点击榜\",\"url\":\"/top/monthvisit_{{page}}/\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"总点击榜\",\"url\":\"/top/allvisit_{{page}}/\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"总收藏榜\",\"url\":\"/top/goodnum_{{page}}/\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"字数排行\",\"url\":\"/top/size_{{page}}/\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"日推荐榜\",\"url\":\"/top/dayvote_{{page}}/\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"周推荐榜\",\"url\":\"/top/weekvote_{{page}}/\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"月推荐榜\",\"url\":\"/top/monthvote_{{page}}/\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"总推荐榜\",\"url\":\"/top/allvote_{{page}}/\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"最新入库\",\"url\":\"/top/postdate_{{page}}/\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},\n{\"title\":\"最近更新\",\"url\":\"/top/lastupdate_{{page}}/\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}}]",
+    "lastUpdateTime": 1657454636210,
+    "respondTime": 85366,
+    "ruleBookInfo": {
+      "author": "class.main@class.catalog1@class.p1@text##作者：",
+      "coverUrl": "class.main@class.catalog1@class.tu@tag.img@src",
+      "init": "",
+      "intro": "class.main@class.catalog@class.jj@class.p2@textNodes",
+      "kind": "class.main@class.catalog1@class.p4@text&&class.main@class.catalog1@class.p5@text&&class.main@class.catalog1@class.p2.1@text##更新：",
+      "lastChapter": "class.main@class.catalog1@class.p3@tag.a@text&&class.main@class.catalog1@class.p2.1@text##更新：\n<js>result.replace(/(.*)\\s/,'$1 • ')</js>\n<js>result.replace(/\\s\\d+:\\d+:\\d+/,'')</js>\n<js>result.replace(/^(正文|VIP章节|最新章节)?(\\s+|_)|[\\(\\{（｛【].*[求更谢乐发推票盟补加字Kk\\/].*[\\)\\}）｝】]/g,'')</js>",
+      "name": "class.main@class.catalog1@ h1@text",
+      "tocUrl": "text.查看完整目录@href"
+    },
+    "ruleContent": {
+      "content": "id.novelbody@ div.-4@html@js:result=result+\"▓▓▓▓\"",
+      "imageStyle": "full",
+      "nextContentUrl": "@js:\nvar v=baseUrl.split(\".html\")[0];\nvar a=[];\nfor(var i=2;i<10;i++){\n\ta.push(v+\"_\"+i+\".html\"+',{\"webView\":true}')\n\t}\na;",
+      "replaceRegex": "##(?<=[^？！。……\\s])\\s*▓▓▓▓\\s*(?![\\s……])<js>result</js>##\\s*▓▓▓▓\\s*<js>result</js>##章节无内容/欠更/点此举报打开章节如无内容请关闭浏览器广告拦截，退出.*?模式！|打开章节如无内容请关闭浏览器广告拦截，退出.*?模式！|章节无内容/欠更/点此举报"
+    },
+    "ruleExplore": {
+      "author": "class.right@class.p4@ a@text||class.p3@text",
+      "bookList": "class.fl_list@class.tt||class.user_content@class.content_link",
+      "bookUrl": "class.right@ p.0@ a@href||class.p2@ a@href",
+      "coverUrl": "class.left@ a@ img@src",
+      "intro": "class.right@class.p5@textNodes",
+      "kind": "class.right@class.p2@text||class.p1@text##\\[|\\]",
+      "name": "class.right@ p.0@ a@text||class.p2@text",
+      "wordCount": "class.right@class.p3@text"
+    },
+    "ruleSearch": {
+      "author": " a.2@text",
+      "bookList": "class.search_box@class.search_list.0:1:2:3:4:5:6:7:8:9:10:11:12:13:14:15:16:17:18:19:20:21:22:23:24:25:26:27:28:29:30",
+      "bookUrl": " a.0@href",
+      "checkKeyWord": "我的抽奖能加倍",
+      "kind": "tag.a.1@text##玄�##玄幻魔法<js>result</js>\n##都�##都市言情<js>result</js>\n##武�##武侠修真<js>result</js>\n##历�##历史军事<js>result</js>\n##侦�##侦探推理<js>result</js>\n##恐�##恐怖灵异<js>result</js>\n##散�##散文诗词<js>result</js>\n##网�##网游动漫<js>result</js>\n##科�##科幻小说<js>result</js>\n##其�##其他类型",
+      "lastChapter": "a.0@href<js>java.ajax('http://m.4gxs.cc'+result)</js>class.main@class.catalog1@class.p3@tag.a@text&&class.main@class.catalog1@class.p2.1@text##更新：\n<js>result.replace(/(.*)\\s/,'$1 • ')</js>\n<js>result.replace(/\\s\\d+:\\d+:\\d+/,'')</js>\n<js>result.replace(/^(正文|VIP章节|最新章节)?(\\s+|_)|[\\(\\{（｛【].*[求更谢乐发推票盟补加字Kk\\/].*[\\)\\}）｝】]/g,'')</js>",
+      "name": " a.0@text"
+    },
+    "ruleToc": {
+      "chapterList": "class.info_chapters@class.p2@ li@ a",
+      "chapterName": "text",
+      "chapterUrl": "href@js:result+',{\"webView\":true}'",
+      "nextTocUrl": "option@value"
+    },
+    "searchUrl": "http://m.4gxs.cc/s.php,{\n  \"body\": \"s={{key}}&type=articlename\",\n  \"method\": \"Post\"\n}",
+    "weight": 0
   }
 ]

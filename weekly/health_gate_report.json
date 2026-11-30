@@ -2,8 +2,8 @@
   "gate": "health",
   "input": 2151,
   "checked": 120,
-  "reachable": 62,
-  "with_sitemap": 21,
+  "reachable": 55,
+  "with_sitemap": 22,
   "hard_zombie": 2,
   "template_dates": [],
   "dropped": 2,
@@ -13,13 +13,13 @@
       "name": "📂去读书",
       "url": "http://www.quduwx.net",
       "lastmod": "2019-04-10",
-      "days": 2790
+      "days": 2791
     },
     {
-      "name": "全本小说（优）",
-      "url": "https://www.qb5.io",
-      "lastmod": "2026-05-21",
-      "days": 192
+      "name": "📂阅读书屋",
+      "url": "https://www.vikbook.com/",
+      "lastmod": "2026-03-25",
+      "days": 250
     }
   ]
 }
