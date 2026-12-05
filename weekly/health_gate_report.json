@@ -2,36 +2,24 @@
   "gate": "health",
   "input": 2124,
   "checked": 120,
-  "reachable": 72,
-  "with_sitemap": 31,
-  "hard_zombie": 4,
+  "reachable": 67,
+  "with_sitemap": 23,
+  "hard_zombie": 2,
   "template_dates": [],
-  "dropped": 4,
-  "output": 2120,
+  "dropped": 2,
+  "output": 2122,
   "dropped_items": [
     {
       "name": "📂去读书",
       "url": "http://www.quduwx.net",
       "lastmod": "2019-04-10",
-      "days": 2795
-    },
-    {
-      "name": "📂茶马小说",
-      "url": "https://www.chamabooks.net",
-      "lastmod": "2024-01-10",
-      "days": 1059
-    },
-    {
-      "name": "白色小说",
-      "url": "http://www.rulianshi.cc",
-      "lastmod": "2019-04-27",
-      "days": 2778
+      "days": 2796
     },
     {
       "name": "读书网",
       "url": "https://www.dushu.com",
       "lastmod": "2025-06-09",
-      "days": 543
+      "days": 544
     }
   ]
 }
