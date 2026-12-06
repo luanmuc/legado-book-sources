@@ -1,25 +1,49 @@
 {
   "gate": "health",
-  "input": 2124,
+  "input": 2147,
   "checked": 120,
-  "reachable": 67,
-  "with_sitemap": 23,
-  "hard_zombie": 2,
+  "reachable": 70,
+  "with_sitemap": 28,
+  "hard_zombie": 6,
   "template_dates": [],
-  "dropped": 2,
-  "output": 2122,
+  "dropped": 6,
+  "output": 2141,
   "dropped_items": [
+    {
+      "name": "落霞小说",
+      "url": "https://luoxiadushu.com",
+      "lastmod": "2024-03-17",
+      "days": 994
+    },
+    {
+      "name": "梦想书城",
+      "url": "https://imengxiang.cn",
+      "lastmod": "2016-04-20",
+      "days": 3882
+    },
     {
       "name": "📂去读书",
       "url": "http://www.quduwx.net",
       "lastmod": "2019-04-10",
-      "days": 2796
+      "days": 2797
+    },
+    {
+      "name": "📂茶马小说",
+      "url": "https://www.chamabooks.net",
+      "lastmod": "2024-01-10",
+      "days": 1061
+    },
+    {
+      "name": "白色小说",
+      "url": "http://www.rulianshi.cc",
+      "lastmod": "2019-04-27",
+      "days": 2780
     },
     {
       "name": "读书网",
       "url": "https://www.dushu.com",
       "lastmod": "2025-06-09",
-      "days": 544
+      "days": 545
     }
   ]
 }

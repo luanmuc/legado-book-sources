@@ -1,14 +1,14 @@
 {
-  "cleaned": 2122,
+  "cleaned": 2141,
   "formal": 1735,
-  "pending_before": 407,
-  "new_candidates": 188,
-  "blocked_by_blacklist": 183,
-  "alive": 48,
-  "added": 6,
+  "pending_before": 413,
+  "new_candidates": 196,
+  "blocked_by_blacklist": 184,
+  "alive": 56,
+  "added": 15,
   "dead": 140,
-  "waf_or_unstable": 14,
-  "junk": 42,
-  "pending_after": 413,
+  "waf_or_unstable": 16,
+  "junk": 41,
+  "pending_after": 428,
   "purged_promoted": 0
 }
