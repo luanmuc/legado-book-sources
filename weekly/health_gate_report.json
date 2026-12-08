@@ -1,31 +1,43 @@
 {
   "gate": "health",
-  "input": 916,
+  "input": 2122,
   "checked": 120,
-  "reachable": 25,
-  "with_sitemap": 12,
-  "hard_zombie": 3,
+  "reachable": 80,
+  "with_sitemap": 29,
+  "hard_zombie": 5,
   "template_dates": [],
-  "dropped": 3,
-  "output": 913,
+  "dropped": 5,
+  "output": 2117,
   "dropped_items": [
     {
-      "name": "📥 免费小说",
-      "url": "http://www.freexiaoshuo.com",
-      "lastmod": "2022-07-20",
-      "days": 1601
+      "name": "文学360",
+      "url": "https://www.wenxue360.com",
+      "lastmod": "2010-09-10",
+      "days": 5933
     },
     {
-      "name": "👍 笔趣阁",
-      "url": "http://www.biquge001.com",
-      "lastmod": "2024-12-12",
-      "days": 725
+      "name": "读书网",
+      "url": "https://www.dushu.com",
+      "lastmod": "2025-06-09",
+      "days": 547
     },
     {
-      "name": "跑车小说网",
-      "url": "http://www.pc7043.com",
-      "lastmod": "2021-12-10",
-      "days": 1823
+      "name": "落霞小说",
+      "url": "https://luoxiadushu.com",
+      "lastmod": "2024-03-17",
+      "days": 996
+    },
+    {
+      "name": "梦想书城",
+      "url": "https://imengxiang.cn",
+      "lastmod": "2016-04-20",
+      "days": 3884
+    },
+    {
+      "name": "📂去读书",
+      "url": "http://www.quduwx.net",
+      "lastmod": "2019-04-10",
+      "days": 2799
     }
   ]
 }
