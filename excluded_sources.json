@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-19",
+ "updated": "2026-12-05",
  "note": "已剔除的书源黑名单，防止从合集里被重新收进中间层。scope=host 仅用于整站无关的站（PPT/网盘/档案馆/社交/音乐播客/有声/空壳）；scope=url 用于僵尸站，只拦被确认死掉的那条规则，不误伤同站其他规则。大厂与成人段可留的漫画/影视站不在此列。",
  "hosts": [
   "5sing.kugou.com",
@@ -42,7 +42,90 @@
   "xn--drdgrjra-xx6n10qjm3s.cartoonav-01.top",
   "po18po.com",
   "yuzhaiwen.com",
-  "dmwx.org"
+  "dmwx.org",
+  "uukan.org",
+  "twkan.cc",
+  "byqg.cc",
+  "m.cuoceng.com",
+  "cuoceng.org",
+  "sto66.com",
+  "m.xiaoshubao.net",
+  "hetu2.com",
+  "qishuzw.com",
+  "m.richvv.com",
+  "m.mddtxt.net",
+  "tqcyjy.com",
+  "rapid",
+  "iqb8.cc",
+  "changyeyuhuo.com",
+  "hjgzf.com",
+  "fhapi9.com",
+  "lbapi9.com",
+  "jipinvip1.com",
+  "155zy2.com",
+  "lissav.sbs",
+  "didizy.com",
+  "qbtr.me",
+  "m.qishula.com",
+  "m.qu05.cc",
+  "mangahato.com",
+  "m.dhzw.cc",
+  "m.muxtoo.com",
+  "shieldmanga.club",
+  "m.ibiqu.net",
+  "aastory.space",
+  "www.ibiqu.net",
+  "m.bqg128.com",
+  "www.sudugu.com",
+  "m.quge9.cc",
+  "readbook.men",
+  "m.qqduw.com",
+  "m.jxgxlc.com",
+  "www.uuks5.com",
+  "danwenku.cc",
+  "m.seyours.com",
+  "www.gaohbook.net",
+  "www.feibzw.com",
+  "www.kdzw.net",
+  "m.ibiqu.org",
+  "www.sxkszsw.com",
+  "m.bixiashenghua.com",
+  "www.qqduw.com",
+  "m.bqg119.com",
+  "www.shuyy.cc",
+  "www.bzxsw.com",
+  "www.bqg5.com",
+  "www.gazww.com",
+  "www.tianshuwx.com",
+  "ifdian.net",
+  "www.yuque.com",
+  "afdian.com",
+  "m.bqgde.com",
+  "www.bg60.cc",
+  "www.podlook.com",
+  "new-qk.lifves.com",
+  "xakxsw.com",
+  "www.3uxiaoshuo.com",
+  "www.ysg0.com",
+  "bestlightnovel.com",
+  "www.bimoks.com",
+  "apidanaizi.com",
+  "tingyou.fm",
+  "jmcomicqa.cc",
+  "www.xichubao.com",
+  "www.diyibanzhu.cc",
+  "sto55.com",
+  "111.170.19.23",
+  "cyj.vv9v.cn",
+  "comic.321mh.com",
+  "www.axeslide.com",
+  "m.ynnjmy.com",
+  "www.ybsww.com",
+  "www.kxgav.com",
+  "www.78tdzj.com",
+  "m.4gxs.cc",
+  "api.pigqq.com",
+  "xs.pigqq.com"
  ],
  "items": [
   {
@@ -1923,6 +2006,670 @@
    "reason": "用户逐条手动进站：不是小说站",
    "date": "2026-11-19",
    "batch": "人工核验",
+   "scope": "host"
+  },
+  {
+   "name": "📂UU看书",
+   "url": "https://www.uukan.org",
+   "reason": "中间层四层体检：非小说(影视/资源站)/域名废弃/无效scheme",
+   "date": "2026-11-28",
+   "batch": "中间层387条体检",
+   "scope": "host"
+  },
+  {
+   "name": "📂台湾小说网",
+   "url": "https://www.twkan.cc/",
+   "reason": "中间层四层体检：非小说(影视/资源站)/域名废弃/无效scheme",
+   "date": "2026-11-28",
+   "batch": "中间层387条体检",
+   "scope": "host"
+  },
+  {
+   "name": "📂笔趣阁",
+   "url": "https://www.byqg.cc",
+   "reason": "中间层四层体检：非小说(影视/资源站)/域名废弃/无效scheme",
+   "date": "2026-11-28",
+   "batch": "中间层387条体检",
+   "scope": "host"
+  },
+  {
+   "name": "错层小说",
+   "url": "https://m.cuoceng.com/",
+   "reason": "中间层四层体检：非小说(影视/资源站)/域名废弃/无效scheme",
+   "date": "2026-11-28",
+   "batch": "中间层387条体检",
+   "scope": "host"
+  },
+  {
+   "name": "⚡📂错层小说",
+   "url": "https://www.cuoceng.org/",
+   "reason": "中间层四层体检：非小说(影视/资源站)/域名废弃/无效scheme",
+   "date": "2026-11-28",
+   "batch": "中间层387条体检",
+   "scope": "host"
+  },
+  {
+   "name": "思兔阅读（优+）",
+   "url": "https://www.sto66.com",
+   "reason": "中间层四层体检：非小说(影视/资源站)/域名废弃/无效scheme",
+   "date": "2026-11-28",
+   "batch": "中间层387条体检",
+   "scope": "host"
+  },
+  {
+   "name": "🔰 小书包小说网",
+   "url": "http://m.xiaoshubao.net",
+   "reason": "中间层四层体检：非小说(影视/资源站)/域名废弃/无效scheme",
+   "date": "2026-11-28",
+   "batch": "中间层387条体检",
+   "scope": "host"
+  },
+  {
+   "name": "河图小说",
+   "url": "http://www.hetu2.com",
+   "reason": "中间层四层体检：非小说(影视/资源站)/域名废弃/无效scheme",
+   "date": "2026-11-28",
+   "batch": "中间层387条体检",
+   "scope": "host"
+  },
+  {
+   "name": "奇书中文",
+   "url": "https://www.qishuzw.com",
+   "reason": "中间层四层体检：非小说(影视/资源站)/域名废弃/无效scheme",
+   "date": "2026-11-28",
+   "batch": "中间层387条体检",
+   "scope": "host"
+  },
+  {
+   "name": "📚 精华书阁",
+   "url": "https://m.richvv.com",
+   "reason": "中间层四层体检：非小说(影视/资源站)/域名废弃/无效scheme",
+   "date": "2026-11-28",
+   "batch": "中间层387条体检",
+   "scope": "host"
+  },
+  {
+   "name": "完结小说",
+   "url": "https://m.mddtxt.net",
+   "reason": "中间层四层体检：非小说(影视/资源站)/域名废弃/无效scheme",
+   "date": "2026-11-28",
+   "batch": "中间层387条体检",
+   "scope": "host"
+  },
+  {
+   "name": "蚂蚁小说",
+   "url": "https://www.tqcyjy.com/",
+   "reason": "中间层四层体检：非小说(影视/资源站)/域名废弃/无效scheme",
+   "date": "2026-11-28",
+   "batch": "中间层387条体检",
+   "scope": "host"
+  },
+  {
+   "name": "📖墨阅·极速",
+   "url": "moyue://rapid",
+   "reason": "中间层四层体检：非小说(影视/资源站)/域名废弃/无效scheme",
+   "date": "2026-11-28",
+   "batch": "中间层387条体检",
+   "scope": "host"
+  },
+  {
+   "name": "全本小说网",
+   "url": "http://www.iqb8.cc",
+   "reason": "中间层四层体检：非小说(影视/资源站)/域名废弃/无效scheme",
+   "date": "2026-11-28",
+   "batch": "中间层387条体检",
+   "scope": "host"
+  },
+  {
+   "name": "🎉 长夜余火小说网",
+   "url": "https://www.changyeyuhuo.com",
+   "reason": "中间层四层体检：非小说(影视/资源站)/域名废弃/无效scheme",
+   "date": "2026-11-28",
+   "batch": "中间层387条体检",
+   "scope": "host"
+  },
+  {
+   "name": "💠 海警学院",
+   "url": "https://www.hjgzf.com",
+   "reason": "中间层四层体检：非小说(影视/资源站)/域名废弃/无效scheme",
+   "date": "2026-11-28",
+   "batch": "中间层387条体检",
+   "scope": "host"
+  },
+  {
+   "name": "🔞番号资源",
+   "url": "http://fhapi9.com",
+   "reason": "中间层四层体检：非小说(影视/资源站)/域名废弃/无效scheme",
+   "date": "2026-11-28",
+   "batch": "中间层387条体检",
+   "scope": "host"
+  },
+  {
+   "name": "🔞乐播资源",
+   "url": "https://lbapi9.com",
+   "reason": "中间层四层体检：非小说(影视/资源站)/域名废弃/无效scheme",
+   "date": "2026-11-28",
+   "batch": "中间层387条体检",
+   "scope": "host"
+  },
+  {
+   "name": "🔞极品资源",
+   "url": "https://jipinvip1.com",
+   "reason": "中间层四层体检：非小说(影视/资源站)/域名废弃/无效scheme",
+   "date": "2026-11-28",
+   "batch": "中间层387条体检",
+   "scope": "host"
+  },
+  {
+   "name": "🔞155资源站",
+   "url": "https://155zy2.com",
+   "reason": "中间层四层体检：非小说(影视/资源站)/域名废弃/无效scheme",
+   "date": "2026-11-28",
+   "batch": "中间层387条体检",
+   "scope": "host"
+  },
+  {
+   "name": "LissAV🔞",
+   "url": "https://lissav.sbs/asian/zh-CN",
+   "reason": "中间层四层体检：非小说(影视/资源站)/域名废弃/无效scheme",
+   "date": "2026-11-28",
+   "batch": "中间层387条体检",
+   "scope": "host"
+  },
+  {
+   "name": "🔞滴滴资源",
+   "url": "https://didizy.com",
+   "reason": "中间层四层体检：非小说(影视/资源站)/域名废弃/无效scheme",
+   "date": "2026-11-28",
+   "batch": "中间层387条体检",
+   "scope": "host"
+  },
+  {
+   "name": "全本同人",
+   "url": "http://qbtr.me",
+   "reason": "域名停放(ParkLogic)/出售，无内容",
+   "date": "2026-12-05",
+   "batch": "域名停放",
+   "scope": "host"
+  },
+  {
+   "name": "新奇书网",
+   "url": "http://m.qishula.com",
+   "reason": "域名停放(ParkLogic)/出售，无内容",
+   "date": "2026-12-05",
+   "batch": "域名停放",
+   "scope": "host"
+  },
+  {
+   "name": "✘🐷笔趣阁 无屏蔽字",
+   "url": "http://m.qu05.cc",
+   "reason": "域名停放(ParkLogic)/出售，无内容",
+   "date": "2026-12-05",
+   "batch": "域名停放",
+   "scope": "host"
+  },
+  {
+   "name": "MangaHato🇬🇧",
+   "url": "http://mangahato.com",
+   "reason": "域名停放(ParkLogic)/出售，无内容",
+   "date": "2026-12-05",
+   "batch": "域名停放",
+   "scope": "host"
+  },
+  {
+   "name": "大海中文",
+   "url": "http://m.dhzw.cc",
+   "reason": "域名停放(ParkLogic)/出售，无内容",
+   "date": "2026-12-05",
+   "batch": "域名停放",
+   "scope": "host"
+  },
+  {
+   "name": "笔趣阁🎃#71",
+   "url": "http://m.muxtoo.com",
+   "reason": "域名停放(ParkLogic)/出售，无内容",
+   "date": "2026-12-05",
+   "batch": "域名停放",
+   "scope": "host"
+  },
+  {
+   "name": "Shield",
+   "url": "http://shieldmanga.club",
+   "reason": "域名停放(ParkLogic)/出售，无内容",
+   "date": "2026-12-05",
+   "batch": "域名停放",
+   "scope": "host"
+  },
+  {
+   "name": "🍁笔趣阁手机版",
+   "url": "http://m.ibiqu.net",
+   "reason": "域名停放(ParkLogic)/出售，无内容",
+   "date": "2026-12-05",
+   "batch": "域名停放",
+   "scope": "host"
+  },
+  {
+   "name": "疯情书库",
+   "url": "http://aastory.space",
+   "reason": "域名停放(ParkLogic)/出售，无内容",
+   "date": "2026-12-05",
+   "batch": "域名停放",
+   "scope": "host"
+  },
+  {
+   "name": "✎笔趣阁㊿ ",
+   "url": "http://www.ibiqu.net",
+   "reason": "域名停放(ParkLogic)/出售，无内容",
+   "date": "2026-12-05",
+   "batch": "域名停放",
+   "scope": "host"
+  },
+  {
+   "name": "笔趣阁",
+   "url": "http://m.bqg128.com",
+   "reason": "域名停放(ParkLogic)/出售，无内容",
+   "date": "2026-12-05",
+   "batch": "域名停放",
+   "scope": "host"
+  },
+  {
+   "name": "速读谷",
+   "url": "http://www.sudugu.com",
+   "reason": "域名停放(ParkLogic)/出售，无内容",
+   "date": "2026-12-05",
+   "batch": "域名停放",
+   "scope": "host"
+  },
+  {
+   "name": "笔趣阁quge9",
+   "url": "http://m.quge9.cc",
+   "reason": "域名停放(ParkLogic)/出售，无内容",
+   "date": "2026-12-05",
+   "batch": "域名停放",
+   "scope": "host"
+  },
+  {
+   "name": "🚬 读书",
+   "url": "http://readbook.men",
+   "reason": "域名停放(ParkLogic)/出售，无内容",
+   "date": "2026-12-05",
+   "batch": "域名停放",
+   "scope": "host"
+  },
+  {
+   "name": "趣读网",
+   "url": "http://m.qqduw.com",
+   "reason": "域名停放(ParkLogic)/出售，无内容",
+   "date": "2026-12-05",
+   "batch": "域名停放",
+   "scope": "host"
+  },
+  {
+   "name": "🎉 吉星小说",
+   "url": "http://m.jxgxlc.com",
+   "reason": "域名停放(ParkLogic)/出售，无内容",
+   "date": "2026-12-05",
+   "batch": "域名停放",
+   "scope": "host"
+  },
+  {
+   "name": "悠悠看书",
+   "url": "http://www.uuks5.com",
+   "reason": "域名停放(ParkLogic)/出售，无内容",
+   "date": "2026-12-05",
+   "batch": "域名停放",
+   "scope": "host"
+  },
+  {
+   "name": "蛋文库🌟",
+   "url": "http://danwenku.cc",
+   "reason": "域名停放(ParkLogic)/出售，无内容",
+   "date": "2026-12-05",
+   "batch": "域名停放",
+   "scope": "host"
+  },
+  {
+   "name": "笔趣阁seyours",
+   "url": "http://m.seyours.com",
+   "reason": "域名停放(ParkLogic)/出售，无内容",
+   "date": "2026-12-05",
+   "batch": "域名停放",
+   "scope": "host"
+  },
+  {
+   "name": "🎈心跳书城",
+   "url": "http://www.gaohbook.net",
+   "reason": "域名停放(ParkLogic)/出售，无内容",
+   "date": "2026-12-05",
+   "batch": "域名停放",
+   "scope": "host"
+  },
+  {
+   "name": "🎉 飞速中文",
+   "url": "http://www.feibzw.com",
+   "reason": "域名停放(ParkLogic)/出售，无内容",
+   "date": "2026-12-05",
+   "batch": "域名停放",
+   "scope": "host"
+  },
+  {
+   "name": "快读中文",
+   "url": "http://www.kdzw.net",
+   "reason": "域名停放(ParkLogic)/出售，无内容",
+   "date": "2026-12-05",
+   "batch": "域名停放",
+   "scope": "host"
+  },
+  {
+   "name": "笔趣阁",
+   "url": "http://m.ibiqu.org",
+   "reason": "域名停放(ParkLogic)/出售，无内容",
+   "date": "2026-12-05",
+   "batch": "域名停放",
+   "scope": "host"
+  },
+  {
+   "name": "手心看书",
+   "url": "http://www.sxkszsw.com",
+   "reason": "域名停放(ParkLogic)/出售，无内容",
+   "date": "2026-12-05",
+   "batch": "域名停放",
+   "scope": "host"
+  },
+  {
+   "name": "🎉 笔下生花",
+   "url": "http://m.bixiashenghua.com",
+   "reason": "域名停放(ParkLogic)/出售，无内容",
+   "date": "2026-12-05",
+   "batch": "域名停放",
+   "scope": "host"
+  },
+  {
+   "name": "🎉 趣读小说",
+   "url": "http://www.qqduw.com",
+   "reason": "域名停放(ParkLogic)/出售，无内容",
+   "date": "2026-12-05",
+   "batch": "域名停放",
+   "scope": "host"
+  },
+  {
+   "name": "💠 笔趣阁¹¹⁹",
+   "url": "http://m.bqg119.com",
+   "reason": "域名停放(ParkLogic)/出售，无内容",
+   "date": "2026-12-05",
+   "batch": "域名停放",
+   "scope": "host"
+  },
+  {
+   "name": "丫丫小说",
+   "url": "http://www.shuyy.cc",
+   "reason": "反诈中心拦截页，站已停运",
+   "date": "2026-12-05",
+   "batch": "硬证据死站",
+   "scope": "host"
+  },
+  {
+   "name": "📙百书楼",
+   "url": "http://www.bzxsw.com",
+   "reason": "聚名网域名出售页",
+   "date": "2026-12-05",
+   "batch": "硬证据死站",
+   "scope": "host"
+  },
+  {
+   "name": "笔趣阁⑧",
+   "url": "https://www.bqg5.com",
+   "reason": "域名 DNS 不解析（已注销）",
+   "date": "2026-12-05",
+   "batch": "硬证据死站",
+   "scope": "host"
+  },
+  {
+   "name": "📚 广安中文",
+   "url": "http://www.gazww.com",
+   "reason": "域名 DNS 不解析（已注销）",
+   "date": "2026-12-05",
+   "batch": "硬证据死站",
+   "scope": "host"
+  },
+  {
+   "name": "广安中文",
+   "url": "http://www.tianshuwx.com",
+   "reason": "域名 DNS 不解析（已注销）",
+   "date": "2026-12-05",
+   "batch": "硬证据死站",
+   "scope": "host"
+  },
+  {
+   "name": "爱发电网（优+）",
+   "url": "http://ifdian.net",
+   "reason": "爱发电创作者平台，非小说站",
+   "date": "2026-12-05",
+   "batch": "看图判定",
+   "scope": "host"
+  },
+  {
+   "name": "书单推荐（优+）",
+   "url": "https://www.yuque.com/yuqueyonghun8txcr/psb8yc",
+   "reason": "语雀个人笔记页，非小说正文",
+   "date": "2026-12-05",
+   "batch": "看图判定",
+   "scope": "host"
+  },
+  {
+   "name": "爱发电网（优）",
+   "url": "https://afdian.com",
+   "reason": "爱发电创作者平台，非小说站",
+   "date": "2026-12-05",
+   "batch": "看图判定",
+   "scope": "host"
+  },
+  {
+   "name": "笔趣阁de",
+   "url": "https://m.bqgde.com",
+   "reason": "纯白跳转壳（Loading 流量联盟），无任何内容",
+   "date": "2026-12-05",
+   "batch": "看图判定",
+   "scope": "host"
+  },
+  {
+   "name": "笔趣阁🎃#41",
+   "url": "https://www.bg60.cc",
+   "reason": "纯白跳转壳（Loading 流量联盟），无任何内容",
+   "date": "2026-12-05",
+   "batch": "看图判定",
+   "scope": "host"
+  },
+  {
+   "name": "菠萝网",
+   "url": "http://www.podlook.com",
+   "reason": "菠萝网去水印解析工具站，非小说站",
+   "date": "2026-12-05",
+   "batch": "看图判定",
+   "scope": "host"
+  },
+  {
+   "name": "📚 期刊杂志",
+   "url": "http://new-qk.lifves.com",
+   "reason": "空壳占位页（手机图形+猫），无内容",
+   "date": "2026-12-05",
+   "batch": "看图判定",
+   "scope": "host"
+  },
+  {
+   "name": "新ak小说网",
+   "url": "https://xakxsw.com",
+   "reason": "「PG直营-成就非凡」赌博站",
+   "date": "2026-12-05",
+   "batch": "看图判定",
+   "scope": "host"
+  },
+  {
+   "name": "三优小说",
+   "url": "https://www.3uxiaoshuo.com",
+   "reason": "纯白跳转壳（Loading 流量联盟），无任何内容",
+   "date": "2026-12-05",
+   "batch": "看图判定",
+   "scope": "host"
+  },
+  {
+   "name": "盐神阁0",
+   "url": "https://www.ysg0.com",
+   "reason": "纯白跳转壳（Loading 流量联盟），无任何内容",
+   "date": "2026-12-05",
+   "batch": "看图判定",
+   "scope": "host"
+  },
+  {
+   "name": "🔤 BestLightNov",
+   "url": "https://bestlightnovel.com",
+   "reason": "纯白跳转壳（Loading 流量联盟），无任何内容",
+   "date": "2026-12-05",
+   "batch": "看图判定",
+   "scope": "host"
+  },
+  {
+   "name": "笔墨看书网",
+   "url": "https://www.bimoks.com",
+   "reason": "金果短剧站，非小说站",
+   "date": "2026-12-05",
+   "batch": "看图判定",
+   "scope": "host"
+  },
+  {
+   "name": "🔞大奶子资源",
+   "url": "https://apidanaizi.com",
+   "reason": "苹果CMS 模板默认介绍页，无内容",
+   "date": "2026-12-05",
+   "batch": "看图判定",
+   "scope": "host"
+  },
+  {
+   "name": "听友在线（优++）",
+   "url": "https://tingyou.fm",
+   "reason": "听书 App 下载页，非小说站",
+   "date": "2026-12-05",
+   "batch": "看图判定",
+   "scope": "host"
+  },
+  {
+   "name": "🔞🎨禁漫天堂",
+   "url": "https://jmcomicqa.cc",
+   "reason": "成人漫画站，非小说站",
+   "date": "2026-12-05",
+   "batch": "看图判定",
+   "scope": "host"
+  },
+  {
+   "name": "喜纯",
+   "url": "https://www.xichubao.com",
+   "reason": "纯白跳转壳（Loading qemow 联盟），无任何内容",
+   "date": "2026-12-05",
+   "batch": "看图判定",
+   "scope": "host"
+  },
+  {
+   "name": "第一版主",
+   "url": "http://www.diyibanzhu.cc",
+   "reason": "ATUiD 成人 App 导流悬浮窗，非小说站",
+   "date": "2026-12-05",
+   "batch": "看图判定",
+   "scope": "host"
+  },
+  {
+   "name": "🍒思兔阅读",
+   "url": "https://sto55.com",
+   "reason": "用户点验判定不可用（A/B档：404或空白页）",
+   "date": "2026-12-05",
+   "batch": "用户判定",
+   "scope": "host"
+  },
+  {
+   "name": "起点中文（优++）",
+   "url": "http://111.170.19.23:49998",
+   "reason": "用户点验判定不可用（A/B档：404或空白页）",
+   "date": "2026-12-05",
+   "batch": "用户判定",
+   "scope": "host"
+  },
+  {
+   "name": "✿次元姬（知秋）✿",
+   "url": "https://cyj.vv9v.cn",
+   "reason": "用户点验判定不可用（A/B档：404或空白页）",
+   "date": "2026-12-05",
+   "batch": "用户判定",
+   "scope": "host"
+  },
+  {
+   "name": "丁斐321",
+   "url": "http://comic.321mh.com",
+   "reason": "用户点验判定不可用（A/B档：404或空白页）",
+   "date": "2026-12-05",
+   "batch": "用户判定",
+   "scope": "host"
+  },
+  {
+   "name": "🎉 零点看书",
+   "url": "http://www.axeslide.com",
+   "reason": "用户点验判定不可用（A/B档：404或空白页）",
+   "date": "2026-12-05",
+   "batch": "用户判定",
+   "scope": "host"
+  },
+  {
+   "name": "笔趣阁ynnjmy",
+   "url": "https://m.ynnjmy.com",
+   "reason": "用户点验判定不可用（A/B档：404或空白页）",
+   "date": "2026-12-05",
+   "batch": "用户判定",
+   "scope": "host"
+  },
+  {
+   "name": "夜伴书屋",
+   "url": "https://www.ybsww.com",
+   "reason": "用户点验判定不可用（A/B档：404或空白页）",
+   "date": "2026-12-05",
+   "batch": "用户判定",
+   "scope": "host"
+  },
+  {
+   "name": "🔞白嫖资源",
+   "url": "https://www.kxgav.com",
+   "reason": "用户点验判定不可用（A/B档：404或空白页）",
+   "date": "2026-12-05",
+   "batch": "用户判定",
+   "scope": "host"
+  },
+  {
+   "name": "🔞KKAV·全站书源",
+   "url": "https://www.78tdzj.com",
+   "reason": "用户点验判定不可用（A/B档：404或空白页）",
+   "date": "2026-12-05",
+   "batch": "用户判定",
+   "scope": "host"
+  },
+  {
+   "name": "🐑漱旧雪诗",
+   "url": "http://m.4gxs.cc",
+   "reason": "用户点验判定不可用（A/B档：404或空白页）",
+   "date": "2026-12-05",
+   "batch": "用户判定",
+   "scope": "host"
+  },
+  {
+   "name": "🌟 千千小说",
+   "url": "https://api.pigqq.com",
+   "reason": "用户点验判定不可用（A/B档：404或空白页）",
+   "date": "2026-12-05",
+   "batch": "用户判定",
+   "scope": "host"
+  },
+  {
+   "name": "笔趣阁❤️💜",
+   "url": "https://xs.pigqq.com",
+   "reason": "用户点验判定不可用（A/B档：404或空白页）",
+   "date": "2026-12-05",
+   "batch": "用户判定",
    "scope": "host"
   }
  ]

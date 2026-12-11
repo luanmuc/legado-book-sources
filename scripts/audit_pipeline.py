@@ -47,14 +47,17 @@ def load_wf(p):
 
 # ---------- A 调度与触发 ----------
 @check("A1", "调度", "cron 与预期时区一致",
-       "daily=17:07 UTC(北京01:07)、monthly=20:00 UTC(北京次日04:00)")
+       "daily 至少 3 个时段兜底且含 17:07 UTC 主跑、monthly=20:00 UTC 1 号")
 def a1():
     d = load_wf(".github/workflows/auto-update.yml")
     m = load_wf(".github/workflows/monthly-release.yml")
-    dc = d[True]["schedule"][0]["cron"]
+    dcs = [x["cron"] for x in d[True]["schedule"]]
     mc = m[True]["schedule"][0]["cron"]
-    ok = dc == "7 17 * * *" and mc == "0 20 1 * *"
-    return ("PASS" if ok else "FAIL", f"daily={dc} monthly={mc}")
+    # 2026-11-24 起改为多时段兜底：GitHub 免费 runner 排队过久会静默丢弃定时任务，
+    # 单/双时段只要都落空就整天不采。这里要求至少 3 段，且仍包含原 17:07 UTC 主跑。
+    ok = (len(dcs) >= 3 and "7 17 * * *" in dcs and mc == "0 20 1 * *")
+    return ("PASS" if ok else "FAIL",
+            f"daily={len(dcs)}段 {dcs} monthly={mc}")
 
 
 @check("A2", "调度", "schedule 触发时 inputs 为空可兜底",

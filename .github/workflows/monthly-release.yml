@@ -41,7 +41,7 @@ jobs:
           python-version: '3.x'
 
       - name: 安装依赖
-        run: pip install requests beautifulsoup4 lxml
+        run: pip install requests beautifulsoup4 lxml pyyaml
 
       - name: 发布前审计门禁（FAIL 即中止，不发版）
         run: |

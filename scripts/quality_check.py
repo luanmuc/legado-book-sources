@@ -133,6 +133,11 @@ def layer4_content(host):
             continue
         t = re.search(r"<title[^>]*>(.*?)</title>", html, re.S | re.I)
         title = (t.group(1) if t else "").strip()[:80]
+        # 域名停放/出售：比 WAF 更优先，停放壳常带 Cloudflare 外壳
+        low = html[:8000].lower()
+        if ('parklogic' in low or 'is for sale' in low or 'domain for sale' in low
+                or '域名出售' in html[:3000]):
+            return {"cls": "域名废弃", "title": title or "域名停放/出售"}
         if WAF_TITLE_RE.search(title):
             return {"cls": "WAF保留", "title": title}
         if DEAD_TITLE_RE.search(title):
@@ -225,8 +230,10 @@ def main():
     ap.add_argument("--workers", type=int, default=32)
     ap.add_argument("--recheck", action="store_true",
                     help="对初判死亡的项用 curl 直连复核（强烈建议开）")
+    # argparse 用 % 做 help 字符串的格式化，裸写 45% 会让 --help 直接抛
+    # ValueError: unsupported format character，必须转义成 45%%
     ap.add_argument("--breakthrough", action="store_true",
-                    help="对仍判不出的项做多 UA × 多路径突破（实测能救回 45%）")
+                    help="对仍判不出的项做多 UA × 多路径突破（实测能救回 45%%）")
     ap.add_argument("--report", default="raw/autocollect/tmp/quality_report.json")
     args = ap.parse_args()
 

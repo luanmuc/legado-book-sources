@@ -54,17 +54,24 @@ CONCURRENCY = int(os.environ.get('YCKCEO_SHOT_CONCURRENCY', '8'))
 SAFE = re.compile(r'[^a-z0-9.]')
 
 # ---- 死站指纹：命中即可判死，不需要再看图 ----
+# 2026-11-28 修：移除 redirecting / \.xyz$ 两条错判规则。
+#   - redirecting 是跳转中间态，站可能只是换域名，不能据此判死
+#   - .xyz 是通用顶级域，大量活小说站用它，按后缀判死等于凭域名猜
+# 换取更硬的判据：只有 title 明说「出售/停运/赌博/影视」才算，跨域交给下面的
+# REDIRECT_DEAD 按落地域名判（同族换域名不算死）。
 DEAD_TITLE = re.compile(
     r'for sale|出售中|域名出售|域名 - 域名|is registered at|'
     r'welcome to nginx|http server test page|welcome to openresty|'
-    r'读书业务关停|关停公告|redirecting|'
+    r'读书业务关停|关停公告|'
     r'国家反诈|必发|赌|彩票|'
     r'最新视频|影视|naked|瑟瑟|'
     r'hello, world|hello world|^login$|404 not found|400 bad request',
     re.I)
-DEAD_URL = re.compile(
-    r'\.xyz$|ur0q9o7t2uqxh10|wk8nakkhhlma1th|gegedangbook|'
-    r'vinniebags|thearticlebuzz|headlinelogic', re.I)
+# 落地域名命中这些才算变性：卖包站 / 资讯站 / 域名交易平台
+REDIRECT_DEAD = re.compile(
+    r'vinniebags|thearticlebuzz|headlinelogic|juming\.com|'
+    r'ur0q9o7t2uqxh10|wk8nakkhhlma1th|gegedangbook', re.I)
+DEAD_URL = REDIRECT_DEAD
 
 # ---- 小说站特征 ----
 NOVEL_TITLE = re.compile(
@@ -77,7 +84,19 @@ def is_api(u):
 
 
 def host_of(u):
-    return u.split('//')[-1].split('/')[0].split(':')[0].lower().replace('www.', '')
+    return (u or '').split('//')[-1].split('/')[0].split(':')[0].lower().replace('www.', '')
+
+
+def _cross_host(u1, u2):
+    """判断是否跨域。取注册域的前两段比较，忽略 www / 端口 / 路径。"""
+    h1, h2 = host_of(u1), host_of(u2)
+    if not h1 or not h2:
+        return False
+    if h1 == h2:
+        return False
+    # 同主域不同后缀（77shuku.la → 77shuku.info）或同名前缀（changduba→changduge）
+    # 都算跨域，但由 auto_verdict 归到 pending，不判死
+    return True
 
 
 def shot_path(idx, url):
@@ -89,7 +108,7 @@ async def capture(browser, sem, idx, url):
         url = 'https://' + url
     path = shot_path(idx, url)
     rec = {'idx': idx, 'url': url, 'shot': path, 'status': None, 'final_url': '',
-           'title': '', 'books': 0, 'links': 0, 'err': ''}
+           'title': '', 'books': 0, 'links': 0, 'err': '', 'parked': False}
     async with sem:
         ctx = None
         try:
@@ -106,6 +125,10 @@ async def capture(browser, sem, idx, url):
                 rec['books'] = len(re.findall(
                     r'href=["\'][^"\']*(?:/book/|/novel/|/read/|/txt/|/\d+_\d+/)', html, re.I))
                 rec['links'] = len(re.findall(r'>[^<>\s]{2,20}</a>', html))
+                # 域名停放/出售是硬证据：parklogic 停放壳的字节数全网一致（~5.5KB）
+                low = html[:8000].lower()
+                rec['parked'] = ('parklogic' in low or 'is for sale' in low
+                                 or '域名出售' in html[:3000] or 'domain for sale' in low)
                 await page.screenshot(path=path, full_page=False)
             except Exception as e:
                 rec['err'] = type(e).__name__
@@ -129,6 +152,8 @@ async def capture(browser, sem, idx, url):
 def auto_verdict(r):
     """只判有硬证据的两类；其余交给人工，不做猜测性删除。"""
     t = (r.get('title') or '').strip()
+    if r.get('parked'):
+        return 'dead', '域名停放/出售（ParkLogic 等停放壳，站已无内容）'
     if DEAD_TITLE.search(t) or DEAD_URL.search(r['url']) or DEAD_URL.search(r.get('final_url') or ''):
         return 'dead', f'死站指纹：{t[:30] or host_of(r["url"])}'
     if r['books'] >= 3:
@@ -139,6 +164,10 @@ def auto_verdict(r):
         return 'keep', 'API 接口域名（首页空属正常）'
     if r['status'] in (401, 403, 429) or (r['status'] or 0) >= 500:
         return 'keep', f'反爬/网关 {r["status"]}，不能判死'
+    # 跨域但落地域名不在变性名单 → 大概率是同站换域名（77shuku.la→.info、
+    # changduba→changduge 这类），仍是小说站，只交人工确认，绝不能判死
+    if _cross_host(r.get('url'), r.get('final_url')):
+        return 'pending', f'跳到 {host_of(r.get("final_url") or "")}（疑似同站换域名，需人工确认）'
     if r['status'] is None or r['err']:
         return 'pending', f'打不开（{r["err"] or "no status"}），无死站证据'
     return 'pending', f'有响应但认不出：{t[:26]}'

@@ -53,7 +53,7 @@ jobs:
           python-version: '3.x'
 
       - name: 安装依赖
-        run: pip install requests beautifulsoup4 lxml
+        run: pip install requests beautifulsoup4 lxml pyyaml
 
       - name: 今天是否已采过（双 cron 幂等守卫）
         id: guard
@@ -117,7 +117,10 @@ jobs:
         if: always()
         continue-on-error: true
         run: |
-          python3 scripts/audit_pipeline.py || echo "::warning::审计有 FAIL 项，详见上方输出（不阻断每日采集，发布前会强制拦截）"
+          python3 scripts/audit_pipeline.py; RC=$?
+          if [ $RC -ne 0 ]; then
+            echo "::error::审计未通过（FAIL=${RC}），详见上方输出。不阻断每日采集，但发布前会强制拦截"
+          fi
 
       - name: 当天增量并入中间层（只新增，不复活已淘汰源）
         if: steps.guard.outputs.skip != 'true' && steps.collect.outcome == 'success'
