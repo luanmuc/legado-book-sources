@@ -1,8 +1,8 @@
 {
-  "checked": 40,
-  "alive": 11,
-  "zombie": 10,
-  "unknown": 19,
+  "checked": 14,
+  "alive": 4,
+  "zombie": 2,
+  "unknown": 8,
   "dropped": 0,
   "dropped_items": []
 }

@@ -1,55 +1,25 @@
 {
   "gate": "health",
-  "input": 2218,
+  "input": 916,
   "checked": 120,
-  "reachable": 96,
-  "with_sitemap": 37,
-  "hard_zombie": 7,
+  "reachable": 27,
+  "with_sitemap": 11,
+  "hard_zombie": 2,
   "template_dates": [],
-  "dropped": 7,
-  "output": 2211,
+  "dropped": 2,
+  "output": 914,
   "dropped_items": [
     {
-      "name": "盐选文库",
-      "url": "https://www.yanxuanwk.com",
-      "lastmod": "2026-02-13",
-      "days": 300
+      "name": "📥 免费小说",
+      "url": "http://www.freexiaoshuo.com",
+      "lastmod": "2022-07-20",
+      "days": 1605
     },
     {
-      "name": "看小说网",
-      "url": "https://www.kanxiaoshuo.org",
-      "lastmod": "2025-11-01",
-      "days": 404
-    },
-    {
-      "name": "📂⚡福书网吧",
-      "url": "https://m.fushuw.org",
-      "lastmod": "2025-09-02",
-      "days": 464
-    },
-    {
-      "name": "🏛读书网",
-      "url": "https://www.dushu.com",
-      "lastmod": "2025-06-09",
-      "days": 549
-    },
-    {
-      "name": "🏛文学360",
-      "url": "https://www.wenxue360.com",
-      "lastmod": "2010-09-10",
-      "days": 5935
-    },
-    {
-      "name": "落霞小说",
-      "url": "https://luoxiadushu.com",
-      "lastmod": "2024-03-17",
-      "days": 998
-    },
-    {
-      "name": "📂梦想书城",
-      "url": "https://imengxiang.cn",
-      "lastmod": "2016-04-20",
-      "days": 3886
+      "name": "👍 笔趣阁",
+      "url": "http://www.biquge001.com",
+      "lastmod": "2024-12-12",
+      "days": 729
     }
   ]
 }
