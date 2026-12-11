@@ -1,0 +1,52 @@
+[
+ {
+  "url": "http://m.iquanben.net/",
+  "name": "全本小说",
+  "reason": "域名废弃/出售（本轮体检）"
+ },
+ {
+  "url": "https://www.zhuishubox.com",
+  "name": "👍 追书帮",
+  "reason": "域名废弃/出售（本轮体检）"
+ },
+ {
+  "url": "https://www.luoqiu.cc/",
+  "name": "落秋中文",
+  "reason": "域名废弃/出售（本轮体检）"
+ },
+ {
+  "url": "http://www.22mt.net/",
+  "name": "📂⚡墨坛文学",
+  "reason": "域名废弃/出售（本轮体检）"
+ },
+ {
+  "url": "https://www.qbtr.me/",
+  "name": "👍全本同人",
+  "reason": "域名废弃/出售（本轮体检）"
+ },
+ {
+  "url": "歪歪斜斜的字眼里，满篇都是吃人二字-----鲁迅",
+  "name": "👔 疯情书库",
+  "reason": "URL 本身就是坏字符串（书名混进域名）"
+ },
+ {
+  "url": "https://jw.laikan.com",
+  "name": "锦文小说网",
+  "reason": "浏览器实测死站：锦文小说网-好看的女频言情小说网站，言情，无cp"
+ },
+ {
+  "url": "http://baitxt.com",
+  "name": "百书阁小说网",
+  "reason": "域名废弃/出售（本轮体检）"
+ },
+ {
+  "url": "http://m.scamssm.com/",
+  "name": "广安中文网",
+  "reason": "域名废弃/出售（本轮体检）"
+ },
+ {
+  "url": "https://www.bimoks.com/",
+  "name": "笔墨看书网",
+  "reason": "黑名单 host 残留（推送前被 cron 收回）"
+ }
+]

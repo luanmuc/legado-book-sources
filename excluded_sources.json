@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-12",
  "note": "已剔除的书源黑名单，防止从合集里被重新收进中间层。scope=host 仅用于整站无关的站（PPT/网盘/档案馆/社交/音乐播客/有声/空壳）；scope=url 用于僵尸站，只拦被确认死掉的那条规则，不误伤同站其他规则。大厂与成人段可留的漫画/影视站不在此列。",
  "hosts": [
   "5sing.kugou.com",
@@ -125,7 +125,14 @@
   "www.78tdzj.com",
   "m.4gxs.cc",
   "api.pigqq.com",
-  "xs.pigqq.com"
+  "xs.pigqq.com",
+  "iquanben.net",
+  "zhuishubox.com",
+  "luoqiu.cc",
+  "22mt.net",
+  "baitxt.com",
+  "scamssm.com",
+  "歪歪斜斜的字眼里，满篇都是吃人二字-----鲁迅"
  ],
  "items": [
   {
@@ -2670,6 +2677,70 @@
    "reason": "用户点验判定不可用（A/B档：404或空白页）",
    "date": "2026-12-05",
    "batch": "用户判定",
+   "scope": "host"
+  },
+  {
+   "name": "全本小说",
+   "url": "http://m.iquanben.net",
+   "reason": "URL 本身是坏字符串（书名混进域名）",
+   "date": "2026-12-12",
+   "batch": "硬证据死站",
+   "scope": "host"
+  },
+  {
+   "name": "👍 追书帮",
+   "url": "https://www.zhuishubox.com",
+   "reason": "域名废弃（连不上）",
+   "date": "2026-12-12",
+   "batch": "硬证据死站",
+   "scope": "host"
+  },
+  {
+   "name": "落秋中文",
+   "url": "https://www.luoqiu.cc",
+   "reason": "URL 本身是坏字符串（书名混进域名）",
+   "date": "2026-12-12",
+   "batch": "硬证据死站",
+   "scope": "host"
+  },
+  {
+   "name": "📂⚡墨坛文学",
+   "url": "http://www.22mt.net",
+   "reason": "URL 本身是坏字符串（书名混进域名）",
+   "date": "2026-12-12",
+   "batch": "硬证据死站",
+   "scope": "host"
+  },
+  {
+   "name": "👍全本同人",
+   "url": "https://www.qbtr.me",
+   "reason": "URL 本身是坏字符串（书名混进域名）",
+   "date": "2026-12-12",
+   "batch": "硬证据死站",
+   "scope": "host"
+  },
+  {
+   "name": "百书阁小说网",
+   "url": "http://baitxt.com",
+   "reason": "域名出售（is for sale / 4.cn）",
+   "date": "2026-12-12",
+   "batch": "硬证据死站",
+   "scope": "host"
+  },
+  {
+   "name": "广安中文网",
+   "url": "http://m.scamssm.com",
+   "reason": "URL 本身是坏字符串（书名混进域名）",
+   "date": "2026-12-12",
+   "batch": "硬证据死站",
+   "scope": "host"
+  },
+  {
+   "name": "👔 疯情书库",
+   "url": "歪歪斜斜的字眼里，满篇都是吃人二字-----鲁迅",
+   "reason": "URL 本身是坏字符串（书名混进域名）",
+   "date": "2026-12-12",
+   "batch": "硬证据死站",
    "scope": "host"
   }
  ]

@@ -61,10 +61,11 @@ SAFE = re.compile(r'[^a-z0-9.]')
 # REDIRECT_DEAD 按落地域名判（同族换域名不算死）。
 DEAD_TITLE = re.compile(
     r'for sale|出售中|域名出售|域名 - 域名|is registered at|'
+    r'聚名网|域名抢注|老域名买卖|'
     r'welcome to nginx|http server test page|welcome to openresty|'
     r'读书业务关停|关停公告|'
-    r'国家反诈|必发|赌|彩票|'
-    r'最新视频|影视|naked|瑟瑟|'
+    r'国家反诈|必发|赌博|博彩|彩票|'
+    r'影视大全|影视资源|免费影视|在线影院|影视网站|最新视频|naked|瑟瑟|'
     r'hello, world|hello world|^login$|404 not found|400 bad request',
     re.I)
 # 落地域名命中这些才算变性：卖包站 / 资讯站 / 域名交易平台
@@ -154,10 +155,13 @@ def auto_verdict(r):
     t = (r.get('title') or '').strip()
     if r.get('parked'):
         return 'dead', '域名停放/出售（ParkLogic 等停放壳，站已无内容）'
-    if DEAD_TITLE.search(t) or DEAD_URL.search(r['url']) or DEAD_URL.search(r.get('final_url') or ''):
-        return 'dead', f'死站指纹：{t[:30] or host_of(r["url"])}'
+    # 实测书链是最硬的正向证据，必须排在 title 关键词之前。
+    # 2026-12-12 教训：jw.laikan.com 标题含「影视、出版」分类词，
+    # 被 DEAD_TITLE 的 `影视` 误判死，实际页面 96 个书链。
     if r['books'] >= 3:
         return 'novel', f'实测 {r["books"]} 个书链'
+    if DEAD_TITLE.search(t) or DEAD_URL.search(r['url']) or DEAD_URL.search(r.get('final_url') or ''):
+        return 'dead', f'死站指纹：{t[:30] or host_of(r["url"])}'
     if NOVEL_TITLE.search(t) and not DEAD_TITLE.search(t):
         return 'novel', 'title 即小说网'
     if is_api(r['url']):

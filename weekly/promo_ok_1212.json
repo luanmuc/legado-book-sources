@@ -1,0 +1,1474 @@
+[
+  {
+    "url": "http://www.jjwxc.net/",
+    "name": "晋江[网页]",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[重生] 解析成功 matched=1 样例=[('閲嶇敓涔嬭繙绂昏捣鐐圭敺', '')] | 发现[ok]入口[强强]解析成功 样例=[('",
+    "group": "正版"
+  },
+  {
+    "url": "http://wap.washuwx.org",
+    "name": "凡人小说",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[临安不夜侯] 解析成功 matched=50 样例=[('', '/book/278105.html'), ('', '/book/2813",
+    "group": "通常书源,快速书源"
+  },
+  {
+    "url": "http://www.8biquge.com",
+    "name": "⚡📂笔趣阁",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[寒武再临] 解析成功 matched=1 样例=[('[科幻]寒武再临：末世夫妻囤货求生！', '/84/84033/')] | 发现[No",
+    "group": "快速书源 ⚡,通常书源 📂"
+  },
+  {
+    "url": "http://m.tiandizw.com",
+    "name": "天地中文",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[废物的我被系统拯救了] 解析成功 matched=1 样例=[('废物的我被系统拯救了', 'http://www.tiandizw.com",
+    "group": "穿越"
+  },
+  {
+    "url": "http://m.2kk.la",
+    "name": "爱看小说",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[重生] 解析成功 matched=100 样例=[('召唤墓园', '/ks3227/'), ('都市大亨', '/ks3510/')] |",
+    "group": "小说"
+  },
+  {
+    "url": "https://www.bilixs.com",
+    "name": "哔哩小说",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[blocked]搜索规则依赖脚本/JSONPath（静态无法解析，不判失效） | 发现[ok]入口[人气榜]解析成功 样例=[('着迷', '/novel",
+    "group": "综合"
+  },
+  {
+    "url": "https://ubook.reader.qq.com/",
+    "name": "🎉QQ阅读",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[龙藏] 解析成功 matched=20 样例=[('龙藏', ''), ('一人之下：隐麟藏龙', '')] | 发现[blocked]3 ",
+    "group": "小说"
+  },
+  {
+    "url": "https://book.qq.com/",
+    "name": "🏷QQ阅读",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[bad]3 个关键词均解析不出书籍 [天下]bad:解析不出书籍 matched=0 | [我的]bad:解析不出书籍 matched=0 | [重生]b",
+    "group": "正版书源 🏷"
+  },
+  {
+    "url": "http://www.dongtanxs.com",
+    "name": "📂东滩小说",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[重生] 解析成功 matched=50 样例=[('都市之仙尊重生', '/dong3355/'), ('魔鬼侦查局', '/dong774",
+    "group": "通常书源 📂,快速书源 ⚡"
+  },
+  {
+    "url": "http://www.tiandizw.com",
+    "name": "📂天地中文",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[我的] 解析成功 matched=20 样例=[('刀子： 我的 抗战从八佰开始', 'http://www.tiandizw.com/ne",
+    "group": "通常书源 📂,快速书源 ⚡"
+  },
+  {
+    "url": "https://m.xxsy.net",
+    "name": "🏷潇湘书院",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[簪星] 解析成功 matched=20 样例=[('簪星', ''), ('重生之女将星', '')] | 发现[bad]3 个入口用规则全",
+    "group": "正版书源 🏷"
+  },
+  {
+    "url": "https://www.dbxsd.com",
+    "name": "⚡📂独步小说",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[天下] 解析成功 matched=254 样例=[('《天下第九》', '/book/p184/'), ('《[综武侠]没有人相信我是天下第",
+    "group": "快速书源 ⚡,通常书源 📂,组1"
+  },
+  {
+    "url": "https://sudugu520.com",
+    "name": "速读谷",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[天下] 解析成功 matched=10 样例=[('九君齐天', '/539/'), ('我沟通未来，杀穿这个末世！', '/310/')]",
+    "group": "速读谷"
+  },
+  {
+    "url": "http://www.xheiyan.org",
+    "name": "⚡📂黑岩阅读",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[我的美女总裁老婆] 解析成功 matched=100 样例=[('我的美女总裁老婆', '/wodemeinvzongcailaopo12/",
+    "group": "快速书源 ⚡,通常书源 📂"
+  },
+  {
+    "url": "https://www.dbxsn.com",
+    "name": "📂独步小说",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[天下] 解析成功 matched=254 样例=[('《天下第九》', '/book/p184/'), ('《[综武侠]没有人相信我是天下第",
+    "group": "快速书源 ⚡,通常书源 📂,组1"
+  },
+  {
+    "url": "http://m.iwyx.net/",
+    "name": "📂屋檐下文学网",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 400 | [我的]block",
+    "group": "通常书源 📂"
+  },
+  {
+    "url": "https://www.cdngwc.cc",
+    "name": "🔞🎨禁漫天堂API",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "成人源宽松校验通过（可用规则: 正文/目录/搜索/发现）",
+    "group": "成人书源"
+  },
+  {
+    "url": "https://chuangshi.qq.com",
+    "name": "创世中文网",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[天下] 解析成功 matched=20 样例=[('武侠之我有辅助器', '//chuangshi.qq.com/detail/237838",
+    "group": "小说"
+  },
+  {
+    "url": "https://www.dbxsz.com/",
+    "name": "📂独步小说",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[天下] 解析成功 matched=254 样例=[('《天下第九》', '/book/p184/'), ('《[综武侠]没有人相信我是天下第",
+    "group": "通常书源 📂,快速书源 ⚡,组1"
+  },
+  {
+    "url": "http://www.xbiquwk.com/",
+    "name": "⚡📂笔尖中文",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[bad]3 个关键词均解析不出书籍 [天下]bad:解析不出书籍 matched=0 | [我的]bad:解析不出书籍 matched=0 | [重生]b",
+    "group": "快速书源 ⚡,通常书源 📂"
+  },
+  {
+    "url": "http://wap.ddsk.org/",
+    "name": "顶点中文",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[我的] 解析成功 matched=50 样例=[('', '/271_271705/all.html'), ('', '/28_28351/",
+    "group": "书源9号"
+  },
+  {
+    "url": "http://www.mayiwsk.info",
+    "name": "⚡📂蚂蚁文学",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[天下] 解析成功 matched=50 样例=[('天下', '/9_9292/'), ('天下臣', '/57_57392/')] | 发",
+    "group": "快速书源 ⚡,通常书源 📂"
+  },
+  {
+    "url": "http://m.ixsw.cc",
+    "name": "爱看小说",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[剑来] POST空→GET回退成功 matched=100 样例=[('剑来', '/ks2984/'), ('剑来大纲', '/ks406",
+    "group": "校验可用"
+  },
+  {
+    "url": "http://www.paoshu9.net",
+    "name": "📂泡书吧",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[我的] 解析成功 matched=50 样例=[('末日成神：我的我的我的都是我的异能', 'http://www.paoshu9.net/",
+    "group": "通常书源 📂"
+  },
+  {
+    "url": "http://www.mcxs.la",
+    "name": "📂梦书中文",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[天下] 解析成功 matched=101 样例=[('天下', '/79_79538/'), ('雄兵天下', '/98_98010/')]",
+    "group": "通常书源 📂,快速书源 ⚡"
+  },
+  {
+    "url": "http://wap.ddsk.la",
+    "name": "顶点中文",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[重生] 解析成功 matched=50 样例=[('窃国', '/167_167057/all.html'), ('武侠之侠行都市', '/",
+    "group": "小说·全本 📚"
+  },
+  {
+    "url": "http://www.yetianlian.la",
+    "name": "夜天连看🎃",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[我的] 解析成功 matched=50 样例=[('末日成神：我的我的我的都是我的异能', '/yt139562/'), ('我的战场我的连",
+    "group": "🌹已检26.10.15"
+  },
+  {
+    "url": "http://m.xinbqg.com",
+    "name": "新百强小说",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[天下] 解析成功 matched=100 样例=[('天下', '/6_6839/'), ('腐蚀天下', '/39_39387/')] |",
+    "group": ""
+  },
+  {
+    "url": "http://wap.qiqixs.la/",
+    "name": "📂平板电子网",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[我的] 解析成功 matched=100 样例=[('', '/241973/'), ('', '/77927/')] | 发现[None]",
+    "group": "通常书源 📂"
+  },
+  {
+    "url": "http://wujiwx.info",
+    "name": "⚡📂无极小说",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[我的] 解析成功 matched=50 样例=[('末日成神：我的我的我的都是我的异能', '/188_188522/'), ('我的战场我",
+    "group": "快速书源 ⚡,通常书源 📂"
+  },
+  {
+    "url": "https://www.187xs.com",
+    "name": "📂温柔小说",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[bad]3 个关键词均解析不出书籍 [天下]bad:解析不出书籍 matched=0 | [我的]bad:解析不出书籍 matched=0 | [重生]b",
+    "group": "通常书源 📂"
+  },
+  {
+    "url": "http://www.wangshuwx.com",
+    "name": "📂八一中文",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[天下] 解析成功 matched=50 样例=[('天下', 'http://www.wangshuwx.com/40_40865/'), ",
+    "group": "通常书源 📂,快速书源 ⚡"
+  },
+  {
+    "url": "http://www.xinbqg.com/",
+    "name": "笔趣阁子（优+）",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:解析到 4 条但 URL 均不匹配 bo",
+    "group": "小说 书源"
+  },
+  {
+    "url": "https://www.xs177.com",
+    "name": "❤️小说77🎃",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[bad]3 个关键词均解析不出书籍 [天下]bad:解析不出书籍 matched=0 | [我的]bad:解析不出书籍 matched=0 | [重生]b",
+    "group": "2026年11月07日搜索校验"
+  },
+  {
+    "url": "http://wap.aixszw.net",
+    "name": "⚡📂星空小说",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[重生] 解析成功 matched=50 样例=[('[其他类型] 宠妻，婚然天成(小妖重生)', '/book/6566.html'), (",
+    "group": "快速书源 ⚡,通常书源 📂"
+  },
+  {
+    "url": "https://www.caowuxs.com/",
+    "name": "📂草屋小说",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[bad]3 个关键词均解析不出书籍 [天下]bad:解析不出书籍 matched=0 | [我的]bad:解析不出书籍 matched=0 | [重生]b",
+    "group": "通常书源 📂"
+  },
+  {
+    "url": "http://www.xuanyge.net/",
+    "name": "玄幻阁",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[天下] 解析成功 matched=100 样例=[('天下', 'http://www.xuanhuange.info/files/arti",
+    "group": "2026年11月07日搜索校验"
+  },
+  {
+    "url": "http://wap.ujxsw.org/",
+    "name": "悠久小说（优+）",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[我的] 解析成功 matched=50 样例=[('末日成神：我的我的我的都是我的异能', '/book/118769/'), ('我的红警",
+    "group": "小说 书源"
+  },
+  {
+    "url": "http://m.95dushu.com",
+    "name": "🎃九五小说🎃#2",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[我的] 解析成功 matched=100 样例=[('末日成神：我的我的我的都是我的异能', '/221/221605/'), ('我的部队",
+    "group": ""
+  },
+  {
+    "url": "http://www.pfwx.com/",
+    "name": "平凡文学",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[重生] 解析成功 matched=100 样例=[('鬼公子的青天明月', 'http://www.pksge.la/guigongzide",
+    "group": "临时"
+  },
+  {
+    "url": "http://www.95dushu.net",
+    "name": "九五书包🎃#2",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[我的] 解析成功 matched=100 样例=[('末日成神：我的我的我的都是我的异能', 'http://www.95dushu.inf",
+    "group": "小说·全本 📚"
+  },
+  {
+    "url": "http://wap.imayitxt.com",
+    "name": "蚂蚁阅读（优）",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[天下] 解析成功 matched=100 样例=[('天下', ''), ('天下剑宗', '')] | 发现[ok]入口[点  击  榜]",
+    "group": "A组"
+  },
+  {
+    "url": "http://www.bbiquge8.net/",
+    "name": "⚡📂笔趣阁",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[天下] 解析成功 matched=50 样例=[('天下', '/book/59524/'), ('芥子天下', '/book/37204/",
+    "group": "快速书源 ⚡,通常书源 📂"
+  },
+  {
+    "url": "http://www.balingtxt.com",
+    "name": "八零电子",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[重生] 解析成功 matched=100 样例=[('《轮回至仙》TXT下载', 'http://www.80ge.info/txtxz/1",
+    "group": "📁综合其他"
+  },
+  {
+    "url": "http://m.kk169.com/",
+    "name": "穿越小说（也行）",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[我的] 解析成功 matched=100 样例=[('末日成神：我的我的我的都是我的异能', '/html/812628/asc-1/'),",
+    "group": "穿越"
+  },
+  {
+    "url": "http://www.pksge.la",
+    "name": "平凡文学",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[天下] 解析成功 matched=100 样例=[('天下', 'http://www.pksge.la/tianxia/'), ('建文天",
+    "group": "小说"
+  },
+  {
+    "url": "http://wap.xshuquge.net",
+    "name": "书趣阁",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[bad]1 个关键词均解析不出书籍 [我的]bad:解析不出书籍 matched=0 | 发现[ok]入口[玄幻魔法]解析成功 样例=[('无敌剑道', ",
+    "group": "小说·全本 📚"
+  },
+  {
+    "url": "http://www.gdbzkz.org",
+    "name": "鬼吹小说",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[重生] 解析成功 matched=1 样例=[('繁尘锦', '/fanchenjin/')] | 发现[ok]入口[玄幻小说]解析成功 样",
+    "group": "小说·全本 📚"
+  },
+  {
+    "url": "http://www.xtangsanshu.info",
+    "name": "⚡📂️唐三中文",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[重生] 解析成功 matched=100 样例=[('窃国', '/qieguo1/'), ('树世纪', '/shushiji/')] |",
+    "group": "快速书源 ⚡,通常书源 📂"
+  },
+  {
+    "url": "http://www.cxzz958.com",
+    "name": "鬼吹灯◎辞晨◎",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[我的] 解析成功 matched=100 样例=[('末日成神：我的我的我的都是我的异能', '/morichengshenwodewode",
+    "group": "小说·全本 📚"
+  },
+  {
+    "url": "http://wap.mhtxs.info/",
+    "name": "棉花糖网",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[重生] 解析成功 matched=50 样例=[('天元珠', '/153796/'), ('刀道神魔', '/161114/')] | 发",
+    "group": ""
+  },
+  {
+    "url": "http://www.xtangsanshu.com",
+    "name": "唐三中文",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[重生] 解析成功 matched=100 样例=[('窃国', '/qieguo1/'), ('树世纪', '/shushiji/')] |",
+    "group": "2026年11月07日搜索校验"
+  },
+  {
+    "url": "http://www.siluwu.com",
+    "name": "思路客",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[我的] 解析成功 matched=100 样例=[('末日成神：我的我的我的都是我的异能', '/0/292/292768/'), ('我的",
+    "group": "临时"
+  },
+  {
+    "url": "http://www.heiyan.info",
+    "name": "黑炎小说",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[天下] 解析成功 matched=100 样例=[('天下', '/tianxia/'), ('征战天下', '/zhengzhantian",
+    "group": ""
+  },
+  {
+    "url": "http://www.gashuw.com/",
+    "name": "歌书网吧（优）",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[我的] 解析成功 matched=50 样例=[('末日成神：我的我的我的都是我的异能', 'http://www.gashuw.net/t",
+    "group": "小说 书源"
+  },
+  {
+    "url": "http://wap.80zw.la/",
+    "name": "八零小说（优++）",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[重生] POST空→GET回退成功 matched=100 样例=[('轮回至仙', '/152419/'), ('魔鬼侦查局', '/16",
+    "group": "小说 书源"
+  },
+  {
+    "url": "http://www.heiyan.org",
+    "name": "❤️黑岩org🎃",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[我的] 解析成功 matched=100 样例=[('末日成神：我的我的我的都是我的异能', '/morichengshenwodewode",
+    "group": "2026年11月07日搜索校验"
+  },
+  {
+    "url": "http://www.changduba.com",
+    "name": "55读书网",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[天下] 解析成功 matched=50 样例=[('天下之傲视天下', 'http://www.changduge.com/books/18",
+    "group": "2026年11月07日搜索校验"
+  },
+  {
+    "url": "http://www.xheiyan.info",
+    "name": "黑岩阅读🎃",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[我的美女总裁老婆] 解析成功 matched=100 样例=[('我的美女总裁老婆', '/wodemeinvzongcailaopo12/",
+    "group": "2026年11月07日搜索校验"
+  },
+  {
+    "url": "http://www.xbotaodz.com",
+    "name": "快眼看书（优+）",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[我的] 解析成功 matched=100 样例=[('我的都是我的', '/106386.html'), ('末日成神：我的我的我的都是我的",
+    "group": "小说 书源"
+  },
+  {
+    "url": "http://www.tycqzw.net",
+    "name": "天域小说️（优+）",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[重生] 解析成功 matched=100 样例=[('武侠之侠行都市', 'http://www.tycqzw.info/17_17845/",
+    "group": "小说 书源"
+  },
+  {
+    "url": "http://www.imayitxt.com",
+    "name": "蚂蚁阅读",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[重生] 解析成功 matched=100 样例=[('都市大亨', 'http://www.mayitxt.info/book/33810.",
+    "group": "小说·全本 📚"
+  },
+  {
+    "url": "http://www.ddxsku.com",
+    "name": "顶点小说",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[天下] 解析成功 matched=100 样例=[('天下', '/files/article/html/18/18912/index.ht",
+    "group": "穿越"
+  },
+  {
+    "url": "http://m.xbiqusa.info/",
+    "name": "笔趣阁[xbiqusa]",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[天下] 解析成功 matched=50 样例=[('天下', ''), ('妖怪天下', '')] | 发现[None]无发现页配置",
+    "group": "穿越,刘皇叔"
+  },
+  {
+    "url": "http://m.bequ6.org",
+    "name": "必去吧楼",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[重生] 解析成功 matched=100 样例=[('窃国', '/57/57035/'), ('轮回至仙', '/98/98411/')]",
+    "group": "临时"
+  },
+  {
+    "url": "http://www.pan5.net",
+    "name": "🎉 梦幻小说",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[重生] 解析成功 matched=50 样例=[('树世纪', '/xs/227039.html'), ('鬼公子的青天明月', '/xs/",
+    "group": "书源12"
+  },
+  {
+    "url": "http://www.muxs.net",
+    "name": "🚬 木小说",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "成人源宽松校验通过（可用规则: 正文/目录/搜索/发现）",
+    "group": "成人书源"
+  },
+  {
+    "url": "http://www.shuqusk.net",
+    "name": "思路客",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[重生] 解析成功 matched=100 样例=[('窃国', '/0/189/189303/'), ('繁尘锦', '/0/199/199",
+    "group": "通常书源,快速书源"
+  },
+  {
+    "url": "https://heiliaozyapi.com",
+    "name": "🔞黑料资源站",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "成人源宽松校验通过（可用规则: 正文/目录/搜索/发现）",
+    "group": "成人书源"
+  },
+  {
+    "url": "http://www.paoshu9.com",
+    "name": "📂泡书吧",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[重生] 解析成功 matched=50 样例=[('都市大亨', 'http://www.paoshu9.net/9_9010/'), ('",
+    "group": "通常书源 📂"
+  },
+  {
+    "url": "https://ckzy.me",
+    "name": "🔞CK资源",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "成人源宽松校验通过（可用规则: 正文/目录/搜索/发现）",
+    "group": "成人书源"
+  },
+  {
+    "url": "http://wap.shenshuwx.com",
+    "name": "神书网",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[bad]1 个关键词均解析不出书籍 [剑来]bad:解析不出书籍 matched=0 | 发现[ok]入口[玄幻小说]解析成功 样例=[('合欢宗修丹道，",
+    "group": "校验可用"
+  },
+  {
+    "url": "https://apiyutu.com",
+    "name": "🔞玉兔资源",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "成人源宽松校验通过（可用规则: 正文/目录/搜索/发现）",
+    "group": "成人书源"
+  },
+  {
+    "url": "http://m.iyruan.info",
+    "name": "⚡📂亿软小说",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:解析到 5 条但 URL 均不匹配 bo",
+    "group": "通常书源 📂,快速书源 ⚡"
+  },
+  {
+    "url": "http://www.minguoqiren.net/",
+    "name": "民国奇人",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[重生] 解析成功 matched=50 样例=[('窃国', '/xs/21295/'), ('天元珠', '/xs/49165/')] |",
+    "group": "小说"
+  },
+  {
+    "url": "https://apilsbzy1.com",
+    "name": "🔞老色逼资源",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "成人源宽松校验通过（可用规则: 正文/目录/搜索/发现）",
+    "group": "成人书源"
+  },
+  {
+    "url": "https://jable02.net",
+    "name": "Jable🔞",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "成人源宽松校验通过（可用规则: 正文/目录/搜索/发现）",
+    "group": "成人书源"
+  },
+  {
+    "url": "http://www.xbiquzw.net",
+    "name": "✈ 新笔趣阁",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[我的] 解析成功 matched=50 样例=[('末日成神：我的我的我的都是我的异能', '/184_184150/'), ('我的天空我",
+    "group": ""
+  },
+  {
+    "url": "http://www.tcmaoxin.org",
+    "name": "茂鑫小说",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[天下] 解析成功 matched=50 样例=[('天下', '/yuedu/13/13893/'), ('龙游天下之龙御天下', '/yu",
+    "group": "2026年11月07日搜索校验"
+  },
+  {
+    "url": "https://www.bengben.com",
+    "name": "🔞耽美小说网",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "成人源宽松校验通过（可用规则: 正文/目录/搜索/发现）",
+    "group": "成人书源"
+  },
+  {
+    "url": "https://www.geged.org",
+    "name": "🦋 格格党",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 404 | [我的]block",
+    "group": "Push99的AI助手"
+  },
+  {
+    "url": "http://www.xdoupocangqiong.org",
+    "name": "斗破苍穹",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[重生] 解析成功 matched=19 样例=[('风流三国', '/115006/'), ('鬼公子的青天明月', '/131488/')",
+    "group": "通常书源,快速书源"
+  },
+  {
+    "url": "http://wap.biquger.com",
+    "name": "👍 笔趣阁儿",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:请求异常 ReadTimeout | [",
+    "group": "临时"
+  },
+  {
+    "url": "http://www.qunxs.com",
+    "name": "群小说网-v1",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 1 个）[斗破苍穹]blocked:HTTP 404 | 发现[ok]入",
+    "group": "群小说网"
+  },
+  {
+    "url": "http://www.xbiqukun.com",
+    "name": "笔bswtan",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:解析到 5 条但 URL 均不匹配 bo",
+    "group": "花火"
+  },
+  {
+    "url": "http://m.yunxs.info",
+    "name": "云中书库",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[高天之上] 解析成功 matched=50 样例=[('高天之上', '/gaotianzhishang/'), ('天城之上', '/ti",
+    "group": "校验可用"
+  },
+  {
+    "url": "https://m.maolin.cc",
+    "name": "🦋 茂林小说",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 404 | [我的]block",
+    "group": "Push99的AI助手"
+  },
+  {
+    "url": "http://www.zzs5.com",
+    "name": "猪猪书网🎃",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[我的] 解析成功 matched=56 样例=[('末日成神：我的我的我的都是我的异能', 'http://www.zzs5.net/boo",
+    "group": "A组"
+  },
+  {
+    "url": "http://m.xhytd.com",
+    "name": "黄易小说",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[我的] 解析成功 matched=100 样例=[('末日成神：我的我的我的都是我的异能', '/168/168181/'), ('我的战场",
+    "group": "刘皇叔"
+  },
+  {
+    "url": "https://m.aijjxs.com",
+    "name": "久久小说",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[bad]3 个关键词均解析不出书籍 [天下]bad:解析不出书籍 matched=0 | [我的]bad:解析不出书籍 matched=0 | [重生]b",
+    "group": "花火"
+  },
+  {
+    "url": "http://www.yinyangdailiren.org",
+    "name": "阴阳代理人🎃",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[重生] 解析成功 matched=50 样例=[('繁尘锦', '/fanchenjin/'), ('窃国', '/qieguo1/')] ",
+    "group": "💎优质聚合"
+  },
+  {
+    "url": "https://www.yunshuzhai.com",
+    "name": "云书斋",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:解析到 5 条但 URL 均不匹配 bo",
+    "group": "花火"
+  },
+  {
+    "url": "https://www.jnsxs.com",
+    "name": "吉内斯小说",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[我的] 解析成功 matched=100 样例=[('【付费首发】《 我的 家人都被玛丽苏攻略了》徐暮云时堰', '/info/89136.",
+    "group": "花火"
+  },
+  {
+    "url": "http://www.mhtwx.la",
+    "name": "花糖小说",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[我的] 解析成功 matched=50 样例=[('末日成神：我的我的我的都是我的异能', 'http://www.mhtxs.info/2",
+    "group": "-(02)📚普通"
+  },
+  {
+    "url": "https://www.shuhuangxs.com",
+    "name": "⚡📂书荒小说",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[bad]3 个关键词均解析不出书籍 [天下]bad:解析不出书籍 matched=0 | [我的]bad:解析不出书籍 matched=0 | [重生]b",
+    "group": "小说·全本 📚"
+  },
+  {
+    "url": "http://www.biquw.info",
+    "name": "笔趣网吧",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:请求异常 ReadTimeout | [",
+    "group": "小说·全本 📚"
+  },
+  {
+    "url": "http://www.weilaitianwang.org/",
+    "name": "💗未来天王",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[bad]1 个关键词均解析不出书籍 [失落文明]bad:解析不出书籍 matched=0 | 发现[ok]入口[最近更新]解析成功 样例=[('谍战：代号",
+    "group": "小说"
+  },
+  {
+    "url": "http://m.duwanjuan.info",
+    "name": "读万卷🎃#3",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 1 个）[剑来]blocked:解析到 5 条但 URL 均不匹配 bo",
+    "group": "书源8号"
+  },
+  {
+    "url": "https://wap.ishuquge.la",
+    "name": "书趣阁-3:14",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[bad]3 个关键词均解析不出书籍 [天下]bad:解析不出书籍 matched=0 | [我的]bad:解析不出书籍 matched=0 | [重生]b",
+    "group": "校验可用"
+  },
+  {
+    "url": "http://m.wenxuedu.com",
+    "name": "文学度子",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[重生] 解析成功 matched=100 样例=[('', '/book/773350/'), ('', '/book/434750/')]",
+    "group": "刘皇叔"
+  },
+  {
+    "url": "http://m.6lg.org",
+    "name": "🎉 乐库小说",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[bad]3 个关键词均解析不出书籍 [天下]bad:解析不出书籍 matched=0 | [我的]bad:解析不出书籍 matched=0 | [重生]b",
+    "group": "校验可用"
+  },
+  {
+    "url": "http://m.ucshuku.net/",
+    "name": "UC书库",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[天下] POST空→GET回退成功 matched=50 样例=[('天下', '/Html/56/56721/index.html'), ",
+    "group": "校验可用"
+  },
+  {
+    "url": "http://www.yiruan.info",
+    "name": "❤️亿软小说🎃",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[重生] POST空→GET回退成功 matched=100 样例=[('混入异界当霸主', '/article/59528.html'), ",
+    "group": "小说·全本 📚"
+  },
+  {
+    "url": "http://www.fxshu.org",
+    "name": "🔞腐文小说",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "成人源宽松校验通过（可用规则: 正文/目录/搜索/发现）",
+    "group": "成人书源"
+  },
+  {
+    "url": "https://m.yushuwum.com",
+    "name": "🔞御书屋",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "成人源宽松校验通过（可用规则: 正文/目录/搜索/发现）",
+    "group": "成人书源"
+  },
+  {
+    "url": "https://blnovel.cc",
+    "name": "🔞御宅屋",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "成人源宽松校验通过（可用规则: 正文/目录/搜索/发现）",
+    "group": "成人书源"
+  },
+  {
+    "url": "https://nnhm7.com",
+    "name": "🎨🔞鸟鸟韩漫",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "成人源宽松校验通过（可用规则: 正文/目录/搜索/发现）",
+    "group": "成人书源"
+  },
+  {
+    "url": "https://www.banzhu999999999.net",
+    "name": "🔞第一版主·言璃版",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "成人源宽松校验通过（可用规则: 正文/目录/搜索/发现）",
+    "group": "成人书源"
+  },
+  {
+    "url": "https://manwaub.cc",
+    "name": "🎨🔞漫蛙",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "成人源宽松校验通过（可用规则: 正文/目录/搜索/发现）",
+    "group": "成人书源"
+  },
+  {
+    "url": "https://www.bz99999999.net/",
+    "name": "🔞第一版主",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "成人源宽松校验通过（可用规则: 正文/目录/搜索/发现）",
+    "group": "成人书源"
+  },
+  {
+    "url": "https://m.zjxszj.org",
+    "name": "⚡📂珠玑小说网",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[重生] 解析成功 matched=60 样例=[('偏执太子是我前夫（重生）', '/info/198832/'), ('偏执将军不装了（双",
+    "group": "快速书源 ⚡,通常书源 📂"
+  },
+  {
+    "url": "https://hd.huadudm.com",
+    "name": "🔞🎬花都动漫",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "成人源宽松校验通过（可用规则: 正文/目录/搜索/发现）",
+    "group": "成人书源"
+  },
+  {
+    "url": "https://www.fxshu.org",
+    "name": "🔞腐文小说",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "成人源宽松校验通过（可用规则: 正文/目录/搜索/发现）",
+    "group": "成人书源"
+  },
+  {
+    "url": "https://www.liyuxiang.vip/",
+    "name": "📂鲤鱼乡",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[重生] POST空→GET回退成功 matched=30 样例=[('NTR肉合集+番外', '/go/18823/'), ('被XX以后'",
+    "group": "通常书源 📂"
+  },
+  {
+    "url": "https://yuzhaiwu1.xyz/",
+    "name": "🐣御宅屋",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[探花郎他今天后悔了吗] 解析成功 matched=1 样例=[('探花郎他今天后悔了吗', '/novel/51564.html')] | ",
+    "group": "看书,18+"
+  },
+  {
+    "url": "https://www.18shuku.com",
+    "name": "📂⚡十八书库",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[我的] 解析成功 matched=100 样例=[('救命！我的厌女症总裁不仅碰瓷还装秒(1v1 调教高h)', ''), ('予我禁地：我",
+    "group": "通常书源 📂,快速书源 ⚡"
+  },
+  {
+    "url": "https://m.aofengzw.com",
+    "name": "📂猫扑中文文学",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 1 个）[全民]blocked:解析到 5 条但 URL 均不匹配 bo",
+    "group": "通常书源 📂"
+  },
+  {
+    "url": "https://www.isu8.com",
+    "name": "📂⚡五六中文",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[bad]3 个关键词均解析不出书籍 [天下]bad:解析不出书籍 matched=0 | [我的]bad:解析不出书籍 matched=0 | [重生]b",
+    "group": "通常书源 📂,快速书源 ⚡"
+  },
+  {
+    "url": "https://touch.lengwenku.com",
+    "name": "⚡📂冷冷文学",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[重生] 解析成功 matched=18 样例=[('八零娇软蜜桃：禁欲长官夜夜往死里操', '/book/7352149251293297/",
+    "group": "快速书源 ⚡,通常书源 📂"
+  },
+  {
+    "url": "http://www.myhuayu.com",
+    "name": "华语文学网",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[天下] 解析成功 matched=2 样例=[('那个明亮的雪天下午', 'http://www.myhuayu.com/books/Boo",
+    "group": "出版文学"
+  },
+  {
+    "url": "https://m.xs639.com",
+    "name": "小说路上",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 404 | [我的]block",
+    "group": "看书"
+  },
+  {
+    "url": "http://book.sfacg.com",
+    "name": "📖 SF轻小说",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[我的] 解析成功 matched=30 样例=[('我的徒儿竟然全是反派', 'https://book.sfacg.com/Novel/1",
+    "group": "校验可用"
+  },
+  {
+    "url": "https://www.156zwdd.cc",
+    "name": "📂⚡基本中文",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[我的] 解析成功 matched=1000 样例=[('我的完美女总裁萧风楚云溪', '//www.156zwdd.cc/book/466_",
+    "group": "通常书源 📂,快速书源 ⚡"
+  },
+  {
+    "url": "https://mip.shumw.com",
+    "name": "📂书满屋网",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[快穿] 解析成功 matched=3098 样例=[('快穿之大佬无敌', '/102/102540/'), ('快穿王者：英雄，我来撩！'",
+    "group": "通常书源 📂"
+  },
+  {
+    "url": "http://www.milubook.com",
+    "name": "迷鹿有书网",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[我的] 解析成功 matched=58 样例=[('我的夫人长命百岁', 'http://www.milubook.com/book/755",
+    "group": "言情/长篇"
+  },
+  {
+    "url": "https://www.ttwcm.net",
+    "name": "❤️笔趣阁移动版🎃",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 404 | [我的]block",
+    "group": ""
+  },
+  {
+    "url": "https://www.cjzww.com",
+    "name": "长江中文网",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[天下] 解析成功 matched=10 样例=[('直播：我的悠闲生活', '/book/116085.html'), ('长安神探署', ",
+    "group": "小说"
+  },
+  {
+    "url": "https://www.zhizhuxs.com",
+    "name": "蜘蛛小说网",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[重生] 解析成功 matched=100 样例=[('惨死重生后，冰山老公变疯批了', '/book/154299/'), ('重生逍遥道'",
+    "group": ""
+  },
+  {
+    "url": "https://m.91banzhu.com",
+    "name": "九一版主",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[重生] 解析成功 matched=20 样例=[('重生诡情之我是谁', '/list/904.html'), ('重生之魔手地场卫', '",
+    "group": ""
+  },
+  {
+    "url": "https://www.guwenxuexi.com",
+    "name": "古文学习网",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 404 | [我的]block",
+    "group": "古诗文·赏析"
+  },
+  {
+    "url": "http://vip.book.sina.com.cn",
+    "name": "新浪读书",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[重生] 解析成功 matched=10 样例=[('王妃凶悍且嚣张', '/weibobook/book/5433165.html'), (",
+    "group": "小说,出版"
+  },
+  {
+    "url": "https://www.kepub.net",
+    "name": "可阅文学/KEPUB 中英公版书库",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 400 | [我的]block",
+    "group": "中英/公版"
+  },
+  {
+    "url": "https://www.bilimanga.net",
+    "name": "嗶哩漫畫",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 404 | [我的]block",
+    "group": "漫畫"
+  },
+  {
+    "url": "https://www.00shuge.com/",
+    "name": "⚡📂火高小说",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[天下] 解析成功 matched=100 样例=[('天下', 'https://www.00shuge.com/40/40453/'), ",
+    "group": "快速书源 ⚡,通常书源 📂"
+  },
+  {
+    "url": "https://www.sunnyread7.com/",
+    "name": "⚡📂废纸文学",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[我的] 解析成功 matched=18 样例=[('黑警', '/book/438519502110789/'), ('情摄（摄影师x模特）",
+    "group": "快速书源 ⚡,通常书源 📂"
+  },
+  {
+    "url": "http://www.zhizihuan.com",
+    "name": "栀子欢文学网",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[天下] 解析成功 matched=53 样例=[('逆天萌宝：神医娘亲倾天下', 'http://www.zhizihuan.com/boo",
+    "group": "言情/长篇"
+  },
+  {
+    "url": "https://www.nana00.com",
+    "name": "娜娜阅读网",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[重生] 解析成功 matched=100 样例=[('重生后和渣攻的白月光HE了', '/xs191/'), ('重生之拯救mm', '/x",
+    "group": "综合/笔趣阁"
+  },
+  {
+    "url": "https://www.mingzhuxiaoshuo.com",
+    "name": "名著小说网",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 400 | [我的]block",
+    "group": "小说"
+  },
+  {
+    "url": "https://www.wanbenxs.cc",
+    "name": "全本小说网",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:解析到 5 条但 URL 均不匹配 bo",
+    "group": "小说"
+  },
+  {
+    "url": "https://www.banshanren.org",
+    "name": "搬山人小说网",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "成人源宽松校验通过（可用规则: 正文/目录/搜索/发现）",
+    "group": "成人书源"
+  },
+  {
+    "url": "https://www.aiqishu.com",
+    "name": "爱奇书",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[blocked]搜索规则依赖脚本/JSONPath（静态无法解析，不判失效） | 发现[ok]入口[全部]解析成功 样例=[('三国演义', '/book",
+    "group": "古典文学"
+  },
+  {
+    "url": "https://a.1006sd.com",
+    "name": "星星小说",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "成人源宽松校验通过（可用规则: 正文/目录/搜索/发现）",
+    "group": "成人书源"
+  },
+  {
+    "url": "https://dswx.cyou",
+    "name": "女神小说",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "成人源宽松校验通过（可用规则: 正文/目录/搜索/发现）",
+    "group": "成人书源"
+  },
+  {
+    "url": "http://136.243.15.95:2323",
+    "name": "森煌小说网",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:解析到 5 条但 URL 均不匹配 bo",
+    "group": "小说"
+  },
+  {
+    "url": "https://www.ddzw.net",
+    "name": "顶点中文网",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[我的] 解析成功 matched=50 样例=[('[综英美]我的变种能力为什么这么羞耻', '/book/42/'), ('我的颜值天下第",
+    "group": "小说"
+  },
+  {
+    "url": "https://www.vipreading.com",
+    "name": "VIP小说推荐网",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[天下] 解析成功 matched=20 样例=[('宋知了温秀枝小说', '/book/676032.html'), ('姐，我从地府告假回",
+    "group": "小说"
+  },
+  {
+    "url": "https://m.shuwuwu.com",
+    "name": "书屋屋",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "成人源宽松校验通过（可用规则: 正文/目录/搜索/发现）",
+    "group": "成人书源"
+  },
+  {
+    "url": "https://m.chuangshi.qq.com",
+    "name": "💰 创世中文",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[bad]3 个关键词均解析不出书籍 [天下]bad:解析不出书籍 matched=20 | [我的]bad:解析不出书籍 matched=20 | [重生",
+    "group": "正版书源"
+  },
+  {
+    "url": "https://www.bilixs.net",
+    "name": "哔哩小说",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 404 | [我的]block",
+    "group": "小说"
+  },
+  {
+    "url": "https://www.benliuwang.com",
+    "name": "奔流文学网",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[天下] 解析成功 matched=44 样例=[('郭进拴|天下第一怪坡——沈阳怪坡探奇', ''), ('郭进拴|孝行天下——深切缅怀冯振",
+    "group": "文学,发现"
+  },
+  {
+    "url": "https://www.manwx.com",
+    "name": "慢文学网",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[bad]3 个关键词均解析不出书籍 [天下]bad:解析不出书籍 matched=0 | [我的]bad:解析不出书籍 matched=0 | [重生]b",
+    "group": "小说"
+  },
+  {
+    "url": "https://www.xifan.org",
+    "name": "稀饭小说网",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[我的] 解析成功 matched=20 样例=[('我的 安徒生', '/wodeantusheng/'), ('我的 私人劳家卓', '/",
+    "group": "小说"
+  },
+  {
+    "url": "https://m.hodei.net",
+    "name": "好读小说网",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[重生] 解析成功 matched=20 样例=[('太后娇贵[重生]', '/book/1/'), ('恶魔重生', '/book/89/'",
+    "group": "小说"
+  },
+  {
+    "url": "http://www.xbiqugu.net",
+    "name": "香书小说-v1",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[天下] 解析成功 matched=50 样例=[('天下', 'http://www.ibiqugu.net/35/35120/'), ('",
+    "group": "小说"
+  },
+  {
+    "url": "https://www.libahao22.com",
+    "name": "篱笆好文学",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[我的] 解析成功 matched=20 样例=[('我的推演世界，你溜进来刷面板？', '/book/75341/'), ('我的七十二变不",
+    "group": "小说"
+  },
+  {
+    "url": "https://www.rongshuxia.com",
+    "name": "📂榕树下",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[我的] 解析成功 matched=9 样例=[('我是导演，我不比烂', ''), ('电竞选我我超甜', '')] | 发现[ok]入口[",
+    "group": "通常书源 📂,已改写发现"
+  },
+  {
+    "url": "https://painnovel.com",
+    "name": "✈恋痛小说网✈",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[bad]3 个关键词均解析不出书籍 [天下]bad:解析不出书籍 matched=0 | [我的]bad:解析不出书籍 matched=0 | [重生]b",
+    "group": "小说"
+  },
+  {
+    "url": "https://m.ehxl.net",
+    "name": "燃文小说",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 1 个）[斗罗]blocked:HTTP 403 | 发现[ok]入口[",
+    "group": "小说"
+  },
+  {
+    "url": "https://xitongliu.cn",
+    "name": "系统小说",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[我的] 解析成功 matched=100 样例=[('八零弃女，我的孤儿院巨咖云集', '/123_123346/'), ('穿越七零，我的",
+    "group": "📚小说 书源"
+  },
+  {
+    "url": "https://alicesw5.homes",
+    "name": "🔞爱丽丝书屋（API版）",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "成人源宽松校验通过（可用规则: 正文/目录/搜索/发现）",
+    "group": "成人书源"
+  },
+  {
+    "url": "https://m.ddbiquge.tw",
+    "name": "🎃笔趣阁🎃#97",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[bad]3 个关键词均解析不出书籍 [天下]bad:解析不出书籍 matched=0 | [我的]bad:解析不出书籍 matched=0 | [重生]b",
+    "group": "📚小说 书源"
+  },
+  {
+    "url": "https://www.tuishu.net",
+    "name": "推书网 (小说)",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[bad]3 个关键词均解析不出书籍 [天下]bad:解析不出书籍 matched=129 | [我的]bad:解析不出书籍 matched=129 | [",
+    "group": "小说"
+  },
+  {
+    "url": "https://www.xinlongyuedu.com",
+    "name": "🔞新龙小说",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "成人源宽松校验通过（可用规则: 正文/目录/搜索/发现）",
+    "group": "成人书源"
+  },
+  {
+    "url": "https://www.uaa3.com",
+    "name": "you爱爱小说",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[我的] 解析成功 matched=20 样例=[('喜欢我的侠女有亿点多！', '/book/974.html'), ('我的妻子是退役空姐",
+    "group": "成人小说"
+  },
+  {
+    "url": "https://www.171k.com",
+    "name": "17k小说◎辞晨◎",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[重生] 解析成功 matched=15 样例=[('喜上眉头', 'https://www.171k.com/xiaoshuo/485643",
+    "group": "📚小说 书源"
+  },
+  {
+    "url": "http://23.224.90.122",
+    "name": "00小说网",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[我的] 解析成功 matched=100 样例=[('末日成神：我的我的我的都是我的异能', '/book/164033/'), ('我的天",
+    "group": "小说,发现"
+  },
+  {
+    "url": "http://www.xvipxs.net",
+    "name": "VIP中文小说网",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[天下] 解析成功 matched=100 样例=[('天下', 'http://www.xvipxs.net/52_52538/'), ('",
+    "group": "小说"
+  },
+  {
+    "url": "https://www.talebed.com",
+    "name": "📂洋柿子",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[天下] 解析成功 matched=50 样例=[('玩家走狗满天下', ''), ('剑临天下', '')] | 发现[ok]入口[全部]解",
+    "group": "通常书源 📂"
+  },
+  {
+    "url": "https://www.favddd.com",
+    "name": "📂点点小说",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[我的] 解析成功 matched=18 样例=[('我的 私人劳家卓', '/book/73853/'), ('我的 疯狂实验室', '/b",
+    "group": "通常书源 📂,已改写发现"
+  },
+  {
+    "url": "https://www.feizhiyuedu.com",
+    "name": "⚡📂废纸文学",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[我的] 解析成功 matched=18 样例=[('黑警', '/book/438519502110789/'), ('情摄（摄影师x模特）",
+    "group": "快速书源 ⚡,通常书源 📂"
+  },
+  {
+    "url": "https://www.po18dd.com",
+    "name": "🔞PO18文学",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "成人源宽松校验通过（可用规则: 正文/目录/搜索/发现）",
+    "group": "成人书源"
+  },
+  {
+    "url": "https://www.95wxw.com",
+    "name": "九五文学",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[bad]3 个关键词均解析不出书籍 [天下]bad:解析不出书籍 matched=0 | [我的]bad:解析不出书籍 matched=0 | [重生]b",
+    "group": "小说"
+  },
+  {
+    "url": "http://www.quexs.xyz",
+    "name": "⚡📂缺小说网",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[天下] 解析成功 matched=15 样例=[('三国：逆子曹昂，你比老子还狠', 'https://www.quexs.xyz/kan/",
+    "group": "快速书源 ⚡,通常书源 📂"
+  },
+  {
+    "url": "http://www.ldxsw.co",
+    "name": "零点小书屋",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[bad]3 个关键词均解析不出书籍 [天下]bad:解析不出书籍 matched=0 | [我的]bad:解析不出书籍 matched=0 | [重生]b",
+    "group": "📖阅读 书源"
+  },
+  {
+    "url": "https://www.dingdian911.com",
+    "name": "⚡📂顶点小说",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[天下] 解析成功 matched=193 样例=[('天下债', '/book/247960/'), ('天下第一续之故梦', '/book",
+    "group": "快速书源 ⚡,通常书源 📂,已改写发现"
+  },
+  {
+    "url": "https://www.aishuw.com",
+    "name": "爱书网",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:解析到 5 条但 URL 均不匹配 bo",
+    "group": "发现"
+  },
+  {
+    "url": "https://www.hopecool.com",
+    "name": "很酷文学网",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[重生] 解析成功 matched=16 样例=[('萧令仪沈砚全文免费阅读笔趣阁', '/book/549574.html'), ('崔明月",
+    "group": "在线读书"
+  },
+  {
+    "url": "https://www.wkxs.cc",
+    "name": "悟空小说网",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[bad]3 个关键词均解析不出书籍 [天下]bad:解析不出书籍 matched=0 | [我的]bad:解析不出书籍 matched=0 | [重生]b",
+    "group": "自制"
+  },
+  {
+    "url": "https://www.baidubo.org",
+    "name": "百度小说网",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 1 个）[{{key}}]blocked:HTTP 502 | 发现[o",
+    "group": "小说"
+  },
+  {
+    "url": "http://wap.qiqixs.info",
+    "name": "电子书网",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[我的世界] POST空→GET回退成功 matched=100 样例=[('我的世界', '/83648/'), ('我的世界物语', '/",
+    "group": "小说"
+  },
+  {
+    "url": "http://wap.wangshuge.la",
+    "name": "望书阁网",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[重生] 解析成功 matched=100 样例=[('308、小女奴的消息', '/book-17167/24223726.html'), ",
+    "group": ""
+  },
+  {
+    "url": "http://www.lewendu8.info",
+    "name": "📂乐文阁网",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[重生] 解析成功 matched=50 样例=[('圣痕之心', '/book/18526/index.html'), ('召唤墓园', '",
+    "group": "通常书源 📂"
+  },
+  {
+    "url": "http://www.ilaidudu.com/",
+    "name": "📂⚡来读小说",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:解析到 5 条但 URL 均不匹配 bo",
+    "group": "通常书源 📂,快速书源 ⚡"
+  },
+  {
+    "url": "http://www.txtshuku.info",
+    "name": "📂溜达小说",
+    "usable": true,
+    "pass_rate": 1.0,
+    "detail": "搜索[ok]关键词[重生] 解析成功 matched=100 样例=[('相游界', '/so/5774/'), ('都市神豪狂婿', '/so/88042/'",
+    "group": "通常书源 📂"
+  }
+]

@@ -1,0 +1,1074 @@
+[
+ {
+  "url": "http://www.gzmeal.com/",
+  "v": "pending",
+  "reason": "有响应但认不出：404 页面不存在",
+  "books": 0,
+  "status": 404,
+  "title": "404 页面不存在"
+ },
+ {
+  "url": "https://reader.browser.miui.com/v2",
+  "v": "novel",
+  "reason": "title 即小说网",
+  "books": 0,
+  "status": 200,
+  "title": "免费小说之王"
+ },
+ {
+  "url": "http://www.mgyqw.com",
+  "v": "keep",
+  "reason": "反爬/网关 502，不能判死",
+  "books": 0,
+  "status": 502,
+  "title": "502 Bad Gateway"
+ },
+ {
+  "url": "http://154.37.154.143",
+  "v": "keep",
+  "reason": "反爬/网关 502，不能判死",
+  "books": 0,
+  "status": 502,
+  "title": "502 Bad Gateway"
+ },
+ {
+  "url": "http://www.biqu.ge",
+  "v": "keep",
+  "reason": "反爬/网关 502，不能判死",
+  "books": 0,
+  "status": 502,
+  "title": "502 Bad Gateway"
+ },
+ {
+  "url": "http://www.qiangkezu.com",
+  "v": "pending",
+  "reason": "有响应但认不出：内容正在审核中",
+  "books": 0,
+  "status": 200,
+  "title": "内容正在审核中"
+ },
+ {
+  "url": "http://00txs.com",
+  "v": "keep",
+  "reason": "反爬/网关 504，不能判死",
+  "books": 0,
+  "status": 504,
+  "title": "504 Gateway Time-out"
+ },
+ {
+  "url": "http://www.ymoxuan.com",
+  "v": "keep",
+  "reason": "反爬/网关 504，不能判死",
+  "books": 0,
+  "status": 504,
+  "title": "504 Gateway Time-out"
+ },
+ {
+  "url": "https://m.nsxs5.net/",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "https://api.coolapk.com",
+  "v": "keep",
+  "reason": "API 接口域名（首页空属正常）",
+  "books": 0,
+  "status": 200,
+  "title": ""
+ },
+ {
+  "url": "https://www.po18r.com",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "https://www.121ds.cc",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "https://colorful-fantasybooks.com",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "https://www.52shuku.vip",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "http://www.biquw.la",
+  "v": "keep",
+  "reason": "反爬/网关 504，不能判死",
+  "books": 0,
+  "status": 504,
+  "title": "504 Gateway Time-out"
+ },
+ {
+  "url": "https://m.bixiaxs.org",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "https://www.popo.tw",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "https://www.po18v.com",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "http://m.xgedaa.com",
+  "v": "keep",
+  "reason": "反爬/网关 504，不能判死",
+  "books": 0,
+  "status": 504,
+  "title": "504 Gateway Time-out"
+ },
+ {
+  "url": "http://www.23dushu.net",
+  "v": "keep",
+  "reason": "反爬/网关 502，不能判死",
+  "books": 0,
+  "status": 502,
+  "title": "502 Bad Gateway"
+ },
+ {
+  "url": "http://www.ybdu.com",
+  "v": "keep",
+  "reason": "反爬/网关 504，不能判死",
+  "books": 0,
+  "status": 504,
+  "title": "504 Gateway Time-out"
+ },
+ {
+  "url": "http://api.aixdzs.com",
+  "v": "keep",
+  "reason": "API 接口域名（首页空属正常）",
+  "books": 0,
+  "status": 504,
+  "title": "504 Gateway Time-out"
+ },
+ {
+  "url": "https://twkan.com",
+  "v": "keep",
+  "reason": "反爬/网关 403，不能判死",
+  "books": 0,
+  "status": 403,
+  "title": "Not Found"
+ },
+ {
+  "url": "https://www.po18.tw",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "https://xiyou.lfunv.com",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "https://www.ieat.cc",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": 200,
+  "title": "Loading https://www.afternic.com/forsale/ieat.cc?u"
+ },
+ {
+  "url": "https://yesx.cc",
+  "v": "pending",
+  "reason": "有响应但认不出：夜社计算器-v.93743",
+  "books": 0,
+  "status": 200,
+  "title": "夜社计算器-v.93743"
+ },
+ {
+  "url": "https://www.htlvbooks.com",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "https://m.mengyuanshucheng.com",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "https://www.isex.work",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "https://m.xs63.biz",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "https://m.uaa.com",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "https://mdcmai4.xyz",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "https://www.89ks.com",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "https://app.unifans.io",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "https://www.shu.la",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "https://jmcomictt.site",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "https://m.88danmei.com",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "https://exhentai.org/",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "https://m.ruochenwenxue.com/",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "https://www.wenxue88.com",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "https://m.shulouba8.com/",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "https://ncode.syosetu.com/",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "https://www.qbxs520.com/",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "https://www.30xiaoshuo.com/",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "https://m.rouwenge.com/",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "https://www.jingwuxs.com",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "https://xingba111.com",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "http://www.muxs.net",
+  "v": "keep",
+  "reason": "反爬/网关 504，不能判死",
+  "books": 0,
+  "status": 504,
+  "title": "504 Gateway Time-out"
+ },
+ {
+  "url": "https://api.yousuu.com",
+  "v": "keep",
+  "reason": "API 接口域名（首页空属正常）",
+  "books": 0,
+  "status": 403,
+  "title": "沪江英语-沪江旗下英语学习资讯网站_免费英语学习网站"
+ },
+ {
+  "url": "https://www.alicesw.com",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "https://heiliaozy.cc",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "http://www.ybsggzyjyxxw.com",
+  "v": "keep",
+  "reason": "反爬/网关 502，不能判死",
+  "books": 0,
+  "status": 502,
+  "title": "502 Bad Gateway"
+ },
+ {
+  "url": "https://bbxxxx.com",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "https://www.5ccc.net",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "https://m.rouzhaiwu.info/",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "https://m.seyuwen.com",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "http://www.banzhu123.com/",
+  "v": "keep",
+  "reason": "反爬/网关 504，不能判死",
+  "books": 0,
+  "status": 504,
+  "title": "504 Gateway Time-out"
+ },
+ {
+  "url": "http://m.olquan.com/",
+  "v": "pending",
+  "reason": "有响应但认不出：",
+  "books": 0,
+  "status": 200,
+  "title": ""
+ },
+ {
+  "url": "https://hetus2.com",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "https://m.po18.info",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "https://www.esjzone.cc",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "https://www.haitangzhu.com",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "http://www.ngread.com",
+  "v": "keep",
+  "reason": "反爬/网关 504，不能判死",
+  "books": 0,
+  "status": 504,
+  "title": "504 Gateway Time-out"
+ },
+ {
+  "url": "https://www.yodu.org",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "https://ixunshu.net",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "http://m.xinbanzhu.net",
+  "v": "pending",
+  "reason": "跳到 23.225.67.82（疑似同站换域名，需人工确认）",
+  "books": 0,
+  "status": 200,
+  "title": "502 Bad Gateway"
+ },
+ {
+  "url": "https://m.wangshuge.com",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "https://allcp.net",
+  "v": "keep",
+  "reason": "反爬/网关 502，不能判死",
+  "books": 0,
+  "status": 502,
+  "title": "502 Bad Gateway"
+ },
+ {
+  "url": "http://api.xingliangglobal.com/",
+  "v": "keep",
+  "reason": "API 接口域名（首页空属正常）",
+  "books": 0,
+  "status": 504,
+  "title": "504 Gateway Time-out"
+ },
+ {
+  "url": "https://www.ruochenwenxue.com",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "https://www.121du.net",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "https://m.baihexs.com",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "http://www.ymxxs.com/",
+  "v": "keep",
+  "reason": "反爬/网关 504，不能判死",
+  "books": 0,
+  "status": 504,
+  "title": "504 Gateway Time-out"
+ },
+ {
+  "url": "https://m.lamei2.com/",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "https://m.xsw.tw",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "https://m.actxt.net",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "https://www.bimoks.com/",
+  "v": "pending",
+  "reason": "跳到 jgdj2.cc（疑似同站换域名，需人工确认）",
+  "books": 0,
+  "status": 200,
+  "title": "金果短剧｜AI短剧、漫剧在线观看"
+ },
+ {
+  "url": "https://jpxs123.cc/",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "https://www.pofans.com",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "https://m.woo16.vip/",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "https://heiliaozyapi.com",
+  "v": "keep",
+  "reason": "API 接口域名（首页空属正常）",
+  "books": 0,
+  "status": 500,
+  "title": "System Error"
+ },
+ {
+  "url": "https://m.po18yun.com",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "http://wap.wanshuwu.com",
+  "v": "keep",
+  "reason": "反爬/网关 504，不能判死",
+  "books": 0,
+  "status": 504,
+  "title": "504 Gateway Time-out"
+ },
+ {
+  "url": "https://www.woo16.vip",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "http://m.yetianlian.org/",
+  "v": "keep",
+  "reason": "反爬/网关 504，不能判死",
+  "books": 0,
+  "status": 504,
+  "title": "504 Gateway Time-out"
+ },
+ {
+  "url": "https://b.sis.la",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "https://www.dxmwx.org",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "http://www.yetianlian.org",
+  "v": "keep",
+  "reason": "反爬/网关 504，不能判死",
+  "books": 0,
+  "status": 504,
+  "title": "504 Gateway Time-out"
+ },
+ {
+  "url": "https://www.7017k.net",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "https://www.wo16.cn",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "https://www.yoduzw.com",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "http://s1.ftn178.com",
+  "v": "keep",
+  "reason": "反爬/网关 504，不能判死",
+  "books": 0,
+  "status": 504,
+  "title": "504 Gateway Time-out"
+ },
+ {
+  "url": "https://www.75zhongwen.com/",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "https://m.121du.net/",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "http://www.sjxs5.org",
+  "v": "novel",
+  "reason": "实测 30 个书链",
+  "books": 30,
+  "status": 200,
+  "title": "无限小说网,全集小说下载,TXT小说下载,TXT电子书免费下载,热门全本小说网站"
+ },
+ {
+  "url": "http://www.ibookben.net",
+  "v": "novel",
+  "reason": "实测 198 个书链",
+  "books": 198,
+  "status": 403,
+  "title": "免费电子书下载网,txt小说免费下载,全集全本完结txt小说-书本网"
+ },
+ {
+  "url": "http://www.bookben5.net",
+  "v": "keep",
+  "reason": "反爬/网关 403，不能判死",
+  "books": 0,
+  "status": 403,
+  "title": "502 Bad Gateway"
+ },
+ {
+  "url": "http://www.taozitxt.top/",
+  "v": "keep",
+  "reason": "反爬/网关 403，不能判死",
+  "books": 0,
+  "status": 403,
+  "title": "502 Bad Gateway"
+ },
+ {
+  "url": "http://www.5271.net",
+  "v": "novel",
+  "reason": "实测 86 个书链",
+  "books": 86,
+  "status": 200,
+  "title": "5200小说网无广告小说网,5200小说网,5200小说阅读网"
+ },
+ {
+  "url": "https://doudouzy.com",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "https://mdaiapi.2346dv1m.work/api/v1",
+  "v": "keep",
+  "reason": "API 接口域名（首页空属正常）",
+  "books": 0,
+  "status": 401,
+  "title": ""
+ },
+ {
+  "url": "http://www.taozitxt.net/",
+  "v": "novel",
+  "reason": "实测 115 个书链",
+  "books": 115,
+  "status": 403,
+  "title": "桃子小说网_txt小说下载_全本txt电子书资源免费下载_奇书网"
+ },
+ {
+  "url": "https://kemono.cr",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "https://www.alicesw7.homes/",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "http://wap.115wx.xyz",
+  "v": "pending",
+  "reason": "有响应但认不出：403 Forbidden",
+  "books": 0,
+  "status": 200,
+  "title": "403 Forbidden"
+ },
+ {
+  "url": "https://app2.motie.com",
+  "v": "keep",
+  "reason": "反爬/网关 403，不能判死",
+  "books": 0,
+  "status": 403,
+  "title": ""
+ },
+ {
+  "url": "https://vreader.vivo.com.cn/",
+  "v": "pending",
+  "reason": "有响应但认不出：",
+  "books": 0,
+  "status": 404,
+  "title": ""
+ },
+ {
+  "url": "https://jw.laikan.com",
+  "v": "novel",
+  "reason": "实测 96 个书链",
+  "books": 96,
+  "status": 200,
+  "title": "锦文小说网-好看的女频言情小说网站，言情，无cp，穿越，重生，种田，宅斗宫斗， 幻想，剧情向，影视，"
+ },
+ {
+  "url": "https://www.bixwx.net",
+  "v": "novel",
+  "reason": "实测 20 个书链",
+  "books": 20,
+  "status": 200,
+  "title": "笔下中文网 - 玄幻小说 - TXT小说 - 全本小说 - TXT小说免费下载 - 玄幻小说下载"
+ },
+ {
+  "url": "https://www.3004ss.com",
+  "v": "pending",
+  "reason": "有响应但认不出：三四娱乐-三四娱乐|99漫画|久久漫画|34娱乐|美",
+  "books": 0,
+  "status": 200,
+  "title": "三四娱乐-三四娱乐|99漫画|久久漫画|34娱乐|美女写真|爱情漫画"
+ },
+ {
+  "url": "https://www.qinqinxs.com",
+  "v": "keep",
+  "reason": "反爬/网关 403，不能判死",
+  "books": 0,
+  "status": 403,
+  "title": "403 Forbidden"
+ },
+ {
+  "url": "https://www.zyshuwu.com",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "https://zh.virtualtaboo.live",
+  "v": "pending",
+  "reason": "有响应但认不出：",
+  "books": 0,
+  "status": 200,
+  "title": ""
+ },
+ {
+  "url": "https://www.huanxiangji.net",
+  "v": "keep",
+  "reason": "反爬/网关 403，不能判死",
+  "books": 0,
+  "status": 403,
+  "title": "403 Forbidden"
+ },
+ {
+  "url": "http://www.uufor.com",
+  "v": "novel",
+  "reason": "实测 166 个书链",
+  "books": 166,
+  "status": 200,
+  "title": "蚂蚁文学网_无弹窗小说_好看的小说阅读网"
+ },
+ {
+  "url": "https://www.lutang.cn",
+  "v": "novel",
+  "reason": "实测 12 个书链",
+  "books": 12,
+  "status": 200,
+  "title": "鹿糖故事—吾里文化旗下"
+ },
+ {
+  "url": "http://www.bookfedex.com",
+  "v": "keep",
+  "reason": "反爬/网关 504，不能判死",
+  "books": 0,
+  "status": 504,
+  "title": "504 Gateway Time-out"
+ },
+ {
+  "url": "https://m.suixkan.com",
+  "v": "pending",
+  "reason": "有响应但认不出：",
+  "books": 0,
+  "status": 200,
+  "title": ""
+ },
+ {
+  "url": "https://www.shoudashu.com",
+  "v": "keep",
+  "reason": "反爬/网关 403，不能判死",
+  "books": 0,
+  "status": 403,
+  "title": "403 Forbidden"
+ },
+ {
+  "url": "https://ocean.shuqireader.com",
+  "v": "pending",
+  "reason": "有响应但认不出：",
+  "books": 0,
+  "status": 404,
+  "title": ""
+ },
+ {
+  "url": "https://vip.vsread.com",
+  "v": "pending",
+  "reason": "有响应但认不出：",
+  "books": 0,
+  "status": 200,
+  "title": ""
+ },
+ {
+  "url": "https://dadizy11.com",
+  "v": "pending",
+  "reason": "打不开（TimeoutError），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "https://m.doufuyuedu.com/",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "https://hd.huadudm.com",
+  "v": "keep",
+  "reason": "反爬/网关 403，不能判死",
+  "books": 0,
+  "status": 403,
+  "title": "请求被禁止访问"
+ },
+ {
+  "url": "https://m.lanmosy.com",
+  "v": "novel",
+  "reason": "实测 36 个书链",
+  "books": 36,
+  "status": 200,
+  "title": "蓝墨书院_新蓝墨书院_整洁无弹免费阅读"
+ },
+ {
+  "url": "https://xchina.co/",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "https://fapi.fanxxs.com/",
+  "v": "keep",
+  "reason": "API 接口域名（首页空属正常）",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "http://www.apap.net",
+  "v": "pending",
+  "reason": "打不开（Error），无死站证据",
+  "books": 0,
+  "status": null,
+  "title": ""
+ },
+ {
+  "url": "https://www.txtdd.top",
+  "v": "keep",
+  "reason": "反爬/网关 403，不能判死",
+  "books": 0,
+  "status": 403,
+  "title": "403 Forbidden"
+ },
+ {
+  "url": "http://lgqm.huijiwiki.com/wiki/",
+  "v": "keep",
+  "reason": "反爬/网关 403，不能判死",
+  "books": 0,
+  "status": 403,
+  "title": "Just a moment..."
+ },
+ {
+  "url": "http://www.wikiyuedu.com",
+  "v": "keep",
+  "reason": "反爬/网关 504，不能判死",
+  "books": 0,
+  "status": 504,
+  "title": "504 Gateway Time-out"
+ },
+ {
+  "url": "https://h5.17k.com/",
+  "v": "novel",
+  "reason": "实测 90 个书链",
+  "books": 90,
+  "status": 200,
+  "title": "小说_17K小说网|最新小说下载 -17K小说网"
+ },
+ {
+  "url": "https://www.quduxs.com",
+  "v": "novel",
+  "reason": "title 即小说网",
+  "books": 0,
+  "status": 403,
+  "title": "热门小说大全，免费在线阅读 - 趣读小说网"
+ }
+]
