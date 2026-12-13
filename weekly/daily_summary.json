@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "file": "cleaned_gated.json",
   "cleaned": 914,
   "groups": {
@@ -22,7 +22,7 @@
   "domains": 913,
   "gates": {
     "health": {
-      "checked": 119,
+      "checked": 120,
       "dropped": 2,
       "dropped_items": [
         {
@@ -36,18 +36,18 @@
       ]
     },
     "deep": {
-      "checked": 13,
+      "checked": 14,
       "dropped": 0,
       "dropped_items": []
     }
   },
   "stage": {
-    "new_candidates": 102,
+    "new_candidates": 101,
     "blocked_by_blacklist": 169,
     "added": 1,
-    "dead": 89,
+    "dead": 88,
     "junk": 12,
-    "pending_after": 297
+    "pending_after": 298
   },
   "gates_error": {},
   "gated_out": 2

@@ -15717,5 +15717,45 @@
     "searchUrl": "https://www.bimoks.com/search/,{\n\t\"method\":\"post\",\n\t\"body\":\"keyword={{key}}\"\n\t}",
     "weight": 0,
     "comment": "// 健康度:正常 最后更新2026-11-30"
+  },
+  {
+    "bookSourceComment": "",
+    "bookSourceGroup": "⑦📚  出版",
+    "bookSourceName": "📚天天读书",
+    "bookSourceType": 0,
+    "bookSourceUrl": "https://www.ttd3.cn",
+    "customOrder": -2085958946,
+    "enabled": true,
+    "enabledCookieJar": false,
+    "enabledExplore": true,
+    "enabledReview": false,
+    "lastUpdateTime": 1646897924876,
+    "respondTime": 180706,
+    "ruleBookInfo": {
+      "init": "",
+      "intro": "class.infoDetail@html",
+      "tocUrl": "text.开始阅读@href"
+    },
+    "ruleContent": {
+      "content": "id.content@html##天天读书网.*"
+    },
+    "ruleExplore": {
+      "bookList": ""
+    },
+    "ruleSearch": {
+      "author": "tag.a.2@text",
+      "bookList": "id.navList@li",
+      "bookUrl": "tag.a.0@href",
+      "coverUrl": "img@src",
+      "intro": "tag.em@textNodes",
+      "name": "tag.a.1@text"
+    },
+    "ruleToc": {
+      "chapterList": "class.clearfix dirconone@li@a",
+      "chapterName": "text",
+      "chapterUrl": "href"
+    },
+    "searchUrl": "https://book.ickoo.com.cn/e/search/index.php,{\n\"method\": \"POST\",\n\"body\": \"keyboard={{key}}&tempid=1&show=title\"\n}",
+    "weight": 0
   }
 ]
