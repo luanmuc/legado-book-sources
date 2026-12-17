@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "file": "cleaned_gated.json",
   "cleaned": 914,
   "groups": {
@@ -36,15 +36,15 @@
       ]
     },
     "deep": {
-      "checked": 18,
+      "checked": 19,
       "dropped": 0,
       "dropped_items": []
     }
   },
   "stage": {
-    "new_candidates": 98,
+    "new_candidates": 97,
     "blocked_by_blacklist": 169,
-    "added": 1,
+    "added": 0,
     "dead": 85,
     "junk": 12,
     "pending_after": 301
