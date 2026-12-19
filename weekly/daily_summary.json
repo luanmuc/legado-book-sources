@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "file": "cleaned_gated.json",
-  "cleaned": 914,
+  "cleaned": 916,
   "groups": {
-    "校验可用": 811,
+    "校验可用": 813,
     "🔞": 43,
     "动漫": 13,
     "动漫,🔞": 1,
@@ -19,36 +19,27 @@
     "㊣🎉  备用": 1,
     "⑤🖼  图片": 1
   },
-  "domains": 913,
+  "domains": 915,
   "gates": {
     "health": {
       "checked": 120,
-      "dropped": 2,
-      "dropped_items": [
-        {
-          "name": "📥 免费小说",
-          "url": "http://www.freexiaoshuo.com"
-        },
-        {
-          "name": "👍 笔趣阁",
-          "url": "http://www.biquge001.com"
-        }
-      ]
+      "dropped": 0,
+      "dropped_items": []
     },
     "deep": {
-      "checked": 14,
+      "checked": 16,
       "dropped": 0,
       "dropped_items": []
     }
   },
   "stage": {
     "new_candidates": 97,
-    "blocked_by_blacklist": 169,
+    "blocked_by_blacklist": 171,
     "added": 0,
     "dead": 85,
     "junk": 12,
     "pending_after": 301
   },
   "gates_error": {},
-  "gated_out": 2
+  "gated_out": 0
 }
