@@ -1,0 +1,2282 @@
+[
+ {
+  "url": "https://apps.jjwxc.net",
+  "name": "晋江文学①",
+  "usable": null,
+  "pass_rate": 1.0,
+  "detail": "搜索[blocked]搜索规则依赖脚本/JSONPath（静态无法解析，不判失效） | 发现[blocked]发现规则依赖脚本/JSONPath（静态无法解析，不判失效）",
+  "group": "校验可用",
+  "big_protected": true,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://m.jjwxc.net/channel/",
+  "name": "🏷晋江文学【阅读版本请用3.6版本及以上】",
+  "usable": null,
+  "pass_rate": 1.0,
+  "detail": "搜索[blocked]搜索规则依赖脚本/JSONPath（静态无法解析，不判失效） | 发现[blocked]发现规则依赖脚本/JSONPath（静态无法解析，不判失效）",
+  "group": "正版书源 🏷",
+  "big_protected": true,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://m.qidian.com",
+  "name": "笔趣阁",
+  "usable": null,
+  "pass_rate": 1.0,
+  "detail": "搜索[blocked]搜索规则依赖脚本/JSONPath（静态无法解析，不判失效） | 发现[blocked]发现规则依赖脚本/JSONPath（静态无法解析，不判失效）",
+  "group": "笔趣阁",
+  "big_protected": true,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://wap.jjwxc.net/",
+  "name": "晋江[wap]",
+  "usable": null,
+  "pass_rate": 1.0,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 1 个 / 异常 2 个）[天下]bad:解析不出书籍 matched=0 | [我的]blocked:解析到 1 条但 URL 均不匹配 bookUrlPattern（可能搜到的不是书籍详情页） | [重生]blocked:解析到 1 条但 URL 均不匹配 bookUrlPattern（可能搜到的不是书籍详情页） | 发现[bad]1 个入口用规则全部解析失败 ['今日限免']",
+  "group": "小说",
+  "big_protected": true,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://www.jjwxc.net/",
+  "name": "晋江[网页]",
+  "usable": true,
+  "pass_rate": 1.0,
+  "detail": "搜索[ok]关键词[重生] 解析成功 matched=1 样例=[('閲嶇敓涔嬭繙绂昏捣鐐圭敺', '')] | 发现[ok]入口[强强]解析成功 样例=[('欺辱男主失败后', ''), ('灭世龙崽有什么错', '')]",
+  "group": "正版",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://www.8biquge.com",
+  "name": "⚡📂笔趣阁",
+  "usable": true,
+  "pass_rate": 1.0,
+  "detail": "搜索[ok]关键词[寒武再临] 解析成功 matched=1 样例=[('[科幻]寒武再临：末世夫妻囤货求生！', '/84/84033/')] | 发现[None]无 ruleExplore.bookList",
+  "group": "快速书源 ⚡,通常书源 📂",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://mdcmai4.xyz",
+  "name": "🎬🔞麻豆传媒AI",
+  "usable": true,
+  "pass_rate": 1.0,
+  "detail": "成人源宽松校验通过（可用规则: 正文/目录/搜索/发现）",
+  "group": "成人书源",
+  "big_protected": false,
+  "relaxed_adult": true
+ },
+ {
+  "url": "https://www.po18.tw",
+  "name": "📖PO18✈️",
+  "usable": true,
+  "pass_rate": 1.0,
+  "detail": "成人源宽松校验通过（可用规则: 正文/目录/搜索/发现）",
+  "group": "成人书源",
+  "big_protected": false,
+  "relaxed_adult": true
+ },
+ {
+  "url": "https://t.shuqi.com/",
+  "name": "书旗小说[api]",
+  "usable": null,
+  "pass_rate": 1.0,
+  "detail": "搜索[blocked]搜索规则依赖脚本/JSONPath（静态无法解析，不判失效） | 发现[bad]3 个入口用规则全部解析失败 ['都市', '玄幻', '仙侠']",
+  "group": "小说",
+  "big_protected": true,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://ubook.reader.qq.com/",
+  "name": "🎉QQ阅读",
+  "usable": true,
+  "pass_rate": 1.0,
+  "detail": "搜索[ok]关键词[龙藏] 解析成功 matched=20 样例=[('龙藏', ''), ('一人之下：隐麟藏龙', '')] | 发现[blocked]3 个入口网络异常/非200 ['首页', '排行', '分类']",
+  "group": "小说",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://m.xxsy.net",
+  "name": "🏷潇湘书院",
+  "usable": true,
+  "pass_rate": 1.0,
+  "detail": "搜索[ok]关键词[簪星] 解析成功 matched=20 样例=[('簪星', ''), ('重生之女将星', '')] | 发现[bad]3 个入口用规则全部解析失败 ['潇湘票榜', '新书榜', '畅销榜']",
+  "group": "正版书源 🏷",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://chuangshi.qq.com",
+  "name": "创世中文网",
+  "usable": true,
+  "pass_rate": 1.0,
+  "detail": "搜索[ok]关键词[重生] 解析成功 matched=20 样例=[('医路同行：乳腺癌患者康复笔记', '//chuangshi.qq.com/detail/41787739'), ('从盗版商开始统治华娱', '//chuangshi.qq.com/detail/58471178')] | 发现[ok]入口[首页]解析成功 样例=[('鬼吹灯II', ''), ('谁让他修仙的！', '')]",
+  "group": "小说",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://m.lamei2.com/",
+  "name": "🔞辣妹小说",
+  "usable": true,
+  "pass_rate": 1.0,
+  "detail": "成人源宽松校验通过（可用规则: 正文/目录/搜索/发现）",
+  "group": "成人书源",
+  "big_protected": false,
+  "relaxed_adult": true
+ },
+ {
+  "url": "https://www.htlvbooks.com",
+  "name": "📖海棠文学",
+  "usable": true,
+  "pass_rate": 1.0,
+  "detail": "成人源宽松校验通过（可用规则: 正文/目录/搜索/发现）",
+  "group": "成人书源",
+  "big_protected": false,
+  "relaxed_adult": true
+ },
+ {
+  "url": "https://m.uaa.com",
+  "name": "🔞UAA小说·言璃版",
+  "usable": true,
+  "pass_rate": 1.0,
+  "detail": "成人源宽松校验通过（可用规则: 正文/目录/搜索/发现）",
+  "group": "成人书源",
+  "big_protected": false,
+  "relaxed_adult": true
+ },
+ {
+  "url": "https://b.sis.la",
+  "name": "🔞SiS文學網简体",
+  "usable": true,
+  "pass_rate": 1.0,
+  "detail": "成人源宽松校验通过（可用规则: 正文/目录/搜索/发现）",
+  "group": "成人书源",
+  "big_protected": false,
+  "relaxed_adult": true
+ },
+ {
+  "url": "http://www.xheiyan.org",
+  "name": "⚡📂黑岩阅读",
+  "usable": true,
+  "pass_rate": 1.0,
+  "detail": "搜索[ok]关键词[我的美女总裁老婆] 解析成功 matched=100 样例=[('我的美女总裁老婆', '/wodemeinvzongcailaopo12/'), ('我的美女总裁老婆', '/wodemeinvzongcailaopo1/')] | 发现[None]无发现页配置",
+  "group": "快速书源 ⚡,通常书源 📂",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://www.isex.work",
+  "name": "PO18全本🎃#2",
+  "usable": true,
+  "pass_rate": 1.0,
+  "detail": "成人源宽松校验通过（可用规则: 正文/目录/搜索/发现）",
+  "group": "成人书源",
+  "big_protected": false,
+  "relaxed_adult": true
+ },
+ {
+  "url": "https://m.rouzhaiwu.info/",
+  "name": "🔞肉宅屋🙈",
+  "usable": true,
+  "pass_rate": 1.0,
+  "detail": "成人源宽松校验通过（可用规则: 正文/目录/搜索/发现）",
+  "group": "成人书源",
+  "big_protected": false,
+  "relaxed_adult": true
+ },
+ {
+  "url": "http://wap.ujxsw.org/",
+  "name": "悠久小说（优+）",
+  "usable": true,
+  "pass_rate": 1.0,
+  "detail": "搜索[ok]关键词[我的] 解析成功 matched=50 样例=[('末日成神：我的我的我的都是我的异能', '/book/118769/'), ('我的女儿我的家乡', '/book/48218/')] | 发现[None]无 ruleExplore.bookList",
+  "group": "小说 书源",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://www.shu.la",
+  "name": "零零书",
+  "usable": true,
+  "pass_rate": 1.0,
+  "detail": "搜索[ok]关键词[我的] 解析成功 matched=100 样例=[('末日成神：我的我的我的都是我的异能', 'https://www.00shuge.com/164/164033/'), ('我的天空我的云', 'https://www.00shuge.com/14/14272/')] | 发现[None]无发现页配置",
+  "group": "",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://m.po18yun.com",
+  "name": "👔 脸红心跳",
+  "usable": true,
+  "pass_rate": 1.0,
+  "detail": "成人源宽松校验通过（可用规则: 正文/目录/搜索/发现）",
+  "group": "成人书源",
+  "big_protected": false,
+  "relaxed_adult": true
+ },
+ {
+  "url": "https://www.po18r.com",
+  "name": "🪐斋藤观日",
+  "usable": true,
+  "pass_rate": 1.0,
+  "detail": "成人源宽松校验通过（可用规则: 正文/目录/搜索/发现）",
+  "group": "成人书源",
+  "big_protected": false,
+  "relaxed_adult": true
+ },
+ {
+  "url": "https://www.po18v.com",
+  "name": "🪐珀斯白瓦",
+  "usable": true,
+  "pass_rate": 1.0,
+  "detail": "成人源宽松校验通过（可用规则: 正文/目录/搜索/发现）",
+  "group": "成人书源",
+  "big_protected": false,
+  "relaxed_adult": true
+ },
+ {
+  "url": "https://xiyou.lfunv.com",
+  "name": "▪︎✾柚免费耽美",
+  "usable": true,
+  "pass_rate": 1.0,
+  "detail": "成人源宽松校验通过（可用规则: 正文/目录/搜索/发现）",
+  "group": "成人书源",
+  "big_protected": false,
+  "relaxed_adult": true
+ },
+ {
+  "url": "http://wap.mhtxs.info/",
+  "name": "棉花糖网",
+  "usable": true,
+  "pass_rate": 1.0,
+  "detail": "搜索[ok]关键词[重生] 解析成功 matched=50 样例=[('天元珠', '/153796/'), ('刀道神魔', '/161114/')] | 发现[ok]入口[日点击榜]解析成功 样例=[('夜无疆', '/212007/'), ('我的弟子全是大帝之资', '/185148/')]",
+  "group": "",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://www.xdoupocangqiong.org",
+  "name": "斗破苍穹",
+  "usable": true,
+  "pass_rate": 1.0,
+  "detail": "搜索[ok]关键词[重生] 解析成功 matched=19 样例=[('窃国', '/147975/'), ('少年大元帅', '/16089/')] | 发现[None]无发现页配置",
+  "group": "通常书源,快速书源",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://www.ybsggzyjyxxw.com",
+  "name": "🚬 笔下文学",
+  "usable": true,
+  "pass_rate": 1.0,
+  "detail": "成人源宽松校验通过（可用规则: 正文/目录/搜索）",
+  "group": "成人书源",
+  "big_protected": false,
+  "relaxed_adult": true
+ },
+ {
+  "url": "https://m.88danmei.com",
+  "name": "🌸耽美小说",
+  "usable": true,
+  "pass_rate": 1.0,
+  "detail": "成人源宽松校验通过（可用规则: 正文/目录/搜索）",
+  "group": "成人书源",
+  "big_protected": false,
+  "relaxed_adult": true
+ },
+ {
+  "url": "http://www.qunxs.com",
+  "name": "群小说网-v1",
+  "usable": true,
+  "pass_rate": 1.0,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 1 个）[斗破苍穹]blocked:HTTP 404 | 发现[ok]入口[玄幻]解析成功 样例=[('[综英美]没人能阻止我移民哥谭！', 'http://www.qunxs.com/xiaoshuo_29791.html'), ('穿成反派后死遁是要被龙傲天狠狠', 'http://www.qunxs.com/xiaoshuo_15084.html')]",
+  "group": "群小说网",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://bbxxxx.com",
+  "name": "BB成人🪜",
+  "usable": true,
+  "pass_rate": 1.0,
+  "detail": "成人源宽松校验通过（可用规则: 正文/目录/搜索/发现）",
+  "group": "成人书源",
+  "big_protected": false,
+  "relaxed_adult": true
+ },
+ {
+  "url": "https://doudouzy.com",
+  "name": "🔞豆豆资源",
+  "usable": true,
+  "pass_rate": 1.0,
+  "detail": "成人源宽松校验通过（可用规则: 正文/目录/搜索/发现）",
+  "group": "成人书源",
+  "big_protected": false,
+  "relaxed_adult": true
+ },
+ {
+  "url": "http://www.xbiqukun.com",
+  "name": "笔bswtan",
+  "usable": true,
+  "pass_rate": 1.0,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:解析到 5 条但 URL 均不匹配 bookUrlPattern（可能搜到的不是书籍详情页） | [我的]blocked:解析到 5 条但 URL 均不匹配 bookUrlPattern（可能搜到的不是书籍详情页） | [重生]blocked:解析到 5 条但 URL 均不匹配 bookUrlP | 发现[ok]入口[玄幻小说]解析成功 样例=[('双修就变强，苦修哪有双修香！', 'http://www.xbiqukun.com/175/175934/'), ('系统：我可以进化万物为生灵', 'http://www.xbiqukun.com/176/176087/')]",
+  "group": "花火",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://xingba111.com",
+  "name": "🔞杏吧资源",
+  "usable": true,
+  "pass_rate": 1.0,
+  "detail": "成人源宽松校验通过（可用规则: 正文/目录/搜索/发现）",
+  "group": "成人书源",
+  "big_protected": false,
+  "relaxed_adult": true
+ },
+ {
+  "url": "https://m.rouwenge.com/",
+  "name": "👔 肉文阁网",
+  "usable": true,
+  "pass_rate": 1.0,
+  "detail": "成人源宽松校验通过（可用规则: 正文/目录/搜索/发现）",
+  "group": "成人书源",
+  "big_protected": false,
+  "relaxed_adult": true
+ },
+ {
+  "url": "http://www.sjxs5.org",
+  "name": "⚡无限小说网",
+  "usable": true,
+  "pass_rate": 1.0,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 404 | [我的]blocked:HTTP 404 | [重生]blocked:HTTP 404 | 发现[ok]入口[玄幻]解析成功 样例=[('爷爷，我是重生，真不是鬼上身', 'http://www.sjxs5.org/txt264087.html'), ('冰雪神剑', 'http://www.sjxs5.org/txt330421.html')]",
+  "group": "快速书源 ⚡",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://dadizy11.com",
+  "name": "🔞大地资源",
+  "usable": true,
+  "pass_rate": 1.0,
+  "detail": "成人源宽松校验通过（可用规则: 正文/目录/搜索/发现）",
+  "group": "成人书源",
+  "big_protected": false,
+  "relaxed_adult": true
+ },
+ {
+  "url": "https://heiliaozy.cc",
+  "name": "🔞黑料资源",
+  "usable": true,
+  "pass_rate": 1.0,
+  "detail": "成人源宽松校验通过（可用规则: 正文/目录/搜索/发现）",
+  "group": "成人书源",
+  "big_protected": false,
+  "relaxed_adult": true
+ },
+ {
+  "url": "https://m.suixkan.com",
+  "name": "随看小说-v1",
+  "usable": true,
+  "pass_rate": 1.0,
+  "detail": "搜索[bad]3 个关键词均解析不出书籍 [天下]bad:解析不出书籍 matched=0 | [我的]bad:解析不出书籍 matched=0 | [重生]bad:解析不出书籍 matched=0 | 发现[ok]入口[男生必读]解析成功 样例=[('修罗天帝', 'https://cdn.p.yueyouxs.com/wap/18935/897526e258fdb4d5be17dcee21981242.jpg'), ('都市无敌战神', 'https://cdn.p.yueyouxs.com/wap/207548/1082c278dd5201aa96c312785394591f.jpg')]",
+  "group": "小说",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://m.aijjxs.com",
+  "name": "久久小说",
+  "usable": true,
+  "pass_rate": 1.0,
+  "detail": "搜索[bad]3 个关键词均解析不出书籍 [天下]bad:解析不出书籍 matched=0 | [我的]bad:解析不出书籍 matched=0 | [重生]blocked:请求异常 ReadTimeout | 发现[ok]入口[穿越]解析成功 样例=[('误入寝帐，被疯批反派强取豪夺了/不是疯批反派吗？怎么红眼要抱抱/不是反派吗？怎么要抱抱', '/txt/59235.html'), ('穿成耽美文里的恶毒前妻/穿成耽美文，男主白月光', '/txt/59227.html')]",
+  "group": "花火",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://m.wjzxchina.com",
+  "name": "无极书院（优+）",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]搜索规则依赖脚本/JSONPath（静态无法解析，不判失效） | 发现[blocked]发现规则依赖脚本/JSONPath（静态无法解析，不判失效）",
+  "group": "小说 书源",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://bbs.yamibo.com",
+  "name": "百合会坛（优+）",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]搜索规则依赖脚本/JSONPath（静态无法解析，不判失效） | 发现[blocked]发现规则依赖脚本/JSONPath（静态无法解析，不判失效）",
+  "group": "特殊 书源",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://www.lofter.com",
+  "name": "📂乐乎文章",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]搜索规则依赖脚本/JSONPath（静态无法解析，不判失效） | 发现[blocked]发现规则依赖脚本/JSONPath（静态无法解析，不判失效）",
+  "group": "通常书源 📂,快速书源 ⚡",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://www.huarenv5.com",
+  "name": "华人论坛#书源.com",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[bad]3 个关键词均解析不出书籍 [天下]bad:解析不出书籍 matched=0 | [我的]bad:解析不出书籍 matched=0 | [重生]bad:解析不出书籍 matched=0 | 发现[blocked]发现规则依赖脚本/JSONPath（静态无法解析，不判失效）",
+  "group": "小说·全本 📚",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://www.mgyqw.com",
+  "name": "玫瑰言情网",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 503 | [我的]blocked:HTTP 503 | [重生]blocked:HTTP 503 | 发现[None]无发现页配置",
+  "group": "校验可用",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://www.paopaoxs.cn",
+  "name": "泡泡中文",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 404 | [我的]blocked:HTTP 404 | [重生]blocked:HTTP 404 | 发现[None]无发现页配置",
+  "group": "校验可用",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://m.wushuxs.net",
+  "name": "📂舞文小说",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]搜索规则依赖脚本/JSONPath（静态无法解析，不判失效） | 发现[None]无 ruleExplore.bookList",
+  "group": "通常书源 📂,快速书源 ⚡",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://m.xsw.tw",
+  "name": "台湾小说网",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 503 | [我的]blocked:HTTP 503 | [重生]blocked:HTTP 503 | 发现[None]无 ruleExplore.bookList",
+  "group": "校验可用",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://hareading.com",
+  "name": "悦读小说",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[bad]3 个关键词均解析不出书籍 [天下]bad:解析不出书籍 matched=0 | [我的]bad:解析不出书籍 matched=0 | [重生]bad:解析不出书籍 matched=0 | 发现[blocked]发现规则依赖脚本/JSONPath（静态无法解析，不判失效）",
+  "group": "小说",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://m.ciweiku.com",
+  "name": "刺猬书库",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]搜索规则依赖脚本/JSONPath（静态无法解析，不判失效） | 发现[blocked]发现规则依赖脚本/JSONPath（静态无法解析，不判失效）",
+  "group": "小说",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://www.jingwuxs.com",
+  "name": "精武小说",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 503 | [我的]blocked:HTTP 503 | [重生]blocked:请求异常 ConnectionError | 发现[blocked]3 个入口网络异常/非200 ['玄幻小说', '奇幻小说', '武侠小说']",
+  "group": "临时",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://allcp.net",
+  "name": "📖青花鱼",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 502 | [我的]blocked:HTTP 502 | [重生]blocked:HTTP 502 | 发现[None]无发现页配置",
+  "group": "③📖  论坛",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://wap.ddsk.org/",
+  "name": "顶点中文",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 403 | [我的]blocked:HTTP 403 | [重生]blocked:HTTP 403 | 发现[None]无发现页配置",
+  "group": "书源9号",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://www.janpn.net",
+  "name": "键盘小说",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 1 个）[我的]blocked:请求异常 ReadTimeout | 发现[None]无发现页配置",
+  "group": "通常书源,快速书源",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://ixunshu.net",
+  "name": "🌐 爱寻书网",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 1 个）[剑来]blocked:HTTP 503 | 发现[None]无 ruleExplore.bookList",
+  "group": "校验可用",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://jpxs123.cc/",
+  "name": "精品小说网",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 503 | [我的]blocked:HTTP 503 | [重生]blocked:HTTP 503 | 发现[None]无 ruleExplore.bookList",
+  "group": "校验可用",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://m.x2552.com",
+  "name": "⚡📂吾爱小说",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 404 | [我的]blocked:HTTP 404 | [重生]blocked:HTTP 404 | 发现[None]无发现页配置",
+  "group": "快速书源 ⚡,通常书源 📂",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://www.popo.tw",
+  "name": "📖POPO✈️",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 503 | [我的]blocked:HTTP 503 | [重生]blocked:HTTP 503 | 发现[None]无发现页配置",
+  "group": "③📖  论坛",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://www.yetianlian.la",
+  "name": "夜天连看🎃",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:请求异常 ReadTimeout | [我的]blocked:请求异常 ReadTimeout | [重生]blocked:请求异常 ReadTimeout | 发现[None]无发现页配置",
+  "group": "🌹已检26.10.15",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://www.janpn.net/",
+  "name": "键盘小说",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 1 个）[我的]blocked:请求异常 ReadTimeout | 发现[None]无发现页配置",
+  "group": "2026年11月07日搜索校验",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://api.coolapk.com",
+  "name": "酷安应用（优+）",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 1 个）[阅读]blocked:HTTP 403 | 发现[blocked]3 个入口网络异常/非200 ['阅读▪回复', '阅读▪发布', '阅读▪热度']",
+  "group": "特殊 书源",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://www.xkushu.org",
+  "name": "三五中文",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 404 | [我的]blocked:HTTP 404 | [重生]blocked:HTTP 404 | 发现[None]无 ruleExplore.bookList",
+  "group": "小说",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://s1.ftn178.com",
+  "name": "⚡📂飛天小說",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:请求异常 ReadTimeout | [我的]blocked:请求异常 ReadTimeout | [重生]blocked:请求异常 ReadTimeout | 发现[None]无发现页配置",
+  "group": "小说",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://wap.ddsk.la",
+  "name": "顶点中文",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 403 | [我的]blocked:HTTP 403 | [重生]blocked:HTTP 403 | 发现[blocked]3 个入口网络异常/非200 ['全部小说', '玄幻魔法', '武侠修真']",
+  "group": "小说·全本 📚",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://m.3renwx.com/",
+  "name": "📖笔趣阁(三人文学)",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[bad]1 个关键词均解析不出书籍 [https://m.3renwx.com/book/90/]bad:解析不出书籍 matched=0 | 发现[blocked]3 个入口网络异常/非200 ['https://m.3renwx.com/var fllist = [[\"玄幻\", \"1\"], [\"修真\", \"2\"], [\"都市\", \"3\"], [\"历史\", \"4\"], [\"网游\", \"5\"], [\"科幻\", \"6\"], [\"其他\", \"7\"]];', 'https://m.3renwx.com/var all = [];', 'https://m.3renwx.com/var burl = source.getKey();']",
+  "group": "自己使用,模板",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://www.wenxue88.com",
+  "name": "文学吧包",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]搜索规则依赖脚本/JSONPath（静态无法解析，不判失效） | 发现[None]无发现页配置",
+  "group": "小说",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://www.yetianlian.org",
+  "name": "夜天连看",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 1 个）[万古神帝]blocked:请求异常 ReadTimeout | 发现[None]无发现页配置",
+  "group": "校验可用",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://www.esjzone.one",
+  "name": "📘ESJ Zone",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:请求异常 ReadTimeout | [我的]blocked:请求异常 ReadTimeout | [重生]blocked:请求异常 ReadTimeout | 发现[bad]3 个入口用规则全部解析失败 ['https://www.esjzone.one/var result = [];', 'https://www.esjzone.one/function header(t) {', \"https://www.esjzone.one/result.push({'title': '>> ' + t + ' <<', 'url': '',\"]",
+  "group": "轻文书源 📘",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://www.ymoxuan.com",
+  "name": "👍 衍墨轩③",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 503 | [我的]blocked:请求异常 ReadTimeout | [重生]blocked:HTTP 503 | 发现[None]无发现页配置",
+  "group": "校验可用",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://www.bz88888.net/",
+  "name": "📪第一版主820",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 400 | [我的]blocked:HTTP 400 | [重生]blocked:HTTP 400 | 发现[None]无 ruleExplore.bookList",
+  "group": "小说📖",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://wap.qiqixs.net/",
+  "name": "📂平板电子网#书源.com",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 1 个）[我的]blocked:请求异常 ReadTimeout | 发现[None]无发现页配置",
+  "group": "通常书源 📂",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://www.wikiyuedu.com",
+  "name": "🔖维基阅读",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:请求异常 ReadTimeout | [我的]blocked:请求异常 ReadTimeout | [重生]blocked:请求异常 ReadTimeout | 发现[None]无发现页配置",
+  "group": "校验可用",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://www.esjzone.cc",
+  "name": "异轻纵然（优+++）",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:解析到 1 条但 URL 均不匹配 bookUrlPattern（可能搜到的不是书籍详情页） | [我的]blocked:解析到 5 条但 URL 均不匹配 bookUrlPattern（可能搜到的不是书籍详情页） | [重生]blocked:解析到 5 条但 URL 均不匹配 bookUrlP | 发现[None]无 ruleExplore.bookList",
+  "group": "小说 书源",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://www.23dushu.net",
+  "name": "爱上读书🎈",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 1 个）[重生之]blocked:请求异常 ReadTimeout | 发现[None]无发现页配置",
+  "group": "校验可用",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://wap.80ge.info/",
+  "name": "八零小说",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:请求异常 ReadTimeout | [我的]blocked:请求异常 ConnectionError | [重生]blocked:请求异常 ReadTimeout | 发现[None]无 ruleExplore.bookList",
+  "group": "小说",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://www.pilisf.com",
+  "name": "霹雳书坊",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 1 个）[我的]blocked:HTTP 403 | 发现[blocked]3 个入口网络异常/非200 ['分类', '排行', '新书']",
+  "group": "纳兰验证",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://www.qiufengshuwu.com",
+  "name": "秋风书屋（导）",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 1 个）[剑来]blocked:HTTP 403 | 发现[blocked]3 个入口网络异常/非200 ['https://www.qiufengshuwu.com/var result = [];', 'https://www.qiufengshuwu.com/var push = function(title, url, size) {', 'https://www.qiufengshuwu.com/result.push({\"title\": title, \"url\": url, \"style\": {\"layout_flexGrow\": 1, \"layout_flexBasisPercent\": size}});']",
+  "group": "小说 书源",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://www.ruochenwenxue.com",
+  "name": "🍑若晨文学🍑",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 503 | [我的]blocked:HTTP 503 | [重生]blocked:HTTP 503 | 发现[None]无发现页配置",
+  "group": "临时",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://www.mengyuanshuchengcn.com",
+  "name": "梦远书城[com]",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 403 | [我的]blocked:HTTP 403 | [重生]blocked:HTTP 403 | 发现[None]无发现页配置",
+  "group": "",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://exhentai.org/",
+  "name": "🅴ExHentai",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 503 | [我的]blocked:HTTP 503 | [重生]blocked:HTTP 503 | 发现[blocked]3 个入口网络异常/非200 ['https://exhentai.org// 🅴ExHentai 发现列表：13 项分类，1 原生翻页（站点自身空列表自然终止，不写死上限）', 'https://exhentai.org// ⭐关注 = 实时读 mytags watched 标签拼 OR 搜索(~\"tag$\")，缓存命中零请求，失败回退 /watched', \"https://exhentai.org/function g(k,def){var v='';try{v=String(source.get(k))}catch(e){v=''}if(v==='null'||v==='undefined'||v==='NaN'||v==='')v=def||'';return v}\"]",
+  "group": "🔞 福利",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://ncode.syosetu.com/",
+  "name": "爱写小说（日）",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 503 | [我的]blocked:HTTP 503 | [重生]blocked:HTTP 503 | 发现[blocked]3 个入口网络异常/非200 ['累計ランキングBEST300', '年間ランキングBEST300', '四半期ランキングBEST300']",
+  "group": "小说 书源",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://hetus2.com",
+  "name": "⚡📂河图小说网",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 503 | [我的]blocked:HTTP 503 | [重生]blocked:HTTP 503 | 发现[None]无发现页配置",
+  "group": "通常书源 📂,快速书源 ⚡",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://www.xbotaodz.com",
+  "name": "快眼看书（优+）",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:请求异常 ReadTimeout | [我的]blocked:请求异常 ReadTimeout | [重生]blocked:请求异常 ConnectionError | 发现[None]无 ruleExplore.bookList",
+  "group": "小说 书源",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://www.52shuku.vip",
+  "name": "🎈52书库",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 503 | [我的]blocked:HTTP 503 | [重生]blocked:HTTP 503 | 发现[blocked]3 个入口网络异常/非200 ['现代都市', '穿越重生', '古代架空']",
+  "group": "④🎈  普通",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://m.wushuzw.org",
+  "name": "舞文小说",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]搜索规则依赖脚本/JSONPath（静态无法解析，不判失效） | 发现[None]无 ruleExplore.bookList",
+  "group": "小说·全本 📚",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://m.51eshu.com",
+  "name": "51小说网",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 404 | [我的]blocked:HTTP 404 | [重生]blocked:HTTP 404 | 发现[None]无发现页配置",
+  "group": "",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://www.qb5.ac/",
+  "name": "全本小说",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 404 | [我的]blocked:HTTP 404 | [重生]blocked:HTTP 404 | 发现[blocked]3 个入口网络异常/非200 ['玄幻小说', '修真小说', '都市小说']",
+  "group": "临时",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://lingjingxingzhe.com",
+  "name": "灵境行者",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 503 | [我的]blocked:HTTP 503 | [重生]blocked:HTTP 503 | 发现[None]无发现页配置",
+  "group": "校验可用",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://m.bbiquge8.net",
+  "name": "笔趣阁",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:解析到 5 条但 URL 均不匹配 bookUrlPattern（可能搜到的不是书籍详情页） | [我的]blocked:解析到 5 条但 URL 均不匹配 bookUrlPattern（可能搜到的不是书籍详情页） | [重生]blocked:请求异常 ReadTimeout | 发现[None]无发现页配置",
+  "group": "通常书源,快速书源",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://www.77shuku.la",
+  "name": "东阳小说",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 1 个）[我的]blocked:请求异常 ReadTimeout | 发现[None]无发现页配置",
+  "group": "",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://m.ruochenwenxue.com/",
+  "name": "若晨文学",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 503 | [我的]blocked:HTTP 503 | [重生]blocked:HTTP 503 | 发现[None]无发现页配置",
+  "group": "临时",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://www.gashuw.com/",
+  "name": "歌书网吧（优）",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:请求异常 ReadTimeout | [我的]blocked:请求异常 ReadTimeout | [重生]blocked:请求异常 ReadTimeout | 发现[None]无发现页配置",
+  "group": "小说 书源",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://www.bookfedex.com",
+  "name": "文徒小说",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 1 个）[我的]blocked:请求异常 ReadTimeout | 发现[blocked]3 个入口网络异常/非200 ['玄幻奇幻', '古代言情', '都市小说']",
+  "group": "校验可用",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://m.ajnnan.com",
+  "name": "☘️戊戟武侠☘️",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:请求异常 ReadTimeout | [我的]blocked:HTTP 503 | [重生]blocked:请求异常 ReadTimeout | 发现[None]无发现页配置",
+  "group": "免费,A组",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://www.ybdu.com",
+  "name": "全本小说网①",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 503 | [我的]blocked:请求异常 ConnectionError | [重生]blocked:HTTP 503 | 发现[None]无发现页配置",
+  "group": "临时",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://m.soduzw.com",
+  "name": "搜读中文",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:请求异常 ReadTimeout | [我的]blocked:解析到 5 条但 URL 均不匹配 bookUrlPattern（可能搜到的不是书籍详情页） | [重生]blocked:请求异常 ReadTimeout | 发现[None]无 ruleExplore.bookList",
+  "group": "临时",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://www.yodu.org",
+  "name": "有度中文（优+）",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 503 | [我的]blocked:HTTP 503 | [重生]blocked:HTTP 503 | 发现[blocked]3 个入口网络异常/非200 ['总点击', '月点击', '周点击']",
+  "group": "小说 书源",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://m.xhytd.com",
+  "name": "黄易小说",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:请求异常 ReadTimeout | [我的]blocked:请求异常 ReadTimeout | [重生]blocked:请求异常 ReadTimeout | 发现[None]无 ruleExplore.bookList",
+  "group": "刘皇叔",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://www.biqu.ge",
+  "name": "📖 笔趣阁⑤",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 503 | [我的]blocked:HTTP 503 | [重生]blocked:HTTP 503 | 发现[None]无发现页配置",
+  "group": "校验可用",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://api.yousuu.com",
+  "name": "🌟 优书书评",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 403 | [我的]blocked:HTTP 403 | [重生]blocked:HTTP 403 | 发现[None]无 ruleExplore.bookList",
+  "group": "校验可用",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://www.yoduzw.com",
+  "name": "有度中文",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 503 | [我的]blocked:HTTP 503 | [重生]blocked:HTTP 503 | 发现[blocked]3 个入口网络异常/非200 ['传记回忆', '杂文随笔', '经典历史']",
+  "group": "小说·精选 ⭐",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://m.nsxs5.net/",
+  "name": "言情中文",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 503 | [我的]blocked:HTTP 503 | [重生]blocked:HTTP 503 | 发现[blocked]3 个入口网络异常/非200 ['玄幻', '仙侠', '都市']",
+  "group": "校验可用",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://m.wenxuesk.info",
+  "name": "❤️文学书库",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 1 个）[我的女儿我的家乡]blocked:请求异常 ReadTimeout | 发现[None]无发现页配置",
+  "group": "2026年11月07日",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://www.89ks.com",
+  "name": "当书网/89看书",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 1 个）[快穿]blocked:HTTP 503 | 发现[None]无 ruleExplore.bookList",
+  "group": "校验可用",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://www.banzhu123.com/",
+  "name": "第一版主",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:请求异常 ReadTimeout | [我的]blocked:请求异常 ReadTimeout | [重生]blocked:请求异常 ReadTimeout | 发现[blocked]3 个入口网络异常/非200 ['全部', '海棠耽美', '耽美小说']",
+  "group": "刘皇叔",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://www.wo16.cn",
+  "name": "📚 珊瑚书院",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 1 个）[剑来]blocked:HTTP 503 | 发现[None]无 ruleExplore.bookList",
+  "group": "校验可用",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://www.zw34.net/",
+  "name": "34中文网",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 503 | [我的]blocked:HTTP 503 | [重生]blocked:HTTP 503 | 发现[blocked]3 个入口网络异常/非200 ['玄幻小说', '仙侠修真', '都市言情']",
+  "group": "校验可用",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://wap.dawensk.com",
+  "name": "️达文小说（优+）",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 1 个）[剑来]blocked:请求异常 ReadTimeout | 发现[blocked]3 个入口网络异常/非200 ['http://wap.dawensk.com/var sort=[];', 'http://wap.dawensk.com/var push=(title,url,size)=>sort.push({', 'http://wap.dawensk.com/\"title\": title,']",
+  "group": "小说 书源",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://m.yetianlian.org/",
+  "name": "夜天连看/何以笙箫默",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 1 个）[剑来]blocked:请求异常 ReadTimeout | 发现[blocked]3 个入口网络异常/非200 ['玄幻', '仙侠', '都市']",
+  "group": "校验可用",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://www.bqg7.com/",
+  "name": "🎉笔趣阁⑦⑧",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 404 | [我的]blocked:HTTP 404 | [重生]blocked:HTTP 404 | 发现[None]无发现页配置",
+  "group": "校验可用",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://m.pingshuku.com",
+  "name": "56书库",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:请求异常 ReadTimeout | [我的]blocked:请求异常 ReadTimeout | [重生]blocked:请求异常 ReadTimeout | 发现[None]无发现页配置",
+  "group": "小说·全本 📚",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://www.121du.net",
+  "name": "🎉 一读小说",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]搜索规则依赖脚本/JSONPath（静态无法解析，不判失效） | 发现[None]无 ruleExplore.bookList",
+  "group": "校验可用",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://m.juzixs.vip",
+  "name": "橘子小说/文学迷",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 1 个）[剑来]blocked:HTTP 503 | 发现[None]无 ruleExplore.bookList",
+  "group": "校验可用",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://www.xheiyan.info",
+  "name": "黑岩阅读🎃",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 1 个）[我的美女总裁老婆]blocked:请求异常 ReadTimeout | 发现[None]无发现页配置",
+  "group": "2026年11月07日搜索校验",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://m.wangshuge.com",
+  "name": "👍 望书阁",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:请求异常 ReadTimeout | [我的]blocked:HTTP 503 | [重生]blocked:HTTP 503 | 发现[blocked]3 个入口网络异常/非200 ['日点击榜', '周点击榜', '月点击榜']",
+  "group": "校验可用",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://www.ngread.com",
+  "name": "南瓜夜读",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:请求异常 ReadTimeout | [我的]blocked:请求异常 ReadTimeout | [重生]blocked:请求异常 ReadTimeout | 发现[None]无发现页配置",
+  "group": "校验可用",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://www.biqugewx.info",
+  "name": "❤️笔趣阁WX🎃",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:请求异常 ReadTimeout | [我的]blocked:请求异常 ReadTimeout | [重生]blocked:请求异常 ReadTimeout | 发现[blocked]3 个入口网络异常/非200 ['玄幻小说', '修真小说', '都市小说']",
+  "group": "小说·全本 📚",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://www.dxmwx.org",
+  "name": "大熊猫文学网",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 503 | [我的]blocked:HTTP 503 | [重生]blocked:HTTP 503 | 发现[None]无 ruleExplore.bookList",
+  "group": "校验可用",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://wap.xshuquge.net",
+  "name": "书趣阁",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 1 个）[我的]blocked:请求异常 ReadTimeout | 发现[blocked]3 个入口网络异常/非200 ['http://wap.xshuquge.net/********************分类********************', '玄幻魔法', '武侠修真']",
+  "group": "小说·全本 📚",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://154.37.154.143",
+  "name": "🎉 西红柿网",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 503 | [我的]blocked:HTTP 503 | [重生]blocked:HTTP 503 | 发现[None]无发现页配置",
+  "group": "校验可用",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://www.121ds.cc",
+  "name": "一读小说",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]搜索规则依赖脚本/JSONPath（静态无法解析，不判失效） | 发现[blocked]3 个入口网络异常/非200 ['玄幻奇幻', '武侠仙侠', '都市言情']",
+  "group": "校验可用",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://www.shuquzw.info/",
+  "name": "思路客①",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 1 个）[万族之劫]blocked:请求异常 ReadTimeout | 发现[None]无 ruleExplore.bookList",
+  "group": "校验可用",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://m.zjrtqs.com",
+  "name": "🦋 燃文小说移动版",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 404 | [我的]blocked:HTTP 404 | [重生]blocked:HTTP 404 | 发现[None]无 ruleExplore.bookList",
+  "group": "Push99的AI助手",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://www.alicesw5.homes",
+  "name": "爱丽丝书屋 (ALICESW.COM)",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]搜索规则依赖脚本/JSONPath（静态无法解析，不判失效） | 发现[bad]3 个入口用规则全部解析失败 ['科幻', '经典', '奇幻']",
+  "group": "",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://m.baihexs.com",
+  "name": "☘️百合小说☘️",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 503 | [我的]blocked:HTTP 503 | [重生]blocked:请求异常 ConnectionError | 发现[blocked]3 个入口网络异常/非200 ['玄幻奇幻', '武侠仙侠', '都市言情']",
+  "group": "校验可用",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://www.biquge34.net",
+  "name": "👑 笔趣阁34",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 404 | [我的]blocked:HTTP 404 | [重生]blocked:HTTP 404 | 发现[None]无 ruleExplore.bookList",
+  "group": "小说·全本 📚",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://www.bequ6.org",
+  "name": "必去楼",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:请求异常 ReadTimeout | [我的]blocked:HTTP 503 | [重生]blocked:请求异常 ReadTimeout | 发现[blocked]3 个入口网络异常/非200 ['玄幻小说', '修真小说', '都市小说']",
+  "group": "小说·全本 📚",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://m.bixiaxs.org",
+  "name": "笔下小说网",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 503 | [我的]blocked:HTTP 503 | [重生]blocked:HTTP 503 | 发现[None]无发现页配置",
+  "group": "校验可用",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://m.xgedaa.com",
+  "name": "小疙瘩小说网📱",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]搜索规则依赖脚本/JSONPath（静态无法解析，不判失效） | 发现[None]无发现页配置",
+  "group": "校验可用",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://www.qixiashu.com",
+  "name": "🎉八月文学",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 503 | [我的]blocked:HTTP 503 | [重生]blocked:HTTP 503 | 发现[blocked]3 个入口网络异常/非200 ['连载', '玄幻', '仙侠']",
+  "group": "校验可用",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://www.xpsge.com/",
+  "name": "🎉笔趣阁⑧③",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 403 | [我的]blocked:请求异常 ReadTimeout | [重生]blocked:HTTP 403 | 发现[None]无 ruleExplore.bookList",
+  "group": "校验可用",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://m.woo16.vip/",
+  "name": "Woo16小说",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 503 | [我的]blocked:HTTP 503 | [重生]blocked:HTTP 503 | 发现[blocked]3 个入口网络异常/非200 ['总点击', '月点击', '周点击']",
+  "group": "临时",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://wap.ibashu.org",
+  "name": "无敌小说",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 1 个）[剑来]blocked:请求异常 ReadTimeout | 发现[blocked]3 个入口网络异常/非200 ['http://wap.ibashu.org/var sort=[];', 'http://wap.ibashu.org/var push=(title,url,size)=>sort.push({', 'http://wap.ibashu.org/\"title\": title,']",
+  "group": "",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://www.alicesw7.homes/",
+  "name": "爱丽丝书屋🌸",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 503 | [我的]blocked:HTTP 503 | [重生]blocked:HTTP 503 | 发现[blocked]3 个入口网络异常/非200 ['科幻', '校园', '玄幻']",
+  "group": "花火",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://m.mengyuanshucheng.com",
+  "name": "🌸梦远书城",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 503 | [我的]blocked:请求异常 ReadTimeout | [重生]blocked:HTTP 503 | 发现[None]无发现页配置",
+  "group": "②🌸  常用",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://m.yunxs.info",
+  "name": "云中书库",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 1 个）[高天之上]blocked:请求异常 ReadTimeout | 发现[None]无发现页配置",
+  "group": "校验可用",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://api.aixdzs.com",
+  "name": "爱下电子书",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:请求异常 ReadTimeout | [我的]blocked:请求异常 ReadTimeout | [重生]blocked:请求异常 ReadTimeout | 发现[blocked]发现规则依赖脚本/JSONPath（静态无法解析，不判失效）",
+  "group": "校验可用",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://app.unifans.io",
+  "name": "引力圈 Unifans",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 503 | [我的]blocked:HTTP 503 | [重生]blocked:HTTP 503 | 发现[None]无发现页配置",
+  "group": "自制,引力圈",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://www.mcxs.la",
+  "name": "📂梦书中文",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:请求异常 ConnectionError | [我的]blocked:请求异常 ReadTimeout | [重生]blocked:请求异常 ConnectionError | 发现[blocked]3 个入口网络异常/非200 ['玄幻奇幻', '修真仙侠', '都市青春']",
+  "group": "通常书源 📂,快速书源 ⚡",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://m.bqg332.com",
+  "name": "笔趣阁332",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 1 个）[剑来]blocked:HTTP 404 | 发现[None]无 ruleExplore.bookList",
+  "group": "校验可用",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://m.bqg228.com",
+  "name": "笔趣阁228",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 1 个）[剑来]blocked:HTTP 404 | 发现[None]无 ruleExplore.bookList",
+  "group": "校验可用",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://m.or7.net",
+  "name": "偶然中文-v1",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]搜索规则依赖脚本/JSONPath（静态无法解析，不判失效） | 发现[blocked]发现规则依赖脚本/JSONPath（静态无法解析，不判失效）",
+  "group": "小说",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://reader.browser.miui.com/v2",
+  "name": "小米阅读",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[bad]3 个关键词均解析不出书籍 [我的]bad:解析不出书籍 matched=0 | [重生]bad:解析不出书籍 matched=0 | [天下]blocked:HTTP 404 | 发现[blocked]3 个入口网络异常/非200 ['https://reader.browser.miui.com/v2/sort=[];', 'https://reader.browser.miui.com/v2/push=(title,url,type)=>{', 'https://reader.browser.miui.com/v2/json = JSON.stringify({']",
+  "group": "小说·全本 📚",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://www.huanxiangji.net",
+  "name": "幻想姬",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]搜索规则依赖脚本/JSONPath（静态无法解析，不判失效） | 发现[blocked]3 个入口网络异常/非200 ['玄幻奇幻', '武侠仙侠', '都市言情']",
+  "group": "菠萝包,刺猬猫",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://m.actxt.net",
+  "name": "🌐 安趣阁网",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 1 个）[剑来]blocked:HTTP 503 | 发现[blocked]3 个入口网络异常/非200 ['玄幻小说', '修真小说', '都市小说']",
+  "group": "校验可用",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://m.bqg223.com",
+  "name": "笔趣阁223",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 1 个）[剑来]blocked:HTTP 503 | 发现[None]无 ruleExplore.bookList",
+  "group": "校验可用",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://www.janpn.info",
+  "name": "键盘小说",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:请求异常 ReadTimeout | [我的]blocked:请求异常 ReadTimeout | [重生]blocked:请求异常 ReadTimeout | 发现[blocked]3 个入口网络异常/非200 ['玄幻', '修真', '都市']",
+  "group": "小说·全本 📚",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://www.7017k.net",
+  "name": "💠 七零一七",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 503 | [我的]blocked:HTTP 503 | [重生]blocked:HTTP 503 | 发现[blocked]3 个入口网络异常/非200 ['玄幻奇幻', '仙侠武侠', '都市言情']",
+  "group": "校验可用",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://www.75zhongwen.com/",
+  "name": "🌸 起舞中文",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 1 个）[青春]blocked:HTTP 503 | 发现[blocked]3 个入口网络异常/非200 ['总 榜', '月 榜', '周 榜']",
+  "group": "校验可用",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://www.maxshuku.com/",
+  "name": "醉读小说",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:请求异常 ReadTimeout | [我的]blocked:HTTP 404 | [重生]blocked:请求异常 ReadTimeout | 发现[blocked]3 个入口网络异常/非200 ['http://www.maxshuku.com/sort=[];', 'http://www.maxshuku.com/push=(title,url,type1,type2)=>sort.push({', 'http://www.maxshuku.com/title: title,']",
+  "group": "2026年11月07日",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://m.ai9w.com/",
+  "name": "爱看小说",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 1 个）[凡人]blocked:请求异常 ReadTimeout | 发现[None]无 ruleExplore.bookList",
+  "group": "校验可用",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://m2.tyvvxw.cc",
+  "name": "📂天意文学",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 1 个）[我的]blocked:请求异常 ReadTimeout | 发现[None]无发现页配置",
+  "group": "通常书源 📂",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://m.seyuwen.com",
+  "name": "色欲文",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 503 | [我的]blocked:HTTP 503 | [重生]blocked:HTTP 503 | 发现[None]无 ruleExplore.bookList",
+  "group": "刘皇叔",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://m.bqg330.com",
+  "name": "笔趣阁330",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 1 个）[剑来]blocked:HTTP 404 | 发现[None]无 ruleExplore.bookList",
+  "group": "校验可用",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://colorful-fantasybooks.com",
+  "name": "🗨️缤纷幻想",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 503 | [我的]blocked:HTTP 503 | [重生]blocked:HTTP 503 | 发现[blocked]3 个入口网络异常/非200 ['奇幻', '都市', '耽美']",
+  "group": "校验可用",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://m.bqg220.com",
+  "name": "笔趣阁220",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 1 个）[剑来]blocked:HTTP 404 | 发现[None]无 ruleExplore.bookList",
+  "group": "校验可用",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://www.haitangzhu.com",
+  "name": "🎈1gtxt",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:请求异常 ReadTimeout | [我的]blocked:HTTP 503 | [重生]blocked:HTTP 503 | 发现[None]无发现页配置",
+  "group": "④🎈  普通",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://www.woo16.vip",
+  "name": "创维小说",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 503 | [我的]blocked:HTTP 503 | [重生]blocked:HTTP 503 | 发现[blocked]3 个入口网络异常/非200 ['总收藏榜', '最新入库', '最近更新']",
+  "group": "临时",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://www.599yo.com",
+  "name": "599小说网",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:请求异常 ReadTimeout | [我的]blocked:请求异常 ReadTimeout | [重生]blocked:请求异常 ReadTimeout | 发现[None]无发现页配置",
+  "group": "自制书源",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://www.qb50.com",
+  "name": "🎉 全本小说",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 404 | [我的]blocked:HTTP 404 | [重生]blocked:HTTP 404 | 发现[blocked]3 个入口网络异常/非200 ['玄幻魔法', '仙侠修真', '都市言情']",
+  "group": "临时",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://m.121du.net/",
+  "name": "⚡一读小说",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 503 | [我的]blocked:HTTP 503 | [重生]blocked:HTTP 503 | 发现[None]无发现页配置",
+  "group": "校验可用",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://66story.com",
+  "name": "66story",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 403 | [我的]blocked:HTTP 403 | [重生]blocked:HTTP 403 | 发现[blocked]3 个入口网络异常/非200 ['最新', '免费', '首页']",
+  "group": "看书,18+",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://m.duwanjuan.info",
+  "name": "读万卷🎃#3",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 1 个）[剑来]blocked:请求异常 ReadTimeout | 发现[blocked]3 个入口网络异常/非200 ['玄幻魔法', '武侠修真', '都市言情']",
+  "group": "书源8号",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://api.xingliangglobal.com/",
+  "name": "丁丁小说（优+）",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:请求异常 ReadTimeout | [我的]blocked:请求异常 ReadTimeout | [重生]blocked:请求异常 ReadTimeout | 发现[None]无 ruleExplore.bookList",
+  "group": "小说 书源",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://www.jimixs2.com",
+  "name": "吉米小说网",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:请求异常 ReadTimeout | [我的]blocked:请求异常 ReadTimeout | [重生]blocked:请求异常 ReadTimeout | 发现[None]无发现页配置",
+  "group": "小说",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://www.yruan.com/",
+  "name": "亿软网",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:请求异常 ReadTimeout | [我的]blocked:请求异常 ReadTimeout | [重生]blocked:解析到 5 条但 URL 均不匹配 bookUrlPattern（可能搜到的不是书籍详情页） | 发现[None]无发现页配置",
+  "group": "校验可用",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://www.biqushu.org",
+  "name": "笔趣书",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:请求异常 ReadTimeout | [我的]blocked:请求异常 ReadTimeout | [重生]blocked:请求异常 ReadTimeout | 发现[None]无发现页配置",
+  "group": "自用书源",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://wap.ishuquge.la",
+  "name": "书趣阁-3:14",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 503 | [我的]blocked:请求异常 ReadTimeout | [重生]blocked:HTTP 503 | 发现[blocked]3 个入口网络异常/非200 ['玄幻魔法', '武侠修真', '都市言情']",
+  "group": "校验可用",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://wap.xshuquge.info",
+  "name": "⚡📂书趣阁",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 404 | [我的]blocked:请求异常 ReadTimeout | [重生]blocked:请求异常 ReadTimeout | 发现[None]无发现页配置",
+  "group": "快速书源 ⚡,通常书源 📂",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://www.biquw.la",
+  "name": "🎉 必去小说",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:请求异常 ReadTimeout | [我的]blocked:请求异常 ReadTimeout | [重生]blocked:请求异常 ReadTimeout | 发现[blocked]3 个入口网络异常/非200 ['默认', '总榜', '月榜']",
+  "group": "校验可用",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://wap.wanshuwu.com",
+  "name": "🔖万书屋",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:请求异常 ReadTimeout | [我的]blocked:请求异常 ReadTimeout | [重生]blocked:请求异常 ReadTimeout | 发现[blocked]3 个入口网络异常/非200 ['玄幻魔法', '仙侠修真', '都市言情']",
+  "group": "校验可用",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://00txs.com",
+  "name": "🎉 九桃小说",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:请求异常 ReadTimeout | [我的]blocked:请求异常 ReadTimeout | [重生]blocked:请求异常 ReadTimeout | 发现[blocked]3 个入口网络异常/非200 ['总点击榜', '最新入库', '最近更新']",
+  "group": "校验可用",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://www.5271.net",
+  "name": "📖5200小说网(5271)",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:请求异常 ReadTimeout | [我的]blocked:请求异常 ReadTimeout | [重生]blocked:请求异常 ReadTimeout | 发现[blocked]3 个入口网络异常/非200 ['武侠', '言情', '玄幻']",
+  "group": "AI",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://www.taozitxt.top/",
+  "name": "📂桃子小说",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:请求异常 ReadTimeout | [我的]blocked:请求异常 ReadTimeout | [重生]blocked:请求异常 ReadTimeout | 发现[blocked]3 个入口网络异常/非200 ['综合类型', '玄幻魔法', '仙侠修真']",
+  "group": "通常书源 📂",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://www.bookben5.net",
+  "name": "📂免费电子书",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 1 个）[伪戒]blocked:请求异常 ReadTimeout | 发现[blocked]3 个入口网络异常/非200 ['玄幻小说', '修真小说', '都市小说']",
+  "group": "通常书源 📂",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://android.jjwxc.net♦",
+  "name": "💰晋江文学①",
+  "usable": false,
+  "pass_rate": 0.5,
+  "detail": "搜索[bad]3 个关键词均解析不出书籍 [天下]bad:解析不出书籍 matched=0 | [我的]bad:解析不出书籍 matched=0 | [重生]bad:解析不出书籍 matched=0 | 发现[None]无 ruleExplore.bookList",
+  "group": "校验可用",
+  "big_protected": true,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://android.jjwxc.net/",
+  "name": "📃晋江文学城",
+  "usable": false,
+  "pass_rate": 0.5,
+  "detail": "搜索[bad]3 个关键词均解析不出书籍 [天下]bad:解析不出书籍 matched=0 | [我的]bad:解析不出书籍 matched=0 | [重生]bad:解析不出书籍 matched=0 | 发现[None]无 ruleExplore.bookList",
+  "group": "校验可用",
+  "big_protected": true,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://w.heiyan.com",
+  "name": "❤️w黑岩小说🎃",
+  "usable": false,
+  "pass_rate": 0.5,
+  "detail": "搜索[bad]3 个关键词均解析不出书籍 [天下]bad:解析不出书籍 matched=0 | [我的]bad:解析不出书籍 matched=0 | [重生]bad:解析不出书籍 matched=0 | 发现[None]无发现页配置",
+  "group": "通常书源,快速书源",
+  "big_protected": true,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://w2.heiyan.com",
+  "name": "黑岩小说",
+  "usable": false,
+  "pass_rate": 0.5,
+  "detail": "搜索[bad]3 个关键词均解析不出书籍 [天下]bad:解析不出书籍 matched=0 | [我的]bad:解析不出书籍 matched=0 | [重生]bad:解析不出书籍 matched=0 | 发现[None]无发现页配置",
+  "group": "正版",
+  "big_protected": true,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://book.sfacg.com",
+  "name": "📖 SF轻小说",
+  "usable": true,
+  "pass_rate": 1.0,
+  "detail": "搜索[ok]关键词[重生] 解析成功 matched=30 样例=[('重生后也难逃她的爱', 'https://book.sfacg.com/Novel/506050'), ('重生就想攻略我试问少女您配吗', 'https://book.sfacg.com/Novel/180959')] | 发现[None]无发现页配置",
+  "group": "校验可用",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://www.kepub.net",
+  "name": "可阅文学/KEPUB 中英公版书库",
+  "usable": true,
+  "pass_rate": 1.0,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 502 | [我的]blocked:HTTP 502 | [重生]blocked:HTTP 502 | 发现[ok]入口[全部书籍]解析成功 样例=[('扬鞭集', '/book/730552'), ('花弄影集', '/book/708592')]",
+  "group": "中英/公版",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://xchina.co/",
+  "name": "✈️ 小黄书(聚合)-夜明空",
+  "usable": true,
+  "pass_rate": 1.0,
+  "detail": "成人源宽松校验通过（可用规则: 正文/目录/搜索/发现）",
+  "group": "成人书源",
+  "big_protected": false,
+  "relaxed_adult": true
+ },
+ {
+  "url": "https://www.3004ss.com",
+  "name": "三四娱乐",
+  "usable": true,
+  "pass_rate": 1.0,
+  "detail": "搜索[ok]关键词[重生] 解析成功 matched=4 样例=[('重生险境', 'https://www.3004ss.com/post/292288669.html'), ('重生之长枪无敌/重生成为大只佬', 'https://www.3004ss.com/post/291438138.html')] | 发现[ok]入口[美女写真]解析成功 样例=[('あまつ様写真集《あまつまりなは実在する。》...', 'https://www.3004ss.com/post/101430210.html'), ('奥山和纱写真集《優艶》高清全本', 'https://www.3004ss.com/post/101430211.html')]",
+  "group": "",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://m.chuangshi.qq.com",
+  "name": "💰 创世中文",
+  "usable": true,
+  "pass_rate": 1.0,
+  "detail": "搜索[bad]3 个关键词均解析不出书籍 [天下]bad:解析不出书籍 matched=20 | [我的]bad:解析不出书籍 matched=20 | [重生]bad:解析不出书籍 matched=20 | 发现[ok]入口[玄幻]解析成功 样例=[('宿命之环', '//m.chuangshi.qq.com/detail/46370336'), ('这个武圣血条太厚', '//m.chuangshi.qq.com/detail/49918661')]",
+  "group": "正版书源",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://m.lanmosy.com",
+  "name": "蓝墨书院【修复正文】",
+  "usable": true,
+  "pass_rate": 1.0,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:解析到 5 条但 URL 均不匹配 bookUrlPattern（可能搜到的不是书籍详情页） | [我的]blocked:解析到 5 条但 URL 均不匹配 bookUrlPattern（可能搜到的不是书籍详情页） | [重生]blocked:解析到 5 条但 URL 均不匹配 bookUrlP | 发现[ok]入口[全部最新]解析成功 样例=[('这个超人过于有人气', '/novel/234778/'), ('萌娃四岁半，带妈在娃综嘎嘎乱杀', '/novel/234777/')]",
+  "group": "国内小说",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://www.biquge555.net",
+  "name": "笔趣阁(biquge555)",
+  "usable": true,
+  "pass_rate": 1.0,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:解析到 5 条但 URL 均不匹配 bookUrlPattern（可能搜到的不是书籍详情页） | [我的]blocked:解析到 5 条但 URL 均不匹配 bookUrlPattern（可能搜到的不是书籍详情页） | [重生]blocked:解析到 5 条但 URL 均不匹配 bookUrlP | 发现[ok]入口[武侠修真]解析成功 样例=[('仙株', '/book/68655/'), ('怜神之梦', '/book/68250/')]",
+  "group": "书源生成",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://www.sz-art.cn",
+  "name": "深圳文学艺术网",
+  "usable": true,
+  "pass_rate": 1.0,
+  "detail": "搜索[bad]3 个关键词均解析不出书籍 [天下]bad:解析不出书籍 matched=0 | [我的]bad:解析不出书籍 matched=0 | [重生]bad:解析不出书籍 matched=0 | 发现[ok]入口[艺苑杂坛]解析成功 样例=[('“编辑来信：好稿是改出来的”主题讲座 在深圳市文艺创作中心举行', 'https://www.sz-art.cn/sz-art/wyjp/content/post_2002385.html'), ('中共深圳市葡萄酒文化研究会支部委员会 党员大会暨成立大会胜利召开', 'https://www.sz-art.cn/sz-art/wyjp/content/post_2001371.html')]",
+  "group": "文艺资讯",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://www.bixwx.net",
+  "name": "笔下中文网",
+  "usable": true,
+  "pass_rate": 1.0,
+  "detail": "搜索[ok]关键词[我的] 解析成功 matched=101 样例=[('魔法废土求生：我的蓝条无限长！', '/bx/66vj/'), ('游戏入侵：我的悟性都要溢出了', '/bx/6ou7/')] | 发现[blocked]3 个入口网络异常/非200 ['玄幻', '仙侠', '都市']",
+  "group": "小说",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://www.ldxsw.co",
+  "name": "零点小书屋",
+  "usable": true,
+  "pass_rate": 1.0,
+  "detail": "搜索[bad]3 个关键词均解析不出书籍 [天下]bad:解析不出书籍 matched=0 | [我的]bad:解析不出书籍 matched=0 | [重生]bad:解析不出书籍 matched=0 | 发现[ok]入口[首页]解析成功 样例=[('', 'https://www.ldxsw.co/57_57204/'), ('', 'https://www.ldxsw.co/49_49981/')]",
+  "group": "📖阅读 书源",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://www.xbiqugu.net",
+  "name": "香书小说-v1",
+  "usable": true,
+  "pass_rate": 1.0,
+  "detail": "搜索[ok]关键词[天下] 解析成功 matched=50 样例=[('天下', 'http://www.ibiqugu.net/35/35120/'), ('倾天下', 'http://www.ibiqugu.net/31/31240/')] | 发现[blocked]3 个入口网络异常/非200 ['玄幻', '修真', '都市']",
+  "group": "小说",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://h5.17k.com/",
+  "name": "🍊 17K小说网",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 405 | [我的]blocked:HTTP 405 | [重生]blocked:HTTP 405 | 发现[None]无发现页配置",
+  "group": "校验可用",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://www.quyuewang.cn",
+  "name": "趣阅小说网",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]搜索规则依赖脚本/JSONPath（静态无法解析，不判失效） | 发现[None]无发现页配置",
+  "group": "小说",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://www.17k.com",
+  "name": "🔖17K小说③",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 405 | [我的]blocked:HTTP 405 | [重生]blocked:HTTP 405 | 发现[None]无发现页配置",
+  "group": "校验可用",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://lgqm.huijiwiki.com/wiki/",
+  "name": "🔖临高启明同人",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 403 | [我的]blocked:HTTP 403 | [重生]blocked:HTTP 403 | 发现[None]无 ruleExplore.bookList",
+  "group": "校验可用",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://mailinstory.com",
+  "name": "麦林文学网",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 500 | [我的]blocked:HTTP 500 | [重生]blocked:HTTP 500 | 发现[blocked]3 个入口网络异常/非200 ['全部书库', '好书推荐', '热门书籍']",
+  "group": "原创文学",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://m.manhuatai.com",
+  "name": "🗒 妙华台藏",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 503 | [我的]blocked:HTTP 503 | [重生]blocked:HTTP 503 | 发现[blocked]3 个入口网络异常/非200 ['人气', '更新', '评分']",
+  "group": "校验可用",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://www.shoudashu.com",
+  "name": "手打书",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 403 | [我的]blocked:HTTP 403 | [重生]blocked:HTTP 403 | 发现[blocked]3 个入口网络异常/非200 ['玄幻奇幻', '武侠仙侠', '都市言情']",
+  "group": "小说",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://www.lutang.cn",
+  "name": "鹿糖故事",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 400 | [我的]blocked:HTTP 400 | [重生]blocked:HTTP 400 | 发现[bad]3 个入口用规则全部解析失败 ['最新上架', '人气热榜', '会员专享']",
+  "group": "短篇/情感",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://www.apap.net",
+  "name": "全本小说",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 1 个）[剑来]blocked:HTTP 403 | 发现[None]无 ruleExplore.bookList",
+  "group": "📚小说 书源",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://youyouxs.com",
+  "name": "友友小说",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]搜索规则依赖脚本/JSONPath（静态无法解析，不判失效） | 发现[None]无 ruleExplore.bookList",
+  "group": "小说",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://kemono.cr",
+  "name": "Kemono",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 503 | [我的]blocked:HTTP 503 | [重生]blocked:HTTP 503 | 发现[blocked]3 个入口网络异常/非200 ['https://kemono.cr/api/v1/posts?o=0', 'https://kemono.cr/api/v1/posts?o=1500', 'https://kemono.cr/api/v1/posts?o=7500']",
+  "group": "小说",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://www.fywenxue.cn",
+  "name": "飞扬文学网",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[bad]3 个关键词均解析不出书籍 [天下]bad:解析不出书籍 matched=0 | [我的]bad:解析不出书籍 matched=0 | [重生]bad:解析不出书籍 matched=0 | 发现[blocked]3 个入口网络异常/非200 ['男频', '女频', '玄幻奇幻']",
+  "group": "在线读书",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://sto9.com",
+  "name": "✈思兔閱讀✈",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 403 | [我的]blocked:HTTP 403 | [重生]blocked:HTTP 403 | 发现[blocked]3 个入口网络异常/非200 ['全部分類', '玄幻奇幻', '武俠仙俠']",
+  "group": "小说",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://www.yuejianwenxue.com",
+  "name": "📂阅见文学",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]搜索规则依赖脚本/JSONPath（静态无法解析，不判失效） | 发现[blocked]发现规则依赖脚本/JSONPath（静态无法解析，不判失效）",
+  "group": "通常书源 📂,已改写发现",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://www.yqk.net",
+  "name": "💗 言情小说",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 404 | [我的]blocked:HTTP 404 | [重生]blocked:HTTP 404 | 发现[None]无 ruleExplore.bookList",
+  "group": "校验可用",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://m.wshuw.net",
+  "name": "万书网",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 404 | [我的]blocked:HTTP 404 | [重生]blocked:HTTP 404 | 发现[bad]3 个入口用规则全部解析失败 ['最近更新', '玄幻', '武侠']",
+  "group": "小说",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://www.quanmai.net/",
+  "name": "🔰 落叶书屋",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 404 | [我的]blocked:HTTP 404 | [重生]blocked:HTTP 404 | 发现[None]无发现页配置",
+  "group": "",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://www.zzwenxue.com",
+  "name": "掌中文学网",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[bad]3 个关键词均解析不出书籍 [天下]bad:解析不出书籍 matched=0 | [我的]bad:解析不出书籍 matched=0 | [重生]bad:解析不出书籍 matched=0 | 发现[blocked]3 个入口网络异常/非200 ['玄幻奇幻', '现代都市', '仙侠武侠']",
+  "group": "原创文学",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://www.shijiemingzhu.com",
+  "name": "世界名著网",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 520 | [我的]blocked:HTTP 520 | [重生]blocked:HTTP 400 | 发现[blocked]3 个入口网络异常/非200 ['最近更新', '中国名著', '世界名著']",
+  "group": "综合/名著",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://m.91banzhu.store/book/index.html",
+  "name": "🍉 91版主",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 403 | [我的]blocked:HTTP 403 | [重生]blocked:HTTP 403 | 发现[blocked]3 个入口网络异常/非200 ['更新', '新书', '其他']",
+  "group": "",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://www.ttd3.cn",
+  "name": "📚天天读书",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:请求异常 ConnectionError | [我的]blocked:请求异常 ConnectionError | [重生]blocked:请求异常 ConnectionError | 发现[None]无发现页配置",
+  "group": "⑦📚  出版",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://www.qinqinxs.com",
+  "name": "亲亲小说网",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 403 | [我的]blocked:HTTP 403 | [重生]blocked:HTTP 403 | 发现[blocked]3 个入口网络异常/非200 ['玄幻奇幻', '武侠仙侠', '都市言情']",
+  "group": "自制",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://www.51ss.com",
+  "name": "📂51小说网",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 1 个 / 异常 2 个）[重生]bad:解析不出书籍 matched=20 | [天下]blocked:请求异常 ReadTimeout | [我的]blocked:请求异常 ReadTimeout | 发现[None]无 ruleExplore.bookList",
+  "group": "通常书源 📂,已改写发现",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://www.quduxs.com",
+  "name": "趣读小说网",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 503 | [我的]blocked:请求异常 ReadTimeout | [重生]blocked:HTTP 503 | 发现[None]无发现页配置",
+  "group": "小说",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://www.txtdd.top",
+  "name": "瀚海书阁",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 503 | [我的]blocked:HTTP 503 | [重生]blocked:请求异常 ConnectionError | 发现[None]无发现页配置",
+  "group": "小说",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://www.xs.com/",
+  "name": "全本小说",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:请求异常 ReadTimeout | [我的]blocked:请求异常 ReadTimeout | [重生]blocked:请求异常 ReadTimeout | 发现[None]无发现页配置",
+  "group": "小说",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://www.xbiqusa.net/",
+  "name": "⚡📂笔趣小说",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 503 | [我的]blocked:HTTP 503 | [重生]blocked:HTTP 503 | 发现[None]无发现页配置",
+  "group": "快速书源 ⚡,通常书源 📂",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://www.85novel.com",
+  "name": "✈85小說網✈",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 503 | [我的]blocked:HTTP 403 | [重生]blocked:HTTP 503 | 发现[blocked]3 个入口网络异常/非200 ['最新更新', '玄幻奇幻', '仙俠武俠']",
+  "group": "小说",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://www.xbiquge.la",
+  "name": "新笔趣阁",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 503 | [我的]blocked:请求异常 ReadTimeout | [重生]blocked:请求异常 ReadTimeout | 发现[None]无发现页配置",
+  "group": "校验可用",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://www.zyshuwu.com",
+  "name": "自由书屋",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:请求异常 ReadTimeout | [我的]blocked:HTTP 503 | [重生]blocked:HTTP 503 | 发现[blocked]1 个入口网络异常/非200 ['玄幻奇幻']",
+  "group": "发现",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://m.hgqxs.com",
+  "name": "🌐 红甘泉网",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 1 个）[诸天万界]blocked:请求异常 ReadTimeout | 发现[None]无 ruleExplore.bookList",
+  "group": "校验可用",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://m.vipxiaoshuo.info",
+  "name": "VIP中文（发现）",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 1 个 / 异常 2 个）[重生]bad:解析不出书籍 matched=0 | [天下]blocked:HTTP 503 | [我的]blocked:HTTP 503 | 发现[blocked]3 个入口网络异常/非200 ['玄幻奇幻', '武侠仙侠', '都市生活']",
+  "group": "发现型",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://fapi.fanxxs.com/",
+  "name": "繁星小说",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 503 | [我的]blocked:HTTP 503 | [重生]blocked:请求异常 ReadTimeout | 发现[blocked]3 个入口网络异常/非200 ['https://fapi.fanxxs.com/sort=[];', 'https://fapi.fanxxs.com/push=(title,url,type1,type2)=>sort.push({', 'https://fapi.fanxxs.com/title: title,']",
+  "group": "📚小说 书源",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://www.gedexs.com",
+  "name": "📂果文学网",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 404 | [我的]blocked:请求异常 ReadTimeout | [重生]blocked:HTTP 404 | 发现[blocked]3 个入口网络异常/非200 ['玄幻奇幻', '武侠仙侠', '都市言情']",
+  "group": "通常书源 📂",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://m.kenshubiquge.com",
+  "name": "啃书笔趣阁",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:请求异常 ReadTimeout | [我的]blocked:HTTP 404 | [重生]blocked:HTTP 404 | 发现[bad]3 个入口用规则全部解析失败 ['全本小说', '总点击榜', '月点击榜']",
+  "group": "小说",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://m.vipxiaoshuo.org",
+  "name": "VIP小说",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 503 | [我的]blocked:HTTP 503 | [重生]blocked:HTTP 503 | 发现[bad]3 个入口用规则全部解析失败 ['玄幻奇幻', '武侠仙侠', '都市异能']",
+  "group": "小说",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "https://m.shubiquge.com",
+  "name": "书笔趣阁",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:HTTP 503 | [我的]blocked:HTTP 404 | [重生]blocked:HTTP 503 | 发现[bad]3 个入口用规则全部解析失败 ['全本小说', '总点击榜', '月点击榜']",
+  "group": "小说",
+  "big_protected": false,
+  "relaxed_adult": false
+ },
+ {
+  "url": "http://www.uufor.com",
+  "name": "蚂蚁文学网",
+  "usable": null,
+  "pass_rate": 0.6,
+  "detail": "搜索[blocked]关键词请求多数异常，无法判定（200但解析不出 0 个 / 异常 3 个）[天下]blocked:请求异常 ReadTimeout | [我的]blocked:请求异常 ReadTimeout | [重生]blocked:请求异常 ReadTimeout | 发现[blocked]3 个入口网络异常/非200 ['玄幻', '武侠', '言情']",
+  "group": "小说",
+  "big_protected": false,
+  "relaxed_adult": false
+ }
+]

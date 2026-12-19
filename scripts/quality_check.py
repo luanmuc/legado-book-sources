@@ -136,7 +136,8 @@ def layer4_content(host):
         # 域名停放/出售：比 WAF 更优先，停放壳常带 Cloudflare 外壳
         low = html[:8000].lower()
         if ('parklogic' in low or 'is for sale' in low or 'domain for sale' in low
-                or '域名出售' in html[:3000]):
+                or '域名出售' in html[:3000] or '正在出售' in html[:3000]
+                or 'afternic' in low or 'buy this domain' in low):
             return {"cls": "域名废弃", "title": title or "域名停放/出售"}
         if WAF_TITLE_RE.search(title):
             return {"cls": "WAF保留", "title": title}

@@ -60,7 +60,7 @@ SAFE = re.compile(r'[^a-z0-9.]')
 # 换取更硬的判据：只有 title 明说「出售/停运/赌博/影视」才算，跨域交给下面的
 # REDIRECT_DEAD 按落地域名判（同族换域名不算死）。
 DEAD_TITLE = re.compile(
-    r'for sale|出售中|域名出售|域名 - 域名|is registered at|'
+    r'for sale|出售中|域名出售|正在出售|域名 - 域名|is registered at|afternic|godaddy|买域名|buy this domain|website not found|'
     r'聚名网|域名抢注|老域名买卖|'
     r'welcome to nginx|http server test page|welcome to openresty|'
     r'读书业务关停|关停公告|'
@@ -128,8 +128,12 @@ async def capture(browser, sem, idx, url):
                 rec['links'] = len(re.findall(r'>[^<>\s]{2,20}</a>', html))
                 # 域名停放/出售是硬证据：parklogic 停放壳的字节数全网一致（~5.5KB）
                 low = html[:8000].lower()
+                # 2026-12-19 补：GoDaddy/Afternic 停放页中文写「域名正在出售」，
+                # 且标题是 Loading https://www.afternic.com/forsale... ，原词表都没覆盖
                 rec['parked'] = ('parklogic' in low or 'is for sale' in low
-                                 or '域名出售' in html[:3000] or 'domain for sale' in low)
+                                 or '域名出售' in html[:3000] or '正在出售' in html[:3000]
+                                 or 'domain for sale' in low or 'afternic' in low
+                                 or 'godaddy' in low or 'buy this domain' in low)
                 await page.screenshot(path=path, full_page=False)
             except Exception as e:
                 rec['err'] = type(e).__name__

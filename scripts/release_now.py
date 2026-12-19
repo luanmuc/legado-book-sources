@@ -29,7 +29,7 @@ def main():
     print(f"源 {len(books)} | 规则 {len(rules)} | 大厂 {big}")
 
     ok = auto_publish(len(books), big, mode="auto",
-                      stats={"来源": "push 触发", "源数": len(books)})
+                      stats={"来源": "push 触发", "big_sites": big})
     if not ok:
         print("::error::发版未完成（Release 未建成或 asset 不齐）")
         return 1

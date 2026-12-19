@@ -90,21 +90,18 @@ def build_release_meta(tag, final_count, rules_count, mode="manual", stats=None)
     stats = stats or {}
     if mode == "auto":
         title = f"【自动】{tag} · {final_count} 源"
-        body = (f"**自动发布**（云端定时任务，{datetime.now().strftime('%Y-%m-%d')}）\n\n"
+        body = (f"**推送触发发布**（{datetime.now().strftime('%Y-%m-%d')}）\n\n"
                 f"- 书源总数：**{final_count}** 个纯小说源\n"
                 f"- 净化规则：{rules_count} 条\n"
-                f"- 大厂正版：{stats.get('big_sites', 12)} 个（顺序固定）\n\n"
-                f"**校验口径：只判域名存活**\n"
-                f"明确死站（DNS 失败 / 连接被拒 / 4xx / 5xx）已剔除；"
-                f"响应超时与代理异常的源一律保留。\n"
-                f"内容真实性（搜索/发现能否解析出书）**未校验**——这一步只有国内网络能判。\n\n"
-                f"如果你要的是已验证可用的源，请选标题不带【自动】的版本。")
+                f"- 大厂正版：{stats.get('big_sites', 0)} 个（顺序固定）\n\n"
+                f"**校验口径以本批实际执行为准**，逐版说明见 README 的更新日志；"
+                f"本版的清理与晋升明细同样记录在 README 与 `notes/PROGRESS.md`。")
     else:
         title = f"{tag} · {final_count} 源（完整校验）"
         body = (f"**手动发布**（国内网络完整校验，{datetime.now().strftime('%Y-%m-%d')}）\n\n"
                 f"- 书源总数：**{final_count}** 个纯小说源\n"
                 f"- 净化规则：{rules_count} 条\n"
-                f"- 大厂正版：{stats.get('big_sites', 12)} 个（顺序固定）\n\n"
+                f"- 大厂正版：{stats.get('big_sites', 0)} 个（顺序固定）\n\n"
                 f"**校验口径：域名存活 + 内容真实性**\n"
                 f"每个源用 3 个通用关键词真实请求，搜索或发现至少一项能解析出书才保留；"
                 f"连续两个关键词 200 却解析不出才判失效，单次 200 其余超时按待验保留。")
