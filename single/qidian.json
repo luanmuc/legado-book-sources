@@ -1,0 +1,62 @@
+[
+  {
+    "bookSourceComment": "发现页已改用手机版榜单/分类（m.qidian.com），点开书籍自动走主站详情页。\n发现为空或目录加载失败时，点登录验证一下；想看订阅章节，点登录，在我的书架那里登录。",
+    "bookSourceGroup": "大厂正版",
+    "bookSourceName": "起点中文",
+    "bookSourceType": 0,
+    "bookSourceUrl": "https://www.qidian.com",
+    "bookUrlPattern": "https://www.qidian.com/book/\\d+",
+    "customButton": false,
+    "customOrder": 1,
+    "enabled": true,
+    "enabledCookieJar": false,
+    "enabledExplore": true,
+    "eventListener": false,
+    "exploreUrl": "[{\"title\": \"✦ 男生榜单 ✦\", \"url\": \"\", \"style\": {\"layout_flexBasisPercent\": 1}}, {\"title\": \"月票榜\", \"url\": \"https://m.qidian.com/rank/yuepiao/\", \"style\": {\"layout_flexBasisPercent\": 0.29}}, {\"title\": \"畅销榜\", \"url\": \"https://m.qidian.com/rank/hotsales/\", \"style\": {\"layout_flexBasisPercent\": 0.29}}, {\"title\": \"书友榜\", \"url\": \"https://m.qidian.com/rank/newfans/\", \"style\": {\"layout_flexBasisPercent\": 0.29}}, {\"title\": \"推荐榜\", \"url\": \"https://m.qidian.com/rank/rec/\", \"style\": {\"layout_flexBasisPercent\": 0.29}}, {\"title\": \"阅读指数榜\", \"url\": \"https://m.qidian.com/rank/readindex/\", \"style\": {\"layout_flexBasisPercent\": 0.29}}, {\"title\": \"更新榜\", \"url\": \"https://m.qidian.com/rank/update/\", \"style\": {\"layout_flexBasisPercent\": 0.29}}, {\"title\": \"签约作者新书榜\", \"url\": \"https://m.qidian.com/rank/sign/\", \"style\": {\"layout_flexBasisPercent\": 0.29}}, {\"title\": \"新人作者新书榜\", \"url\": \"https://m.qidian.com/rank/newauthor/\", \"style\": {\"layout_flexBasisPercent\": 0.29}}, {\"title\": \"新书榜\", \"url\": \"https://m.qidian.com/rank/newbook/\", \"style\": {\"layout_flexBasisPercent\": 0.29}}, {\"title\": \"✦ 男生分类 ✦\", \"url\": \"\", \"style\": {\"layout_flexBasisPercent\": 1}}, {\"title\": \"玄幻\", \"url\": \"https://m.qidian.com/category/catid21/\", \"style\": {\"layout_flexBasisPercent\": 0.29}}, {\"title\": \"奇幻\", \"url\": \"https://m.qidian.com/category/catid1/\", \"style\": {\"layout_flexBasisPercent\": 0.29}}, {\"title\": \"武侠\", \"url\": \"https://m.qidian.com/category/catid2/\", \"style\": {\"layout_flexBasisPercent\": 0.29}}, {\"title\": \"仙侠\", \"url\": \"https://m.qidian.com/category/catid22/\", \"style\": {\"layout_flexBasisPercent\": 0.29}}, {\"title\": \"都市\", \"url\": \"https://m.qidian.com/category/catid4/\", \"style\": {\"layout_flexBasisPercent\": 0.29}}, {\"title\": \"现实\", \"url\": \"https://m.qidian.com/category/catid15/\", \"style\": {\"layout_flexBasisPercent\": 0.29}}, {\"title\": \"军事\", \"url\": \"https://m.qidian.com/category/catid6/\", \"style\": {\"layout_flexBasisPercent\": 0.29}}, {\"title\": \"历史\", \"url\": \"https://m.qidian.com/category/catid5/\", \"style\": {\"layout_flexBasisPercent\": 0.29}}, {\"title\": \"游戏\", \"url\": \"https://m.qidian.com/category/catid7/\", \"style\": {\"layout_flexBasisPercent\": 0.29}}, {\"title\": \"体育\", \"url\": \"https://m.qidian.com/category/catid8/\", \"style\": {\"layout_flexBasisPercent\": 0.29}}, {\"title\": \"科幻\", \"url\": \"https://m.qidian.com/category/catid9/\", \"style\": {\"layout_flexBasisPercent\": 0.29}}, {\"title\": \"悬疑灵异\", \"url\": \"https://m.qidian.com/category/catid10/\", \"style\": {\"layout_flexBasisPercent\": 0.29}}, {\"title\": \"诸天无限\", \"url\": \"https://m.qidian.com/category/catid20109/\", \"style\": {\"layout_flexBasisPercent\": 0.29}}, {\"title\": \"轻小说\", \"url\": \"https://m.qidian.com/category/catid12/\", \"style\": {\"layout_flexBasisPercent\": 0.29}}, {\"title\": \"短篇\", \"url\": \"https://m.qidian.com/category/catid20076/\", \"style\": {\"layout_flexBasisPercent\": 0.29}}, {\"title\": \"✦ 新书 · 完本 ✦\", \"url\": \"\", \"style\": {\"layout_flexBasisPercent\": 1}}, {\"title\": \"新书抢鲜\", \"url\": \"https://m.qidian.com/newbook/\", \"style\": {\"layout_flexBasisPercent\": 0.47}}, {\"title\": \"畅销完本\", \"url\": \"https://m.qidian.com/bestsell/\", \"style\": {\"layout_flexBasisPercent\": 0.47}}]",
+    "header": "{\n  \"User-Agent\": \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/58.0.3029.110 Safari/537.36\"\n}",
+    "lastUpdateTime": 1797760174981,
+    "loginUrl": "https://www.qidian.com/all/",
+    "respondTime": 10833,
+    "ruleBookInfo": {
+      "author": "[property=\"og:novel:author\"]@content",
+      "intro": "&nbsp;&nbsp;\n📕书      名：{{@@.book-info-top@id.bookName@text}}\n✏️作      者：{{@@.book-meta@.author@text##[作者:]*}}{{'\\n'+'​'}}\n\n📄作者信息：\n{{@@class.outer-intro@p@text}}\n*作品总数：{{@@class.work-number@em.1@text}}\n*累计字数：{{@@class.write@em@text}}\n*创作字数：{{@@class.days@em@text}}天\n🏷相关标签：{{@@class.book-attribute@text}}\n🔥总推荐数：{{@@class.count@em.1@text}}{{'\\n'+'​'}}\n📜简      介：\n{{@@class.intro@text}}{{'\\n'+'​'}}\n{{@@id.book-intro-detail@html}}",
+      "kind": ".book-attribute@text&&[property=\"og:novel:update_time\"]@content",
+      "lastChapter": "[property=\"og:novel:latest_chapter_name\"]@content",
+      "name": "[property=\"og:novel:book_name\"]@content",
+      "wordCount": "{{@@.count@em.0@text}}字"
+    },
+    "ruleContent": {
+      "content": ".content@p@text"
+    },
+    "ruleExplore": {
+      "bookList": "class.y-list__item",
+      "name": "tag.h2.0@text",
+      "bookUrl": "tag.a.0@href##^//m\\.qidian\\.com##https://www.qidian.com",
+      "coverUrl": "tag.img.0@data-src##^//(.*)/180$##https://$1/600",
+      "intro": "@css:p[class*=\"_bookSubTitle_\"]@text||@css:p[class*=\"_bookDesc_\"]@text",
+      "author": "@css:p[class*=\"_bookTip_\"]@text||@css:p[class*=\"_subTitle_\"]@text##\\s+·\\s+.*",
+      "kind": "@css:div[class*=\"_tags_\"]@text||@css:div[class*=\"_footerTip_\"]@text||@css:p[class*=\"_subTitle_\"]@text##^\\S+\\s+·\\s+",
+      "lastChapter": ""
+    },
+    "ruleSearch": {
+      "author": ".author@.name.0@text",
+      "bookList": ".book-img-text@ul@li",
+      "bookUrl": ".book-info-title@a@href||.book-mid-info@a.0@href",
+      "checkKeyWord": "开局圣人修为，女帝成了前妻",
+      "intro": ".intro@text",
+      "kind": ".author@a.1@text&&.author@span@text",
+      "lastChapter": ".update@a@text",
+      "name": ".book-info-title@a@text||.book-mid-info@a.0@text",
+      "wordCount": "text.总字数@p@text##总字数"
+    },
+    "ruleToc": {
+      "chapterList": "@css:\n#allCatalog>.catalog-volume>label,\n#allCatalog>.catalog-volume>ul\n@js:\nlist = [];\n$ = result;\nfor (i in $) {\n    if (/volume-name/.test(String($[i]))) {\n        text = \"🏮〖\" + String($[i].text()).replace(/订阅本卷.*/g, \"\").replace(/免费.*/g, \"免费\").trim() + \"〗🏮\";\n        list.push({\n            text: text,\n            volume: true\n        });\n    } else {  \n        $[i].select(\"li\").forEach(a => {     \n            info = String(a.select(\"a\").attr(\"title\")).replace(/.*时间：|章节/g, \"\");\n            vip = /chapter-locked/.test(a.select(\"em\"));\n            text = a.select(\"a\").text();\n            href = a.select(\"a\").attr(\"href\");\n            \n            // 根据VIP状态选择符号\n            if (vip) {\n                symbol = \"💎\";\n            } else {\n                symbol = \"💮\";\n            }\n            \n            // 计算填充空格数量，使符号与章节名称对齐\n            padding = \"  \".repeat(Math.max(0, text.length - symbol.length));\n            \n            // 组合符号和章节名称\n            formattedText = symbol + \"〖\" + text + padding + \"〗\" + symbol;\n            \n            // 添加到列表\n            list.push({   \n                text: formattedText,\n                href: href,\n                info: info,\n                vip: vip\n            });\n        });\n    }\n}\nlist",
+      "chapterName": "text",
+      "chapterUrl": "href",
+      "isVolume": "volume",
+      "updateTime": "info"
+    },
+    "searchUrl": "https://www.qidian.com/so/{{key}}.html?page={{page}},{\n  \"webView\": true\n}",
+    "weight": 0
+  }
+]

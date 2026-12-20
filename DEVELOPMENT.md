@@ -621,3 +621,66 @@ JSON直链     https://www.yckceo.com/yuedu/shuyuan/json/id/{id}.json      （li
 方法论沉淀在 `docs/人工核验校准.md`。
 
 黑名单：`235 items / 41 hosts`。
+
+---
+
+## 2026-12-20：起点中文（大厂 #1）发现页为空修复笔记
+
+**用户报障**：「起点这个书源有问题啊，所有的按钮点进去返回都是空啊。」
+
+**根因**：`books.json[0]`（`bookSourceName=起点中文`，`bookSourceUrl=https://www.qidian.com`）
+的 `ruleExplore` 是空数组 `[]`，而 `exploreUrl` 有 200+ 个按钮 → 点任何一个按钮都没有规则解析，列表恒为空。
+源注释里那句「发现为空，目录加载失败，点击登录验证一下」就是这个状态的遗留提示。
+
+**网络实测（云主机，走 `curl --noproxy '*'`）**：
+
+- `www.qidian.com/rank/*`、`/all/*`、`/book/*`、`/ajax/*` → 一律 **HTTP 202 / 209B**，正文是
+  `<script src="/C2WF.../probe.js">`；Playwright Chromium 渲染 6s 后变成腾讯滑块验证码
+  （`ssl.captcha.qq.com/TCaptcha.js`），DOM 里书条目为 0。→ 桌面站本机无法验证。
+- `m.qidian.com`（手机版）→ **HTTP 200 服务端渲染**；`m.qidian.com/rank/<9个榜单>/`、
+  `/category/catid<N>/`（15 个一级分类）、`/newbook/`、`/bestsell/` 均可直取 HTML，每页 20 本。
+- `m.qdmm.com`（女生频道）与 `www.qdmm.com` → 同样 **HTTP 202** 被拦，换 4 种 UA 无效、Playwright 也过不去。
+- 手机版**分类页** `?page=2` / `/page2/` 返回与第 1 页同样的 20 本（翻页走前端 XHR：
+  `/webcommon/category/list?catId=21&gender=male&pageNum=2&_csrfToken=...`，无 token 返回
+  `{"code":1403,"msg":"CSRF 不合法"}`），所以每入口按单页 20 本设计，**不放 `{{page}}`**。
+- `m.qidian.com/category/catidX/subcatidY-male/` 的 SSR 输出与父分类相同（子分类筛选也是前端行为），
+  不要当独立按钮用。
+- 手机版的样式类名带构建哈希且**榜单页与分类页两套不同**：
+  - 榜单页（`/rank/*/`）：`_title_1i1u2_355`（书名 h2）、`_bookDesc_1i1u2_103`（简介 p）、
+    `_subTitle_1i1u2_406`（`作者 · 分类 · 字数` p），`h2` 带 `title="月票榜第1位"`。
+  - 分类页（`/category/catid*/`）：`_bookTitle_e9qzy_60`（书名 h2）、`_bookSubTitle_e9qzy_108`（简介 p）、
+    `_bookTip_e9qzy_161`（作者 p）、`_tags_11n1g_217`（`分类/连载/字数` 三个 p）。
+  - `/newbook/`、`/bestsell/`：书名/简介/作者同分类页；状态与字数在 `_footerTip_1xmp0_52`（如「已经完本 15.22万字」）。
+  - 三套页面**唯一稳定的共同结构**是每项外层 `div.y-list__item`（`<a>` 包裹、`img[data-src]` 封面、`h2` 书名）。
+
+**修复后的规则（写在 `books.json[0].ruleExplore`）**：
+
+```json
+{
+  "bookList": "class.y-list__item",
+  "name": "tag.h2.0@text",
+  "bookUrl": "tag.a.0@href##^//m\\.qidian\\.com##https://www.qidian.com",
+  "coverUrl": "tag.img.0@data-src##^//(.*)/180$##https://$1/600",
+  "intro": '@css:p[class*="_bookSubTitle_"]@text||@css:p[class*="_bookDesc_"]@text',
+  "author": '@css:p[class*="_bookTip_"]@text||@css:p[class*="_subTitle_"]@text##\\s+·\\s+.*',
+  "kind": '@css:div[class*="_tags_"]@text||@css:div[class*="_footerTip_"]@text||@css:p[class*="_subTitle_"]@text##^\\S+\\s+·\\s+',
+  "lastChapter": ""
+}
+```
+
+要点：
+
+1. **列表在手机版、详情仍在主站**：发现页的 `bookUrl` 用正则把
+   `//m.qidian.com/book/<bid>/` 改写成 `https://www.qidian.com/book/<bid>/`，这样点开书后
+   `ruleBookInfo` / `ruleToc` / `ruleContent` 三块桌面版规则原样可用（手机版目录在
+   `/book/<bid>/catalog/` 另一个页面，旧目录规则 `#allCatalog` 不适用，所以不要把 bookUrl 留在 m 站）。
+2. **哈希类名用属性包含选择器**：`@css:p[class*="_bookTip_"]@text`，榜单页不命中自动落 `||` 后一支
+   （`_subTitle_` 文本是「作者 · 分类 · 字数」，正则 `##\s+·\s+.*` 去掉后缀取作者）。
+3. `@css:...@text||@css:...@text##正则` 这种「`||` + `##`」组合在库内已有 180+ 条规则使用，是 Legado 标准写法。
+4. **exploreUrl 全部改用 `https://m.qidian.com/...` 绝对地址**（源 `bookSourceUrl` 是 www，写相对路径会去打 www 被验证码拦）。
+   26 个按钮：9 榜单 + 15 分类 + 新书抢鲜/畅销完本 2 个。女生频道因 `m.qdmm.com` 本机被 202 拦、无法核验 DOM 未纳入。
+5. 用源自己的 `header`（桌面 Chrome 58 UA）请求 `m.qidian.com` 仍返回手机版 SSR 页面（已验证），无需改 header。
+
+**实测结果**：26 个入口 × 每页 20 本 = **520 本**，`name/author/kind/intro/bookUrl/coverUrl` 六个字段全部解析成功
+（`check_explore_parsed` = ok；`check_source_usable` = usable=True，发现 ok、搜索因本机 202 为 blocked）。
+封面 `bookcover.yuewen.com/qdbimg/.../<size>` 的 `/180`、`/300`、`/600` 均 200，规则里已升级成 `/600`。
