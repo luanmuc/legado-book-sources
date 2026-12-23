@@ -2,7 +2,7 @@
   "gate": "health",
   "input": 916,
   "checked": 120,
-  "reachable": 22,
+  "reachable": 23,
   "with_sitemap": 9,
   "hard_zombie": 1,
   "template_dates": [],
@@ -13,7 +13,7 @@
       "name": "📥 免费小说",
       "url": "http://www.freexiaoshuo.com",
       "lastmod": "2022-07-20",
-      "days": 1616
+      "days": 1617
     }
   ]
 }
