@@ -684,3 +684,30 @@ JSON直链     https://www.yckceo.com/yuedu/shuyuan/json/id/{id}.json      （li
 **实测结果**：26 个入口 × 每页 20 本 = **520 本**，`name/author/kind/intro/bookUrl/coverUrl` 六个字段全部解析成功
 （`check_explore_parsed` = ok；`check_source_usable` = usable=True，发现 ok、搜索因本机 202 为 blocked）。
 封面 `bookcover.yuewen.com/qdbimg/.../<size>` 的 `/180`、`/300`、`/600` 均 200，规则里已升级成 `/600`。
+
+---
+
+## 2026-12-23：起点中文改用社区现成成品源（v3.2.38 待发布）
+
+### 背景
+v3.2.37 自制的 m.qidian.com 静态榜单/分类 26 按钮规则在本地解析通过，但用户导入 Legado 实测反馈「没有用」。本轮不再自制规则，改为从本地 raw 合集（`raw/autocollect/heji/*.json`）里找社区现成成品。
+
+### 选型
+- 本地合集里含 `qidian.com` 且非 qidiantu 的源 2781 条；按「标准 Legado 字段、不依赖改版 jsLib、非广告代理」筛出 **「起点中文网 m.qidian.com」**（`lastUpdateTime` 2026-01-28）。
+- 淘汰：`wxapp + qd.yyhydb-123546.top` 代理（VIP 正文返回广告 JSON code 400）、`vipreader.qidian.com` 版（本机 202 被拦不可验证）、`@js:` + `createFilter` 按钮筛选版（依赖改版阅读 jsLib）。
+
+### 成品源结构（替换后 `books.json[0]` / `single/qidian.json`）
+- `bookSourceName=起点中文（手机版）`，`bookSourceUrl=https://m.qidian.com`，`bookSourceGroup=大厂正版`，`customOrder=1`，`enabledCookieJar=true`
+- `exploreUrl`：49 个分组头 + **291 个按钮**，全部是 `/majax/rank/*`、`/majax/recommend/*`、`/majax/category/list` 接口，带 `pageNum={{page}}` 与 `_csrfToken={{cookie.getKey("https://qidian.com","_csrfToken")}}`
+- `ruleExplore`：JSONPath `$.data.records`，字段 `bid/bName/bAuth/cat/cnt/desc`
+- `ruleBookInfo`：m 站详情页 BEM 类 `.detail__header-detail__*` + `meta[property^=og:novel:]`
+- `ruleToc`：`.y-list__item@a`（`chapterName=h2@text`，`chapterUrl=href`，`preUpdateJs=java.refreshTocUrl()`）
+- `ruleContent`：`.content@p@textNodes`
+- `ruleSearch`：`.y-list__item`，其中作者/简介/分类字数选择器已改为哈希无关的 `[class*=_searchBookAuthor]` / `[class*=_searchBookDesc]` / `[class*=_tags_]`（原成品里的 `_searchBookAuthor_otrkq_613` 已过期，页面现为 `..._lrbl7_429`），封面 `img@src`→`img@data-src`
+
+### 实测（12-23 上午，云主机直连 m.qidian.com 200）
+- 294 个 API 按钮逐条：**291 个 code=0 且 records=20 条**；3 个 code=0 但 0 条（爱情婚姻/成功励志/现代幻想，站内本身无书）→ 已从 `exploreUrl` 删掉这 3 个按钮
+- 详情页（带 `-L` 跟随 301）：`请勿高考时渡劫` 书名/作者/分类/简介/最新章/封面/更新时间全部命中；目录页 200 得 **315 章**；免费章 `https://m.qidian.com/chapter/1049898328/918522252/` 的 `.content` 下 104 个 `<p>` 可读
+- 搜索页 `https://m.qidian.com/soushu/我的模拟长生路.html?pageNum=1`：20 条，书名/作者/简介/标签/字数/真实封面均可解析
+- 注意：`_csrfToken` 需先访问过 m.qidian.com 页面（Set-Cookie `.qidian.com`）；`enabledCookieJar` 已开启，首次点发现若为空，先在书源内搜索一次或退出重进即可
+- 验证 294 条并发请求后云主机 IP 被腾讯云 WAF 403 拦截（非源问题，用户手机网络不受影响）
