@@ -12015,5 +12015,160 @@
     },
     "searchUrl": "/search?kw={{key}}",
     "weight": 0
+  },
+  {
+    "bookSourceComment": "",
+    "bookSourceGroup": "校验可用",
+    "bookSourceName": "笔墨看书网",
+    "bookSourceType": 0,
+    "bookSourceUrl": "https://www.bimoks.com/",
+    "customOrder": 102,
+    "enabled": true,
+    "enabledCookieJar": false,
+    "enabledExplore": true,
+    "lastUpdateTime": 1637225151368,
+    "respondTime": 5286,
+    "ruleBookInfo": {
+      "author": "id.info@tag.p.0@tag.a.0@text",
+      "coverUrl": "id.fmimg@tag.img.0@src",
+      "intro": "class.chapter-desc@text",
+      "name": "id.info@tag.h1.0@text"
+    },
+    "ruleContent": {
+      "content": "<js>let json = java.ajax(\"https://\" + result.match(/q.bimoks.com\\/data.*?\\.xs/)[0])\r\n        if (json != null) {\r\n            json = eval(\"(\" + json.replace(\"_txt_call(\", \"\").replace(\")\", \"\") + \")\")\r\n            for (let key in json.replace) {\r\n                let i = new RegExp(json.replace[key], \"ig\");\r\n                json.content = json.content.replace(i, key)\r\n            }\r\n            result = json.content\r\n        }</js>",
+      "nextContentUrl": ""
+    },
+    "ruleExplore": {},
+    "ruleSearch": {
+      "author": "class.s4@text",
+      "bookList": "class.novelslistss@tag.li",
+      "bookUrl": "class.s2@tag.a@href",
+      "kind": "class.s1@text",
+      "lastChapter": "class.s3@text",
+      "name": "class.s2@text"
+    },
+    "ruleToc": {
+      "chapterList": "id.list@tag.dd",
+      "chapterName": "@text",
+      "chapterUrl": "tag.a@href",
+      "isVip": "false",
+      "nextTocUrl": "//div[@class=\"pages\"]/a[text()=\"下页\"]/@href"
+    },
+    "searchUrl": "https://www.bimoks.com/search/,{\n\t\"method\":\"post\",\n\t\"body\":\"keyword={{key}}\"\n\t}",
+    "weight": 0,
+    "comment": "// 健康度:不可达"
+  },
+  {
+    "bookSourceComment": "",
+    "bookSourceGroup": "校验可用",
+    "bookSourceName": "💗 女读小说",
+    "bookSourceType": 0,
+    "bookSourceUrl": "https://m.nvdushu.com",
+    "customOrder": 1389,
+    "enabled": true,
+    "enabledCookieJar": true,
+    "enabledExplore": true,
+    "exploreUrl": "[{\"title\":\"男古代·完结\",\"url\":\"\",\"style\":{\"layout_flexBasisPercent\":1,\"layout_flexGrow\":1}},{\"title\":\"言情小说\",\"url\":\"/category/0_1_{{page}}_1_2_0_2.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"穿越小说\",\"url\":\"/category/0_1_{{page}}_1_2_0_3.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"灵异悬疑\",\"url\":\"/category/0_1_{{page}}_1_2_0_4.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"历史军事\",\"url\":\"/category/0_1_{{page}}_1_2_0_5.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"都市小说\",\"url\":\"/category/0_1_{{page}}_1_2_0_6.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"恐怖小说\",\"url\":\"/category/0_1_{{page}}_1_2_0_7.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"武侠仙侠\",\"url\":\"/category/0_1_{{page}}_1_2_0_8.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"玄幻奇幻\",\"url\":\"/category/0_1_{{page}}_1_2_0_9.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"东方玄幻\",\"url\":\"/category/0_1_{{page}}_1_2_0_10.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"游戏异界\",\"url\":\"/category/0_1_{{page}}_1_2_0_11.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"\",\"url\":\"\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"\",\"url\":\"\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"男现代·完结\",\"url\":\"\",\"style\":{\"layout_flexBasisPercent\":1,\"layout_flexGrow\":1}},{\"title\":\"言情小说\",\"url\":\"/category/0_1_{{page}}_2_2_0_2.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"穿越小说\",\"url\":\"/category/0_1_{{page}}_2_2_0_3.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"灵异悬疑\",\"url\":\"/category/0_1_{{page}}_2_2_0_4.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"历史军事\",\"url\":\"/category/0_1_{{page}}_2_2_0_5.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"都市小说\",\"url\":\"/category/0_1_{{page}}_2_2_0_6.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"恐怖小说\",\"url\":\"/category/0_1_{{page}}_2_2_0_7.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"武侠仙侠\",\"url\":\"/category/0_1_{{page}}_2_2_0_8.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"玄幻奇幻\",\"url\":\"/category/0_1_{{page}}_2_2_0_9.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"东方玄幻\",\"url\":\"/category/0_1_{{page}}_2_2_0_10.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"游戏异界\",\"url\":\"/category/0_1_{{page}}_2_2_0_11.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"\",\"url\":\"\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"\",\"url\":\"\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"女古代·完结\",\"url\":\"\",\"style\":{\"layout_flexBasisPercent\":1,\"layout_flexGrow\":1}},{\"title\":\"言情小说\",\"url\":\"/category/0_2_{{page}}_1_2_0_2.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"穿越小说\",\"url\":\"/category/0_2_{{page}}_1_2_0_3.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"灵异悬疑\",\"url\":\"/category/0_2_{{page}}_1_2_0_4.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"历史军事\",\"url\":\"/category/0_2_{{page}}_1_2_0_5.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"都市小说\",\"url\":\"/category/0_2_{{page}}_1_2_0_6.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"恐怖小说\",\"url\":\"/category/0_2_{{page}}_1_2_0_7.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"武侠仙侠\",\"url\":\"/category/0_2_{{page}}_1_2_0_8.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"玄幻奇幻\",\"url\":\"/category/0_2_{{page}}_1_2_0_9.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"东方玄幻\",\"url\":\"/category/0_2_{{page}}_1_2_0_10.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"游戏异界\",\"url\":\"/category/0_2_{{page}}_1_2_0_11.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"\",\"url\":\"\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"\",\"url\":\"\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"女现代·完结\",\"url\":\"\",\"style\":{\"layout_flexBasisPercent\":1,\"layout_flexGrow\":1}},{\"title\":\"言情小说\",\"url\":\"/category/0_2_{{page}}_2_2_0_2.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"穿越小说\",\"url\":\"/category/0_2_{{page}}_2_2_0_3.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"灵异悬疑\",\"url\":\"/category/0_2_{{page}}_2_2_0_4.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"历史军事\",\"url\":\"/category/0_2_{{page}}_2_2_0_5.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"都市小说\",\"url\":\"/category/0_2_{{page}}_2_2_0_6.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"恐怖小说\",\"url\":\"/category/0_2_{{page}}_2_2_0_7.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"武侠仙侠\",\"url\":\"/category/0_2_{{page}}_2_2_0_8.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"玄幻奇幻\",\"url\":\"/category/0_2_{{page}}_2_2_0_9.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"东方玄幻\",\"url\":\"/category/0_2_{{page}}_2_2_0_10.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"游戏异界\",\"url\":\"/category/0_2_{{page}}_2_2_0_11.html\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"\",\"url\":\"\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}},{\"title\":\"\",\"url\":\"\",\"style\":{\"layout_flexBasisPercent\":0.25,\"layout_flexGrow\":1}}]",
+    "header": "",
+    "lastUpdateTime": 1685806884176,
+    "respondTime": 6365,
+    "ruleBookInfo": {
+      "author": ".BGsectionOne-top-right a.0@text",
+      "coverUrl": "",
+      "intro": "{{@@.BGsectionOne-top-right section.5@html}}{{'\\n'+'​'}}\n{{@@.sectionTwo-content p@html}}##(^|[。！？]+[”」）】]?)##$1<br>",
+      "kind": ".BGsectionOne-top-right span.1:2@text##小说|\\s.*",
+      "lastChapter": ".chapter-table a.0@text",
+      "name": ".BGsectionOne-top-right section.0@text",
+      "tocUrl": "text.进入目录@href"
+    },
+    "ruleContent": {
+      "content": "<js>\nresult=java.ajax(\"http://\"+result.match(/\\(\"\\/\\/(.*?)\"/)[1])\n</js>\n@js:\nif(result.match(/replace/)){\ns=result.match(/replace.*?\\{(.*?)\\}/)[1].replace(/\\\\/g,'\\\\\\\\')\nnum=s.split(',').length\nfor(var i=0;i<num;i++){\n\tm=s.match(/\"(.*?)\":\"(.*?)\"/)\n\ts=s.replace(/.*?,/,'')\n\tresult=result.replace(new RegExp(m[2],'g'),m[1])\n\t}\n\t}else{\nresult\nif(result.match(/txt_call/)){\n\tresult=\"因网站问题没有正文\"\n\t}\n\t\t}\nresult.replace(/(\\\\)+n/g,'<\\/br>').replace(/.*?:\"/,'').replace(/\",\".*/,'').replace(/\"\\}.*/,'').replace(/\\\\/g,'')",
+      "imageStyle": "",
+      "nextContentUrl": "",
+      "replaceRegex": "##.*小说网.*"
+    },
+    "ruleExplore": {
+      "author": "a.2@text",
+      "bookList": ".CGsectionTwo-right-content-unit",
+      "bookUrl": "a.0@href",
+      "intro": "p.2@text",
+      "kind": ".tag@text&&p.3@textNodes##最近更新.|\\s..:.*",
+      "name": "a.0@text",
+      "wordCount": ""
+    },
+    "ruleReview": {},
+    "ruleSearch": {
+      "author": "a.1@text",
+      "bookList": ".search-card",
+      "bookUrl": "a.0@href",
+      "intro": ".sc-content@text",
+      "kind": ".sc-time span.1@text##\\(|\\)|\\s.*",
+      "lastChapter": ".sc-time span.0@text",
+      "name": "a.0@text"
+    },
+    "ruleToc": {
+      "chapterList": ".chapter-list li a",
+      "chapterName": "text",
+      "chapterUrl": "href",
+      "nextTocUrl": "@js:\nif(!baseUrl.match(/_/)){\nnum=result.match(/i\\s*<=\\s*(\\d+)/)[1]\nfor(var i=2,txt=[];i<=num;i++){\n\ttxt.push(baseUrl.replace(/\\.html/,'_'+i+'\\.html'))\n\t}\ntxt.join(\"\\r\\n\")\n}",
+      "updateTime": ""
+    },
+    "searchUrl": "/search/,{\n\t\"method\":\"POST\",\n\t\"body\":\"keyword={{key}}&submit=\"\n\t}",
+    "weight": 0
+  },
+  {
+    "bookSourceComment": "网站支持搜索：书名+空格+作者\nhttps://m.bulasw.com/\nhttps://m.humasw.com/\nhttps://m.chuxings.com/\nhttps://m.wujue8.com/\n貌似都是套娃网站",
+    "bookSourceGroup": "校验可用",
+    "bookSourceName": "布拉书屋",
+    "bookSourceType": 0,
+    "bookSourceUrl": "https://m.bulasw.com/",
+    "customOrder": 1405,
+    "enabled": true,
+    "enabledCookieJar": false,
+    "enabledExplore": true,
+    "exploreUrl": "完本::/store/0_2_{{page}}_0_0_0_0.html\n全部::/store/0_0_{{page}}_0_0_0_0.html\n言情::/store/0_0_{{page}}_0_0_2_0.html\n穿越::/store/0_0_{{page}}_0_0_3_0.html\n灵异::/store/0_0_{{page}}_0_0_4_0.html\n科幻::/store/0_0_{{page}}_0_0_5_0.html\n历史::/store/0_0_{{page}}_0_0_6_0.html\n推理::/store/0_0_{{page}}_0_0_7_0.html\n仙侠::/store/0_0_{{page}}_0_0_8_0.html\n奇幻::/store/0_0_{{page}}_0_0_9_0.html\n玄幻::/store/0_0_{{page}}_0_0_10_0.html\n游戏::/store/0_0_{{page}}_0_0_11_0.html\n热门::/store/0_0_{{page}}_3_0_0_0.html",
+    "header": "",
+    "lastUpdateTime": 1675509727569,
+    "respondTime": 3855,
+    "ruleBookInfo": {
+      "intro": "[property~=description]@content",
+      "kind": "[property~=category|time|status]@content&&text.正文@text## « 返回介绍.*|\\s+",
+      "lastChapter": "",
+      "tocUrl": ""
+    },
+    "ruleContent": {
+      "content": "<js>\nresult=java.ajax(\"http://\"+result.match(/\\(\"\\/\\/(.*?)\"/)[1])\n</js>\n@js:\nif(result.match(/replace/)){\ns=result.match(/replace.*?\\{(.*?)\\}/)[1].replace(/\\\\/g,'\\\\\\\\')\nnum=s.split(',').length\nfor(var i=0;i<num;i++){\n\tm=s.match(/\"(.*?)\":\"(.*?)\"/)\n\ts=s.replace(/.*?,/,'')\n\tresult=result.replace(new RegExp(m[2],'g'),m[1])\n\t}\n\t}else{\nresult\nif(result.match(/txt_call/)){\n\tresult=\"网站问题没有正文\"\n\t}\n\t\t}\nresult.replace(/(\\\\)+n/g,'<\\/br>').replace(/.*?:\"/,'').replace(/\",\".*/,'').replace(/\"\\}.*/,'').replace(/\\\\/g,'')",
+      "imageStyle": "",
+      "nextContentUrl": "",
+      "replaceRegex": ""
+    },
+    "ruleExplore": {
+      "author": "span.0@text",
+      "bookList": "div[class~=content-unit$]",
+      "bookUrl": "a.0@href##\\.html##/indexlist\\.html",
+      "intro": "p.-2@text",
+      "kind": "{{@@text##.*(共\\s*\\d+\\s*节).*##$1}}&&{{@@p.-1@text##.*\\d+(.*)##$1}}\n@js:result.replace(/\\s/g,'').replace(/&&/,'\\n')",
+      "name": "a.0@text",
+      "wordCount": ""
+    },
+    "ruleReview": {},
+    "ruleSearch": {
+      "author": "a.1@text",
+      "bookList": "div[class~=search-card$]",
+      "bookUrl": "text.作品目录@href",
+      "intro": "[class~=sc-content]@text",
+      "kind": ".gray@text##\\[|\\]",
+      "lastChapter": ".sc-time@span.0@text",
+      "name": "a.0@text"
+    },
+    "ruleToc": {
+      "chapterList": "[class~=chapter-list]@li@a",
+      "chapterName": "text",
+      "chapterUrl": "href",
+      "nextTocUrl": "@js:\nif(!baseUrl.match(/_/)){\nnum=result.match(/i\\s*<=\\s*(\\d+)/)[1]\nfor(var i=2,txt=[];i<=num;i++){\n\ttxt.push(baseUrl.replace(/\\.html/,'_'+i+'\\.html'))\n\t}\ntxt.join(\"\\r\\n\")\n}",
+      "updateTime": ""
+    },
+    "searchUrl": "/search/,{\n\t\"method\":\"POST\",\n\t\"body\":\"keyword={{key}}&submit=\"\n\t}",
+    "weight": 0
   }
 ]

@@ -4,11 +4,11 @@
   "pending_before": 227,
   "new_candidates": 97,
   "blocked_by_blacklist": 182,
-  "alive": 12,
-  "added": 0,
-  "dead": 85,
-  "waf_or_unstable": 4,
+  "alive": 15,
+  "added": 3,
+  "dead": 82,
+  "waf_or_unstable": 8,
   "junk": 12,
-  "pending_after": 227,
+  "pending_after": 230,
   "purged_promoted": 0
 }
