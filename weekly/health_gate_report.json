@@ -3,23 +3,17 @@
   "input": 916,
   "checked": 120,
   "reachable": 25,
-  "with_sitemap": 9,
-  "hard_zombie": 2,
+  "with_sitemap": 8,
+  "hard_zombie": 1,
   "template_dates": [],
-  "dropped": 2,
-  "output": 914,
+  "dropped": 1,
+  "output": 915,
   "dropped_items": [
     {
       "name": "📥 免费小说",
       "url": "http://www.freexiaoshuo.com",
       "lastmod": "2022-07-20",
-      "days": 1622
-    },
-    {
-      "name": "👍 笔趣阁",
-      "url": "http://www.biquge001.com",
-      "lastmod": "2024-12-12",
-      "days": 746
+      "days": 1623
     }
   ]
 }
