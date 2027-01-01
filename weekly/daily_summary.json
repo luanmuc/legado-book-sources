@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "file": "cleaned_gated.json",
   "cleaned": 914,
   "groups": {
@@ -36,7 +36,7 @@
       ]
     },
     "deep": {
-      "checked": 15,
+      "checked": 17,
       "dropped": 0,
       "dropped_items": []
     }
